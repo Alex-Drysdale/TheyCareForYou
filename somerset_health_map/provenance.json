@@ -1,0 +1,275 @@
+{
+ "about": "Data sources behind the Somerset health services map. Retrieval dates and record counts for automated sources are refreshed by build.py on every build, and each build is logged; manual entries are maintained by hand. Add a source here whenever new data goes into the map.",
+ "sources": [
+  {
+   "id": "ods-gp",
+   "name": "GP practices",
+   "publisher": "NHS England, Organisation Data Service (ODS), ORD API",
+   "url": "https://directory.spineservices.nhs.uk/ORD/2-0-0/organisations",
+   "licence": "Open Government Licence v3.0",
+   "used_for": "Every blue GP dot: name, practice code, address, postcode, phone",
+   "method": "Organisations commissioned (relationship RE4) by sub-ICB locations 11X (Somerset), 92G (Bath, Swindon & Wiltshire) and 15C (Bristol, North Somerset & South Gloucestershire), kept if they hold an active GP Practice role (RO76) and their postcode is in Somerset, Bath and North East Somerset or North Somerset councils.",
+   "caveats": "Main site per practice only; branch surgeries are not listed separately.",
+   "access": "automated",
+   "retrieved": "2026-12-05T19:46:33",
+   "records": 94,
+   "raw": [
+    {
+     "file": "raw/ods_commissioned_by_11X.json",
+     "label": "ODS: all organisations commissioned by sub-ICB 11X (before filtering)"
+    },
+    {
+     "file": "raw/ods_commissioned_by_92G.json",
+     "label": "ODS: all organisations commissioned by sub-ICB 92G (before filtering)"
+    },
+    {
+     "file": "raw/ods_commissioned_by_15C.json",
+     "label": "ODS: all organisations commissioned by sub-ICB 15C (before filtering)"
+    },
+    {
+     "file": "raw/ods_gp_records.json",
+     "label": "ODS: full records of organisations in the three council areas (GP role checked after this)"
+    }
+   ],
+   "coverage": {
+    "type": "snapshot",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "label": "Register as it stood when fetched",
+    "frequency": "Live register, updated continuously",
+    "evidence": "Retrieval time of the API calls in this build"
+   }
+  },
+  {
+   "id": "hospitals",
+   "name": "Hospital list",
+   "publisher": "Curated by hand from ODS trust site lists (Somerset NHS FT RH5, RUH Bath RD1, Bristol NHS FT RA7) and the ODS records of independent providers",
+   "url": "https://directory.spineservices.nhs.uk/ORD/2-0-0/organisations?RelTypeId=RE6&TargetOrgId=RH5",
+   "licence": "Open Government Licence v3.0 (ODS)",
+   "used_for": "Every red hospital dot: name, type, operator, note",
+   "method": "Hand-picked sites that are hospitals (not clinics or offices) from the ODS site lists; list lives in HOSPITALS in build.py. The Bath Clinic (NT402), Sulis Hospital (G3Z1Q), Nuffield Taunton (NT238) and Shepton Mallet (NTPH1) postcodes confirmed against their ODS records.",
+   "caveats": "Trinity Hospital Taunton, Wellesley Hospital Wellington and Butleigh Hospital were added from general knowledge and are NOT verified against an official register. Operator for Paulton and St Martin's taken from ODS (listed as RUH sites) and may not match who runs day-to-day services.",
+   "access": "manual",
+   "retrieved": "2026-12-05",
+   "records": 26,
+   "raw": [
+    {
+     "file": "raw/hospitals_curated.json",
+     "label": "Curated hospital list as used on the map (HOSPITALS in build.py)"
+    },
+    {
+     "file": "raw/ods_sites_RA7.json",
+     "label": "ODS: all active sites of trust RA7 (hospitals hand-picked from these)"
+    },
+    {
+     "file": "raw/ods_sites_RD1.json",
+     "label": "ODS: all active sites of trust RD1 (hospitals hand-picked from these)"
+    },
+    {
+     "file": "raw/ods_sites_RH5.json",
+     "label": "ODS: all active sites of trust RH5 (hospitals hand-picked from these)"
+    }
+   ],
+   "coverage": {
+    "type": "snapshot",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "label": "List curated by hand on this date",
+    "frequency": "Manual",
+    "evidence": "Date the list was put together in this project"
+   }
+  },
+  {
+   "id": "rtt",
+   "name": "Referral to treatment (RTT) waiting times",
+   "publisher": "NHS England, Consultant-led RTT Waiting Times statistics",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip",
+   "landing_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/",
+   "licence": "Open Government Licence v3.0",
+   "used_for": "Waiting-time section of hospital hover boxes",
+   "method": "rtt.py: incomplete pathways (Part_2) summed over all commissioners per provider; % within 18 weeks = weeks 0-18 / total; median interpolated within weekly bins; over 52 weeks = sum of bins from week 52. Top five specialties by number waiting.",
+   "caveats": "Published per trust, not per hospital site, so community hospitals show their whole trust's figure. Not published per GP practice or per patient. Trinity, Butleigh and Wellesley (Wellington) are not in the file.",
+   "access": "manual download, automated processing",
+   "published": "2026-11-12",
+   "retrieved": "2026-12-05",
+   "period": "September 2026",
+   "records": 8,
+   "processed": "2026-12-05T19:10:10",
+   "raw": [
+    {
+     "file": "raw/rtt_rows.csv",
+     "label": "NHS England RTT full extract: every row (all pathway types) for the 8 local providers, unchanged"
+    }
+   ],
+   "coverage": {
+    "type": "month",
+    "start": "2026-09-01",
+    "end": "2026-09-30",
+    "label": "Waiting list as at 2026-09-30 (people still waiting at month end; their waits began earlier)",
+    "frequency": "Monthly, published about 6 weeks after month end",
+    "evidence": "Period column of the CSV (every row reads RTT-September-2026) and file name 20260930-...; publication date 12 Nov 2026 from GOV.UK release page and file Last-Modified header"
+   }
+  },
+  {
+   "id": "complaints",
+   "name": "Written complaints",
+   "publisher": "NHS England (formerly NHS Digital), Data on Written Complaints in the NHS: KO41a (hospital and community health services) and KO41b (GP practices)",
+   "url": "https://files.digital.nhs.uk/EF/C30131/Data%20on%20Written%20Complaints%20in%20the%20NHS%202025-26%20CSV.zip",
+   "landing_page": "https://digital.nhs.uk/data-and-information/publications/statistical/data-on-written-complaints-in-the-nhs/2025-26",
+   "licence": "Open Government Licence v3.0",
+   "used_for": "Complaints section of GP and hospital hover boxes",
+   "method": "complaints.py: GP practice rows (KO41b) for sub-ICBs 11X, 92G, 15C and site and trust rows (KO41a) for trusts RH5, RD1, RA7, kept unchanged in raw/. Shows new complaints received in the year, and of those resolved how many were upheld, partly upheld or not upheld. Top three subject areas for hospitals.",
+   "caveats": "Counts, not rates: not adjusted for practice list size or hospital activity, so bigger places get more complaints. Somerset NHS FT and RUH Bath report only trust-wide, so their sites share one figure; Weston General has its own site figure. Clevedon shows the UHBW trust figure. Independent hospitals are not covered by KO41a. Practices that did not submit a return (national GP response rate 92%) show no data. Only complaints made to the provider in writing (including email) are counted. RA7 here is University Hospitals Bristol and Weston, before its merger into Bristol NHS FT.",
+   "access": "manual download, automated processing",
+   "published": "2026-10-15",
+   "retrieved": "2026-12-05",
+   "period": "2025-26",
+   "records": "89 of 94 GP practices; 19 of 26 hospitals",
+   "raw": [
+    {
+     "file": "raw/complaints_gp_rows.csv",
+     "label": "KO41b 2025-26: GP practice rows for sub-ICBs 11X, 15C, 92G, unchanged"
+    },
+    {
+     "file": "raw/complaints_hospital_site_rows.csv",
+     "label": "KO41a 2025-26: site rows for trusts RA7, RD1, RH5, unchanged"
+    },
+    {
+     "file": "raw/complaints_hospital_org_rows.csv",
+     "label": "KO41a 2025-26: trust rows for RA7, RD1, RH5, unchanged"
+    }
+   ],
+   "processed": "2026-12-05T19:17:22",
+   "coverage": {
+    "type": "period",
+    "start": "2025-04-01",
+    "end": "2026-03-31",
+    "label": "Complaints received in financial year 2025-26",
+    "frequency": "Annual (financial year), published about 6 months after year end",
+    "evidence": "Year column of all four CSVs reads 2025-26; metadata workbook says 'Reporting period - Financial year (2025-26)'; publication page says complaints received between 1 April 2025 and 31 March 2026, published 15 Oct 2026"
+   }
+  },
+  {
+   "id": "postcodes",
+   "name": "Postcode locations and council areas",
+   "publisher": "postcodes.io (built on the ONS Postcode Directory)",
+   "url": "https://api.postcodes.io/postcodes",
+   "licence": "ONS data: Open Government Licence v3.0; contains OS data © Crown copyright and database right",
+   "used_for": "Dot positions (postcode centroid), ward and council area shown in hover boxes, and filtering GPs to the three council areas",
+   "method": "Bulk postcode lookup, 100 per request.",
+   "caveats": "Dots sit at the postcode centre, not the exact building.",
+   "access": "automated",
+   "retrieved": "2026-12-05T19:46:33",
+   "records": 117,
+   "raw": [
+    {
+     "file": "raw/postcodes.json",
+     "label": "postcodes.io: full lookup result for every postcode used"
+    }
+   ],
+   "coverage": {
+    "type": "snapshot",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "label": "Postcode directory as served when fetched",
+    "frequency": "Follows the ONS Postcode Directory, released quarterly",
+    "evidence": "Retrieval time only: postcodes.io does not say which ONS Postcode Directory release it serves (not verified)"
+   }
+  },
+  {
+   "id": "basemap",
+   "name": "Base map",
+   "publisher": "OpenStreetMap contributors (tiles) and Leaflet 1.9.4 (map library, via unpkg)",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "Open Database Licence (ODbL); Leaflet BSD-2-Clause",
+   "used_for": "Background map only, loaded live in the browser",
+   "method": "Standard OSM tile server.",
+   "caveats": "Needs an internet connection; no data from it is used in the analysis.",
+   "access": "live",
+   "retrieved": null,
+   "records": null,
+   "coverage": {
+    "type": "live",
+    "label": "Loaded live each time the page opens",
+    "frequency": "Live"
+   }
+  },
+  {
+   "id": "ask-rtt",
+   "name": "Ask the RTT data (AI chat)",
+   "publisher": "Answers generated by an AI model (default deepseek/deepseek-v4-pro) through OpenRouter, using read-only queries on the NHS England RTT full extract",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
+   "licence": "Underlying data: Open Government Licence v3.0. AI answers are not an official statistic.",
+   "used_for": "The 'Ask the RTT data' tab",
+   "method": "chat_server.py loads raw/rtt_full_extract_sep26.zip (the whole national September 2026 extract, 183,346 rows x 121 columns) with pandas. The AI can only call fixed read-only tools (list columns, unique values, value counts, describe, preview rows, group and aggregate, wait distribution); every answer lists the queries it ran. Quick look buttons run the same tools directly with no AI.",
+   "caveats": "AI answers can be wrong: check the listed queries, or use Quick look. Your questions and the small query results (public data) are sent to OpenRouter and the model provider; the raw file is not. Needs the OpenRouter key and the local chat server.",
+   "access": "live (local server + OpenRouter)",
+   "retrieved": null,
+   "records": null,
+   "coverage": {
+    "type": "month",
+    "start": "2026-09-01",
+    "end": "2026-09-30",
+    "label": "Same September 2026 RTT extract as the waiting-times source, queried live",
+    "frequency": "Live queries; data changes only when the extract file is replaced",
+    "evidence": "Period column of raw/rtt_full_extract_sep26.zip (every row RTT-September-2026)"
+   }
+  }
+ ],
+ "builds": [
+  {
+   "built": "2026-12-05T19:05:17",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026"
+  },
+  {
+   "built": "2026-12-05T19:10:53",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026"
+  },
+  {
+   "built": "2026-12-05T19:17:56",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-05T19:18:23",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-05T19:25:07",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-05T19:25:24",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-05T19:27:01",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-05T19:46:33",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  }
+ ]
+}

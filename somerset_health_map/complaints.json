@@ -1,0 +1,1713 @@
+{
+ "gp": {
+  "J83001": {
+   "new": 52,
+   "resolved": 53,
+   "upheld": 20,
+   "partly": 14,
+   "not_upheld": 19
+  },
+  "J83002": {
+   "new": 224,
+   "resolved": 225,
+   "upheld": 48,
+   "partly": 13,
+   "not_upheld": 164
+  },
+  "J83003": {
+   "new": 47,
+   "resolved": 47,
+   "upheld": 9,
+   "partly": 5,
+   "not_upheld": 33
+  },
+  "J83004": {
+   "new": 22,
+   "resolved": 22,
+   "upheld": 6,
+   "partly": 4,
+   "not_upheld": 12
+  },
+  "J83005": {
+   "new": 13,
+   "resolved": 13,
+   "upheld": 3,
+   "partly": 5,
+   "not_upheld": 5
+  },
+  "J83006": {
+   "new": 10,
+   "resolved": 10,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 10
+  },
+  "J83007": {
+   "new": 23,
+   "resolved": 23,
+   "upheld": 7,
+   "partly": 8,
+   "not_upheld": 8
+  },
+  "J83008": {
+   "new": 88,
+   "resolved": 88,
+   "upheld": 27,
+   "partly": 53,
+   "not_upheld": 8
+  },
+  "J83009": {
+   "new": 57,
+   "resolved": 57,
+   "upheld": 10,
+   "partly": 14,
+   "not_upheld": 33
+  },
+  "J83010": {
+   "new": 27,
+   "resolved": 27,
+   "upheld": 2,
+   "partly": 14,
+   "not_upheld": 11
+  },
+  "J83011": {
+   "new": 45,
+   "resolved": 45,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 45
+  },
+  "J83013": {
+   "new": 26,
+   "resolved": 26,
+   "upheld": 2,
+   "partly": 3,
+   "not_upheld": 21
+  },
+  "J83014": {
+   "new": 27,
+   "resolved": 27,
+   "upheld": 2,
+   "partly": 3,
+   "not_upheld": 22
+  },
+  "J83016": {
+   "new": 43,
+   "resolved": 44,
+   "upheld": 12,
+   "partly": 10,
+   "not_upheld": 22
+  },
+  "J83018": {
+   "new": 34,
+   "resolved": 52,
+   "upheld": 8,
+   "partly": 15,
+   "not_upheld": 29
+  },
+  "J83019": {
+   "new": 13,
+   "resolved": 10,
+   "upheld": 0,
+   "partly": 4,
+   "not_upheld": 6
+  },
+  "J83021": {
+   "new": 46,
+   "resolved": 52,
+   "upheld": 8,
+   "partly": 19,
+   "not_upheld": 25
+  },
+  "J83022": {
+   "new": 6,
+   "resolved": 6,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 6
+  },
+  "J83023": {
+   "new": 84,
+   "resolved": 84,
+   "upheld": 32,
+   "partly": 27,
+   "not_upheld": 25
+  },
+  "J83024": {
+   "new": 18,
+   "resolved": 17,
+   "upheld": 8,
+   "partly": 1,
+   "not_upheld": 8
+  },
+  "J83026": {
+   "new": 79,
+   "resolved": 78,
+   "upheld": 19,
+   "partly": 27,
+   "not_upheld": 32
+  },
+  "J83027": {
+   "new": 47,
+   "resolved": 47,
+   "upheld": 3,
+   "partly": 1,
+   "not_upheld": 43
+  },
+  "J83029": {
+   "new": 14,
+   "resolved": 14,
+   "upheld": 3,
+   "partly": 5,
+   "not_upheld": 6
+  },
+  "J83030": {
+   "new": 93,
+   "resolved": 93,
+   "upheld": 35,
+   "partly": 30,
+   "not_upheld": 28
+  },
+  "J83033": {
+   "new": 18,
+   "resolved": 18,
+   "upheld": 3,
+   "partly": 4,
+   "not_upheld": 11
+  },
+  "J83034": {
+   "new": 3,
+   "resolved": 3,
+   "upheld": 0,
+   "partly": 1,
+   "not_upheld": 2
+  },
+  "J83035": {
+   "new": 5,
+   "resolved": 5,
+   "upheld": 0,
+   "partly": 3,
+   "not_upheld": 2
+  },
+  "J83036": {
+   "new": 69,
+   "resolved": 69,
+   "upheld": 1,
+   "partly": 15,
+   "not_upheld": 53
+  },
+  "J83037": {
+   "new": 44,
+   "resolved": 44,
+   "upheld": 3,
+   "partly": 2,
+   "not_upheld": 39
+  },
+  "J83039": {
+   "new": 26,
+   "resolved": 26,
+   "upheld": 7,
+   "partly": 4,
+   "not_upheld": 15
+  },
+  "J83040": {
+   "new": 37,
+   "resolved": 38,
+   "upheld": 8,
+   "partly": 8,
+   "not_upheld": 22
+  },
+  "J83041": {
+   "new": 11,
+   "resolved": 11,
+   "upheld": 1,
+   "partly": 4,
+   "not_upheld": 6
+  },
+  "J83042": {
+   "new": 54,
+   "resolved": 53,
+   "upheld": 21,
+   "partly": 7,
+   "not_upheld": 25
+  },
+  "J83043": {
+   "new": 8,
+   "resolved": 8,
+   "upheld": 1,
+   "partly": 1,
+   "not_upheld": 6
+  },
+  "J83045": {
+   "new": 4,
+   "resolved": 4,
+   "upheld": 1,
+   "partly": 2,
+   "not_upheld": 1
+  },
+  "J83046": {
+   "new": 9,
+   "resolved": 9,
+   "upheld": 2,
+   "partly": 1,
+   "not_upheld": 6
+  },
+  "J83047": {
+   "new": 9,
+   "resolved": 9,
+   "upheld": 1,
+   "partly": 1,
+   "not_upheld": 7
+  },
+  "J83048": {
+   "new": 10,
+   "resolved": 10,
+   "upheld": 8,
+   "partly": 0,
+   "not_upheld": 2
+  },
+  "J83049": {
+   "new": 21,
+   "resolved": 21,
+   "upheld": 10,
+   "partly": 4,
+   "not_upheld": 7
+  },
+  "J83050": {
+   "new": 12,
+   "resolved": 1,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 1
+  },
+  "J83052": {
+   "new": 52,
+   "resolved": 57,
+   "upheld": 21,
+   "partly": 31,
+   "not_upheld": 5
+  },
+  "J83053": {
+   "new": 9,
+   "resolved": 9,
+   "upheld": 9,
+   "partly": 0,
+   "not_upheld": 0
+  },
+  "J83055": {
+   "new": 15,
+   "resolved": 15,
+   "upheld": 3,
+   "partly": 5,
+   "not_upheld": 7
+  },
+  "J83056": {
+   "new": 19,
+   "resolved": 19,
+   "upheld": 6,
+   "partly": 7,
+   "not_upheld": 6
+  },
+  "J83057": {
+   "new": 65,
+   "resolved": 65,
+   "upheld": 7,
+   "partly": 12,
+   "not_upheld": 46
+  },
+  "J83058": {
+   "new": 7,
+   "resolved": 7,
+   "upheld": 0,
+   "partly": 5,
+   "not_upheld": 2
+  },
+  "J83059": {
+   "new": 24,
+   "resolved": 24,
+   "upheld": 1,
+   "partly": 9,
+   "not_upheld": 14
+  },
+  "J83060": {
+   "new": 8,
+   "resolved": 8,
+   "upheld": 1,
+   "partly": 5,
+   "not_upheld": 2
+  },
+  "J83064": {
+   "new": 20,
+   "resolved": 20,
+   "upheld": 4,
+   "partly": 0,
+   "not_upheld": 16
+  },
+  "J83601": {
+   "new": 2,
+   "resolved": 2,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 2
+  },
+  "J83603": {
+   "new": 1,
+   "resolved": 1,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 1
+  },
+  "J83615": {
+   "new": 6,
+   "resolved": 6,
+   "upheld": 1,
+   "partly": 0,
+   "not_upheld": 5
+  },
+  "J83618": {
+   "new": 14,
+   "resolved": 14,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 14
+  },
+  "J83619": {
+   "new": 14,
+   "resolved": 14,
+   "upheld": 4,
+   "partly": 4,
+   "not_upheld": 6
+  },
+  "J83625": {
+   "new": 8,
+   "resolved": 8,
+   "upheld": 0,
+   "partly": 4,
+   "not_upheld": 4
+  },
+  "J83629": {
+   "new": 4,
+   "resolved": 4,
+   "upheld": 1,
+   "partly": 0,
+   "not_upheld": 3
+  },
+  "J83630": {
+   "new": 2,
+   "resolved": 2,
+   "upheld": 1,
+   "partly": 1,
+   "not_upheld": 0
+  },
+  "J83633": {
+   "new": 10,
+   "resolved": 10,
+   "upheld": 2,
+   "partly": 2,
+   "not_upheld": 6
+  },
+  "K84012": {
+   "new": 29,
+   "resolved": 29,
+   "upheld": 4,
+   "partly": 4,
+   "not_upheld": 21
+  },
+  "L81010": {
+   "new": 15,
+   "resolved": 15,
+   "upheld": 6,
+   "partly": 1,
+   "not_upheld": 8
+  },
+  "L81020": {
+   "new": 16,
+   "resolved": 16,
+   "upheld": 8,
+   "partly": 6,
+   "not_upheld": 2
+  },
+  "L81025": {
+   "new": 67,
+   "resolved": 67,
+   "upheld": 25,
+   "partly": 20,
+   "not_upheld": 22
+  },
+  "L81027": {
+   "new": 7,
+   "resolved": 7,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 7
+  },
+  "L81030": {
+   "new": 25,
+   "resolved": 25,
+   "upheld": 7,
+   "partly": 11,
+   "not_upheld": 7
+  },
+  "L81039": {
+   "new": 30,
+   "resolved": 30,
+   "upheld": 7,
+   "partly": 3,
+   "not_upheld": 20
+  },
+  "L81065": {
+   "new": 62,
+   "resolved": 62,
+   "upheld": 62,
+   "partly": 0,
+   "not_upheld": 0
+  },
+  "L81068": {
+   "new": 25,
+   "resolved": 25,
+   "upheld": 0,
+   "partly": 4,
+   "not_upheld": 21
+  },
+  "L81069": {
+   "new": 11,
+   "resolved": 11,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 11
+  },
+  "L81070": {
+   "new": 31,
+   "resolved": 31,
+   "upheld": 4,
+   "partly": 9,
+   "not_upheld": 18
+  },
+  "L81071": {
+   "new": 14,
+   "resolved": 14,
+   "upheld": 4,
+   "partly": 6,
+   "not_upheld": 4
+  },
+  "L81072": {
+   "new": 21,
+   "resolved": 21,
+   "upheld": 7,
+   "partly": 6,
+   "not_upheld": 8
+  },
+  "L81073": {
+   "new": 11,
+   "resolved": 10,
+   "upheld": 0,
+   "partly": 5,
+   "not_upheld": 5
+  },
+  "L81122": {
+   "new": 11,
+   "resolved": 11,
+   "upheld": 0,
+   "partly": 2,
+   "not_upheld": 9
+  },
+  "L81123": {
+   "new": 12,
+   "resolved": 12,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 12
+  },
+  "L81132": {
+   "new": 8,
+   "resolved": 6,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 6
+  },
+  "L81617": {
+   "new": 5,
+   "resolved": 6,
+   "upheld": 5,
+   "partly": 1,
+   "not_upheld": 0
+  },
+  "L81644": {
+   "new": 12,
+   "resolved": 12,
+   "upheld": 10,
+   "partly": 0,
+   "not_upheld": 2
+  },
+  "Y02666": {
+   "new": 7,
+   "resolved": 7,
+   "upheld": 0,
+   "partly": 2,
+   "not_upheld": 5
+  },
+  "L85001": {
+   "new": 14,
+   "resolved": 14,
+   "upheld": 2,
+   "partly": 2,
+   "not_upheld": 10
+  },
+  "L85002": {
+   "new": 28,
+   "resolved": 28,
+   "upheld": 8,
+   "partly": 7,
+   "not_upheld": 13
+  },
+  "L85003": {
+   "new": 9,
+   "resolved": 9,
+   "upheld": 2,
+   "partly": 3,
+   "not_upheld": 4
+  },
+  "L85004": {
+   "new": 81,
+   "resolved": 83,
+   "upheld": 9,
+   "partly": 22,
+   "not_upheld": 52
+  },
+  "L85006": {
+   "new": 65,
+   "resolved": 65,
+   "upheld": 6,
+   "partly": 17,
+   "not_upheld": 42
+  },
+  "L85007": {
+   "new": 86,
+   "resolved": 86,
+   "upheld": 21,
+   "partly": 23,
+   "not_upheld": 42
+  },
+  "L85008": {
+   "new": 27,
+   "resolved": 27,
+   "upheld": 9,
+   "partly": 0,
+   "not_upheld": 18
+  },
+  "L85009": {
+   "new": 28,
+   "resolved": 28,
+   "upheld": 6,
+   "partly": 4,
+   "not_upheld": 18
+  },
+  "L85011": {
+   "new": 14,
+   "resolved": 15,
+   "upheld": 5,
+   "partly": 4,
+   "not_upheld": 6
+  },
+  "L85012": {
+   "new": 19,
+   "resolved": 20,
+   "upheld": 2,
+   "partly": 7,
+   "not_upheld": 11
+  },
+  "L85013": {
+   "new": 18,
+   "resolved": 18,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 18
+  },
+  "L85014": {
+   "new": 36,
+   "resolved": 36,
+   "upheld": 8,
+   "partly": 16,
+   "not_upheld": 12
+  },
+  "L85015": {
+   "new": 33,
+   "resolved": 32,
+   "upheld": 11,
+   "partly": 8,
+   "not_upheld": 13
+  },
+  "L85016": {
+   "new": 246,
+   "resolved": 246,
+   "upheld": 55,
+   "partly": 100,
+   "not_upheld": 91
+  },
+  "L85017": {
+   "new": 19,
+   "resolved": 19,
+   "upheld": 3,
+   "partly": 4,
+   "not_upheld": 12
+  },
+  "L85018": {
+   "new": 17,
+   "resolved": 17,
+   "upheld": 3,
+   "partly": 9,
+   "not_upheld": 5
+  },
+  "L85020": {
+   "new": 20,
+   "resolved": 20,
+   "upheld": 3,
+   "partly": 9,
+   "not_upheld": 8
+  },
+  "L85021": {
+   "new": 7,
+   "resolved": 6,
+   "upheld": 1,
+   "partly": 1,
+   "not_upheld": 4
+  },
+  "L85022": {
+   "new": 39,
+   "resolved": 40,
+   "upheld": 16,
+   "partly": 11,
+   "not_upheld": 13
+  },
+  "L85023": {
+   "new": 31,
+   "resolved": 33,
+   "upheld": 4,
+   "partly": 4,
+   "not_upheld": 25
+  },
+  "L85024": {
+   "new": 18,
+   "resolved": 15,
+   "upheld": 6,
+   "partly": 4,
+   "not_upheld": 5
+  },
+  "L85025": {
+   "new": 36,
+   "resolved": 36,
+   "upheld": 5,
+   "partly": 4,
+   "not_upheld": 27
+  },
+  "L85026": {
+   "new": 17,
+   "resolved": 17,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 17
+  },
+  "L85027": {
+   "new": 27,
+   "resolved": 27,
+   "upheld": 2,
+   "partly": 5,
+   "not_upheld": 20
+  },
+  "L85029": {
+   "new": 50,
+   "resolved": 50,
+   "upheld": 7,
+   "partly": 7,
+   "not_upheld": 36
+  },
+  "L85030": {
+   "new": 24,
+   "resolved": 25,
+   "upheld": 4,
+   "partly": 4,
+   "not_upheld": 17
+  },
+  "L85031": {
+   "new": 12,
+   "resolved": 12,
+   "upheld": 3,
+   "partly": 4,
+   "not_upheld": 5
+  },
+  "L85032": {
+   "new": 26,
+   "resolved": 26,
+   "upheld": 3,
+   "partly": 6,
+   "not_upheld": 17
+  },
+  "L85033": {
+   "new": 74,
+   "resolved": 74,
+   "upheld": 7,
+   "partly": 25,
+   "not_upheld": 42
+  },
+  "L85034": {
+   "new": 13,
+   "resolved": 13,
+   "upheld": 1,
+   "partly": 7,
+   "not_upheld": 5
+  },
+  "L85035": {
+   "new": 10,
+   "resolved": 10,
+   "upheld": 3,
+   "partly": 3,
+   "not_upheld": 4
+  },
+  "L85037": {
+   "new": 6,
+   "resolved": 6,
+   "upheld": 1,
+   "partly": 3,
+   "not_upheld": 2
+  },
+  "L85038": {
+   "new": 36,
+   "resolved": 36,
+   "upheld": 5,
+   "partly": 15,
+   "not_upheld": 16
+  },
+  "L85039": {
+   "new": 27,
+   "resolved": 27,
+   "upheld": 3,
+   "partly": 8,
+   "not_upheld": 16
+  },
+  "L85040": {
+   "new": 25,
+   "resolved": 25,
+   "upheld": 2,
+   "partly": 6,
+   "not_upheld": 17
+  },
+  "L85042": {
+   "new": 23,
+   "resolved": 25,
+   "upheld": 7,
+   "partly": 10,
+   "not_upheld": 8
+  },
+  "L85043": {
+   "new": 29,
+   "resolved": 29,
+   "upheld": 7,
+   "partly": 11,
+   "not_upheld": 11
+  },
+  "L85044": {
+   "new": 5,
+   "resolved": 5,
+   "upheld": 1,
+   "partly": 0,
+   "not_upheld": 4
+  },
+  "L85046": {
+   "new": 17,
+   "resolved": 17,
+   "upheld": 3,
+   "partly": 6,
+   "not_upheld": 8
+  },
+  "L85047": {
+   "new": 11,
+   "resolved": 12,
+   "upheld": 3,
+   "partly": 4,
+   "not_upheld": 5
+  },
+  "L85050": {
+   "new": 5,
+   "resolved": 0,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 0
+  },
+  "L85051": {
+   "new": 20,
+   "resolved": 20,
+   "upheld": 7,
+   "partly": 5,
+   "not_upheld": 8
+  },
+  "L85052": {
+   "new": 25,
+   "resolved": 25,
+   "upheld": 2,
+   "partly": 6,
+   "not_upheld": 17
+  },
+  "L85053": {
+   "new": 10,
+   "resolved": 12,
+   "upheld": 3,
+   "partly": 6,
+   "not_upheld": 3
+  },
+  "L85054": {
+   "new": 4,
+   "resolved": 4,
+   "upheld": 1,
+   "partly": 0,
+   "not_upheld": 3
+  },
+  "L85055": {
+   "new": 14,
+   "resolved": 14,
+   "upheld": 6,
+   "partly": 4,
+   "not_upheld": 4
+  },
+  "L85056": {
+   "new": 63,
+   "resolved": 61,
+   "upheld": 18,
+   "partly": 16,
+   "not_upheld": 27
+  },
+  "L85061": {
+   "new": 40,
+   "resolved": 40,
+   "upheld": 9,
+   "partly": 6,
+   "not_upheld": 25
+  },
+  "L85062": {
+   "new": 10,
+   "resolved": 10,
+   "upheld": 2,
+   "partly": 1,
+   "not_upheld": 7
+  },
+  "L85064": {
+   "new": 89,
+   "resolved": 89,
+   "upheld": 42,
+   "partly": 20,
+   "not_upheld": 27
+  },
+  "L85065": {
+   "new": 15,
+   "resolved": 15,
+   "upheld": 2,
+   "partly": 2,
+   "not_upheld": 11
+  },
+  "L85066": {
+   "new": 35,
+   "resolved": 35,
+   "upheld": 6,
+   "partly": 5,
+   "not_upheld": 24
+  },
+  "L85601": {
+   "new": 5,
+   "resolved": 5,
+   "upheld": 1,
+   "partly": 2,
+   "not_upheld": 2
+  },
+  "L85607": {
+   "new": 21,
+   "resolved": 21,
+   "upheld": 5,
+   "partly": 9,
+   "not_upheld": 7
+  },
+  "L85609": {
+   "new": 15,
+   "resolved": 15,
+   "upheld": 5,
+   "partly": 8,
+   "not_upheld": 2
+  },
+  "L85611": {
+   "new": 16,
+   "resolved": 16,
+   "upheld": 2,
+   "partly": 5,
+   "not_upheld": 9
+  },
+  "L85624": {
+   "new": 10,
+   "resolved": 10,
+   "upheld": 0,
+   "partly": 2,
+   "not_upheld": 8
+  },
+  "Y01163": {
+   "new": 13,
+   "resolved": 13,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 13
+  },
+  "L81004": {
+   "new": 54,
+   "resolved": 50,
+   "upheld": 10,
+   "partly": 17,
+   "not_upheld": 23
+  },
+  "L81007": {
+   "new": 135,
+   "resolved": 135,
+   "upheld": 25,
+   "partly": 29,
+   "not_upheld": 81
+  },
+  "L81008": {
+   "new": 18,
+   "resolved": 19,
+   "upheld": 1,
+   "partly": 4,
+   "not_upheld": 14
+  },
+  "L81009": {
+   "new": 24,
+   "resolved": 24,
+   "upheld": 6,
+   "partly": 5,
+   "not_upheld": 13
+  },
+  "L81012": {
+   "new": 145,
+   "resolved": 145,
+   "upheld": 39,
+   "partly": 42,
+   "not_upheld": 64
+  },
+  "L81013": {
+   "new": 27,
+   "resolved": 27,
+   "upheld": 17,
+   "partly": 2,
+   "not_upheld": 8
+  },
+  "L81014": {
+   "new": 45,
+   "resolved": 45,
+   "upheld": 6,
+   "partly": 23,
+   "not_upheld": 16
+  },
+  "L81015": {
+   "new": 66,
+   "resolved": 75,
+   "upheld": 17,
+   "partly": 19,
+   "not_upheld": 39
+  },
+  "L81016": {
+   "new": 16,
+   "resolved": 16,
+   "upheld": 3,
+   "partly": 4,
+   "not_upheld": 9
+  },
+  "L81017": {
+   "new": 55,
+   "resolved": 55,
+   "upheld": 7,
+   "partly": 22,
+   "not_upheld": 26
+  },
+  "L81018": {
+   "new": 37,
+   "resolved": 37,
+   "upheld": 26,
+   "partly": 11,
+   "not_upheld": 0
+  },
+  "L81019": {
+   "new": 104,
+   "resolved": 104,
+   "upheld": 14,
+   "partly": 13,
+   "not_upheld": 77
+  },
+  "L81021": {
+   "new": 15,
+   "resolved": 15,
+   "upheld": 8,
+   "partly": 4,
+   "not_upheld": 3
+  },
+  "L81022": {
+   "new": 57,
+   "resolved": 57,
+   "upheld": 4,
+   "partly": 13,
+   "not_upheld": 40
+  },
+  "L81023": {
+   "new": 41,
+   "resolved": 41,
+   "upheld": 5,
+   "partly": 7,
+   "not_upheld": 29
+  },
+  "L81024": {
+   "new": 48,
+   "resolved": 47,
+   "upheld": 2,
+   "partly": 3,
+   "not_upheld": 42
+  },
+  "L81026": {
+   "new": 87,
+   "resolved": 87,
+   "upheld": 33,
+   "partly": 8,
+   "not_upheld": 46
+  },
+  "L81029": {
+   "new": 15,
+   "resolved": 15,
+   "upheld": 5,
+   "partly": 3,
+   "not_upheld": 7
+  },
+  "L81031": {
+   "new": 41,
+   "resolved": 40,
+   "upheld": 19,
+   "partly": 5,
+   "not_upheld": 16
+  },
+  "L81033": {
+   "new": 88,
+   "resolved": 94,
+   "upheld": 6,
+   "partly": 16,
+   "not_upheld": 72
+  },
+  "L81034": {
+   "new": 38,
+   "resolved": 38,
+   "upheld": 4,
+   "partly": 9,
+   "not_upheld": 25
+  },
+  "L81037": {
+   "new": 61,
+   "resolved": 53,
+   "upheld": 22,
+   "partly": 18,
+   "not_upheld": 13
+  },
+  "L81038": {
+   "new": 9,
+   "resolved": 9,
+   "upheld": 3,
+   "partly": 2,
+   "not_upheld": 4
+  },
+  "L81040": {
+   "new": 58,
+   "resolved": 58,
+   "upheld": 15,
+   "partly": 22,
+   "not_upheld": 21
+  },
+  "L81041": {
+   "new": 7,
+   "resolved": 7,
+   "upheld": 4,
+   "partly": 0,
+   "not_upheld": 3
+  },
+  "L81042": {
+   "new": 13,
+   "resolved": 13,
+   "upheld": 5,
+   "partly": 2,
+   "not_upheld": 6
+  },
+  "L81044": {
+   "new": 6,
+   "resolved": 6,
+   "upheld": 0,
+   "partly": 2,
+   "not_upheld": 4
+  },
+  "L81046": {
+   "new": 46,
+   "resolved": 45,
+   "upheld": 17,
+   "partly": 5,
+   "not_upheld": 23
+  },
+  "L81047": {
+   "new": 29,
+   "resolved": 28,
+   "upheld": 15,
+   "partly": 4,
+   "not_upheld": 9
+  },
+  "L81050": {
+   "new": 8,
+   "resolved": 8,
+   "upheld": 0,
+   "partly": 3,
+   "not_upheld": 5
+  },
+  "L81051": {
+   "new": 68,
+   "resolved": 68,
+   "upheld": 13,
+   "partly": 27,
+   "not_upheld": 28
+  },
+  "L81054": {
+   "new": 25,
+   "resolved": 25,
+   "upheld": 2,
+   "partly": 6,
+   "not_upheld": 17
+  },
+  "L81055": {
+   "new": 48,
+   "resolved": 48,
+   "upheld": 20,
+   "partly": 17,
+   "not_upheld": 11
+  },
+  "L81058": {
+   "new": 19,
+   "resolved": 19,
+   "upheld": 4,
+   "partly": 5,
+   "not_upheld": 10
+  },
+  "L81061": {
+   "new": 27,
+   "resolved": 27,
+   "upheld": 6,
+   "partly": 6,
+   "not_upheld": 15
+  },
+  "L81062": {
+   "new": 18,
+   "resolved": 18,
+   "upheld": 3,
+   "partly": 9,
+   "not_upheld": 6
+  },
+  "L81063": {
+   "new": 32,
+   "resolved": 32,
+   "upheld": 3,
+   "partly": 5,
+   "not_upheld": 24
+  },
+  "L81066": {
+   "new": 61,
+   "resolved": 61,
+   "upheld": 13,
+   "partly": 27,
+   "not_upheld": 21
+  },
+  "L81075": {
+   "new": 70,
+   "resolved": 70,
+   "upheld": 18,
+   "partly": 13,
+   "not_upheld": 39
+  },
+  "L81078": {
+   "new": 27,
+   "resolved": 28,
+   "upheld": 5,
+   "partly": 10,
+   "not_upheld": 13
+  },
+  "L81079": {
+   "new": 105,
+   "resolved": 105,
+   "upheld": 19,
+   "partly": 23,
+   "not_upheld": 63
+  },
+  "L81082": {
+   "new": 43,
+   "resolved": 40,
+   "upheld": 3,
+   "partly": 7,
+   "not_upheld": 30
+  },
+  "L81083": {
+   "new": 6,
+   "resolved": 6,
+   "upheld": 0,
+   "partly": 1,
+   "not_upheld": 5
+  },
+  "L81084": {
+   "new": 36,
+   "resolved": 36,
+   "upheld": 10,
+   "partly": 18,
+   "not_upheld": 8
+  },
+  "L81085": {
+   "new": 6,
+   "resolved": 6,
+   "upheld": 0,
+   "partly": 4,
+   "not_upheld": 2
+  },
+  "L81086": {
+   "new": 179,
+   "resolved": 179,
+   "upheld": 57,
+   "partly": 31,
+   "not_upheld": 91
+  },
+  "L81087": {
+   "new": 21,
+   "resolved": 21,
+   "upheld": 6,
+   "partly": 7,
+   "not_upheld": 8
+  },
+  "L81089": {
+   "new": 67,
+   "resolved": 68,
+   "upheld": 12,
+   "partly": 13,
+   "not_upheld": 43
+  },
+  "L81090": {
+   "new": 57,
+   "resolved": 57,
+   "upheld": 8,
+   "partly": 34,
+   "not_upheld": 15
+  },
+  "L81091": {
+   "new": 6,
+   "resolved": 6,
+   "upheld": 0,
+   "partly": 4,
+   "not_upheld": 2
+  },
+  "L81095": {
+   "new": 16,
+   "resolved": 16,
+   "upheld": 2,
+   "partly": 6,
+   "not_upheld": 8
+  },
+  "L81098": {
+   "new": 16,
+   "resolved": 16,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 16
+  },
+  "L81103": {
+   "new": 29,
+   "resolved": 29,
+   "upheld": 9,
+   "partly": 14,
+   "not_upheld": 6
+  },
+  "L81106": {
+   "new": 18,
+   "resolved": 18,
+   "upheld": 4,
+   "partly": 10,
+   "not_upheld": 4
+  },
+  "L81118": {
+   "new": 86,
+   "resolved": 86,
+   "upheld": 12,
+   "partly": 14,
+   "not_upheld": 60
+  },
+  "L81120": {
+   "new": 10,
+   "resolved": 11,
+   "upheld": 2,
+   "partly": 2,
+   "not_upheld": 7
+  },
+  "L81125": {
+   "new": 38,
+   "resolved": 38,
+   "upheld": 6,
+   "partly": 16,
+   "not_upheld": 16
+  },
+  "L81127": {
+   "new": 35,
+   "resolved": 34,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 34
+  },
+  "L81130": {
+   "new": 16,
+   "resolved": 16,
+   "upheld": 0,
+   "partly": 0,
+   "not_upheld": 16
+  },
+  "L81131": {
+   "new": 44,
+   "resolved": 44,
+   "upheld": 6,
+   "partly": 14,
+   "not_upheld": 24
+  },
+  "L81133": {
+   "new": 18,
+   "resolved": 16,
+   "upheld": 6,
+   "partly": 8,
+   "not_upheld": 2
+  },
+  "L81600": {
+   "new": 24,
+   "resolved": 24,
+   "upheld": 11,
+   "partly": 7,
+   "not_upheld": 6
+  },
+  "L81632": {
+   "new": 51,
+   "resolved": 48,
+   "upheld": 13,
+   "partly": 12,
+   "not_upheld": 23
+  },
+  "L81642": {
+   "new": 27,
+   "resolved": 27,
+   "upheld": 7,
+   "partly": 10,
+   "not_upheld": 10
+  },
+  "L81643": {
+   "new": 41,
+   "resolved": 41,
+   "upheld": 8,
+   "partly": 12,
+   "not_upheld": 21
+  },
+  "L81669": {
+   "new": 83,
+   "resolved": 83,
+   "upheld": 26,
+   "partly": 25,
+   "not_upheld": 32
+  },
+  "L81670": {
+   "new": 13,
+   "resolved": 13,
+   "upheld": 3,
+   "partly": 6,
+   "not_upheld": 4
+  },
+  "Y02578": {
+   "new": 17,
+   "resolved": 17,
+   "upheld": 12,
+   "partly": 2,
+   "not_upheld": 3
+  }
+ },
+ "site": {
+  "RA701": {
+   "new": 320,
+   "resolved": 206,
+   "upheld": 21,
+   "partly": 162,
+   "not_upheld": 23,
+   "subjects": [
+    {
+     "name": "Communications",
+     "count": 170
+    },
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 128
+    },
+    {
+     "name": "Values And Behaviours",
+     "count": 60
+    }
+   ],
+   "name": "BRISTOL ROYAL INFIRMARY",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  },
+  "RA707": {
+   "new": 116,
+   "resolved": 86,
+   "upheld": 19,
+   "partly": 62,
+   "not_upheld": 5,
+   "subjects": [
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 65
+    },
+    {
+     "name": "Communications",
+     "count": 61
+    },
+    {
+     "name": "Values And Behaviours",
+     "count": 22
+    }
+   ],
+   "name": "ST MICHAELS HOSPITAL",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  },
+  "RA708": {
+   "new": 30,
+   "resolved": 16,
+   "upheld": 3,
+   "partly": 13,
+   "not_upheld": 0,
+   "subjects": [
+    {
+     "name": "Communications",
+     "count": 16
+    },
+    {
+     "name": "Admissions Discharge And Transfers",
+     "count": 5
+    },
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 4
+    }
+   ],
+   "name": "BRISTOL EYE HOSPITAL",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  },
+  "RA709": {
+   "new": 24,
+   "resolved": 17,
+   "upheld": 1,
+   "partly": 15,
+   "not_upheld": 1,
+   "subjects": [
+    {
+     "name": "Communications",
+     "count": 6
+    },
+    {
+     "name": "Admissions Discharge And Transfers",
+     "count": 5
+    },
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 5
+    }
+   ],
+   "name": "BRISTOL DENTAL HOSPITAL",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  },
+  "RA710": {
+   "new": 25,
+   "resolved": 18,
+   "upheld": 3,
+   "partly": 13,
+   "not_upheld": 2,
+   "subjects": [
+    {
+     "name": "Communications",
+     "count": 12
+    },
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 5
+    },
+    {
+     "name": "Values And Behaviours",
+     "count": 5
+    }
+   ],
+   "name": "BRISTOL HAEMATOLOGY AND ONCOLOGY CENTRE",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  },
+  "RA723": {
+   "new": 116,
+   "resolved": 83,
+   "upheld": 18,
+   "partly": 59,
+   "not_upheld": 6,
+   "subjects": [
+    {
+     "name": "Communications",
+     "count": 69
+    },
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 35
+    },
+    {
+     "name": "Values And Behaviours",
+     "count": 26
+    }
+   ],
+   "name": "BRISTOL ROYAL HOSPITAL FOR CHILDREN",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  },
+  "RA773": {
+   "new": 5,
+   "resolved": 4,
+   "upheld": 1,
+   "partly": 0,
+   "not_upheld": 3,
+   "subjects": [
+    {
+     "name": "Access To Treatment Or Drugs",
+     "count": 1
+    },
+    {
+     "name": "Appointments",
+     "count": 1
+    },
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 1
+    }
+   ],
+   "name": "SOUTH BRISTOL COMMUNITY HOSPITAL",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  },
+  "RA7C2": {
+   "new": 149,
+   "resolved": 97,
+   "upheld": 17,
+   "partly": 79,
+   "not_upheld": 1,
+   "subjects": [
+    {
+     "name": "Communications",
+     "count": 57
+    },
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 53
+    },
+    {
+     "name": "Values And Behaviours",
+     "count": 38
+    }
+   ],
+   "name": "WESTON GENERAL HOSPITAL",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  }
+ },
+ "org": {
+  "RD1": {
+   "new": 431,
+   "resolved": 409,
+   "upheld": 151,
+   "partly": 207,
+   "not_upheld": 51,
+   "subjects": [
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 271
+    },
+    {
+     "name": "Values And Behaviours",
+     "count": 52
+    },
+    {
+     "name": "Admissions Discharge And Transfers",
+     "count": 42
+    }
+   ],
+   "name": "Royal United Hospitals Bath NHS Foundation Trust",
+   "trust": "Royal United Hospitals Bath NHS Foundation Trust"
+  },
+  "RH5": {
+   "new": 541,
+   "resolved": 554,
+   "upheld": 79,
+   "partly": 390,
+   "not_upheld": 85,
+   "subjects": [
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 87
+    },
+    {
+     "name": "Communications",
+     "count": 45
+    },
+    {
+     "name": "Admissions Discharge And Transfers",
+     "count": 25
+    }
+   ],
+   "name": "Somerset NHS Foundation Trust",
+   "trust": "Somerset NHS Foundation Trust"
+  },
+  "RA7": {
+   "new": 785,
+   "resolved": 527,
+   "upheld": 83,
+   "partly": 403,
+   "not_upheld": 41,
+   "subjects": [
+    {
+     "name": "Communications",
+     "count": 391
+    },
+    {
+     "name": "Patient Care Including Nutrition Hydration",
+     "count": 296
+    },
+    {
+     "name": "Values And Behaviours",
+     "count": 161
+    }
+   ],
+   "name": "University Hospitals Bristol and Weston NHS Foundation Trust",
+   "trust": "University Hospitals Bristol and Weston NHS Foundation Trust"
+  }
+ },
+ "_meta": {
+  "year": "2025-26",
+  "source_file": "complaints.zip",
+  "csv": [
+   "Data on Written Complaints in the NHS 2025-26 Primary Care KO41b - Practice Level.csv",
+   "Data on Written Complaints in the NHS 2025-26 Secondary Care KO41a - Site Level.csv",
+   "Data on Written Complaints in the NHS 2025-26 Secondary Care KO41a - Org Level.csv"
+  ],
+  "processed": "2026-12-05T19:17:22",
+  "raw": [
+   {
+    "file": "raw/complaints_gp_rows.csv",
+    "label": "KO41b 2025-26: GP practice rows for sub-ICBs 11X, 15C, 92G, unchanged"
+   },
+   {
+    "file": "raw/complaints_hospital_site_rows.csv",
+    "label": "KO41a 2025-26: site rows for trusts RA7, RD1, RH5, unchanged"
+   },
+   {
+    "file": "raw/complaints_hospital_org_rows.csv",
+    "label": "KO41a 2025-26: trust rows for RA7, RD1, RH5, unchanged"
+   }
+  ]
+ }
+}

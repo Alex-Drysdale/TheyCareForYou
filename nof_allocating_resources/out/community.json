@@ -1,0 +1,656 @@
+{
+ "2026-08": {
+  "file": "csds-aug26-exp-core-data.zip",
+  "national": 6457910,
+  "report": 6457910,
+  "icb_sum": 6457895,
+  "icb": {
+   "D7T5G": {
+    "name": "NHS ESSEX INTEGRATED CARE BOARD",
+    "attended": 171225
+   },
+   "QE1": {
+    "name": "NHS LANCASHIRE AND SOUTH CUMBRIA INTEGRATED CARE BOARD",
+    "attended": 161305
+   },
+   "QF7": {
+    "name": "NHS SOUTH YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 187540
+   },
+   "QGH": {
+    "name": "NHS HEREFORDSHIRE AND WORCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 98115
+   },
+   "QHL": {
+    "name": "NHS BIRMINGHAM AND SOLIHULL INTEGRATED CARE BOARD",
+    "attended": 168325
+   },
+   "QHM": {
+    "name": "NHS NORTH EAST AND NORTH CUMBRIA INTEGRATED CARE BOARD",
+    "attended": 600665
+   },
+   "QJ2": {
+    "name": "NHS DERBY AND DERBYSHIRE INTEGRATED CARE BOARD",
+    "attended": 142455
+   },
+   "QJK": {
+    "name": "NHS DEVON INTEGRATED CARE BOARD",
+    "attended": 92910
+   },
+   "QJM": {
+    "name": "NHS LINCOLNSHIRE INTEGRATED CARE BOARD",
+    "attended": 83470
+   },
+   "QK1": {
+    "name": "NHS LEICESTER, LEICESTERSHIRE AND RUTLAND INTEGRATED CARE BOARD",
+    "attended": 103930
+   },
+   "QKK": {
+    "name": "NHS SOUTH EAST LONDON INTEGRATED CARE BOARD",
+    "attended": 199090
+   },
+   "QKS": {
+    "name": "NHS KENT AND MEDWAY INTEGRATED CARE BOARD",
+    "attended": 223675
+   },
+   "QMF": {
+    "name": "NHS NORTH EAST LONDON INTEGRATED CARE BOARD",
+    "attended": 214510
+   },
+   "QNC": {
+    "name": "NHS STAFFORDSHIRE AND STOKE-ON-TRENT INTEGRATED CARE BOARD",
+    "attended": 129625
+   },
+   "QOC": {
+    "name": "NHS SHROPSHIRE, TELFORD AND WREKIN INTEGRATED CARE BOARD",
+    "attended": 46925
+   },
+   "QOP": {
+    "name": "NHS GREATER MANCHESTER INTEGRATED CARE BOARD",
+    "attended": 403990
+   },
+   "QOQ": {
+    "name": "NHS HUMBER AND NORTH YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 219960
+   },
+   "QOX": {
+    "name": "NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",
+    "attended": 100485
+   },
+   "QPM": {
+    "name": "NHS NORTHAMPTONSHIRE INTEGRATED CARE BOARD",
+    "attended": 110405
+   },
+   "QR1": {
+    "name": "NHS GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 69225
+   },
+   "QRL": {
+    "name": "NHS HAMPSHIRE AND ISLE OF WIGHT INTEGRATED CARE BOARD",
+    "attended": 168035
+   },
+   "QSL": {
+    "name": "NHS SOMERSET INTEGRATED CARE BOARD",
+    "attended": 78085
+   },
+   "QT1": {
+    "name": "NHS NOTTINGHAM AND NOTTINGHAMSHIRE INTEGRATED CARE BOARD",
+    "attended": 136940
+   },
+   "QT6": {
+    "name": "NHS CORNWALL AND THE ISLES OF SCILLY INTEGRATED CARE BOARD",
+    "attended": 58230
+   },
+   "QUA": {
+    "name": "NHS BLACK COUNTRY INTEGRATED CARE BOARD",
+    "attended": 121075
+   },
+   "QUY": {
+    "name": "NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 97000
+   },
+   "QVV": {
+    "name": "NHS DORSET INTEGRATED CARE BOARD",
+    "attended": 19370
+   },
+   "QWE": {
+    "name": "NHS SOUTH WEST LONDON INTEGRATED CARE BOARD",
+    "attended": 120370
+   },
+   "QWO": {
+    "name": "NHS WEST YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 314250
+   },
+   "QWU": {
+    "name": "NHS COVENTRY AND WARWICKSHIRE INTEGRATED CARE BOARD",
+    "attended": 81785
+   },
+   "QYG": {
+    "name": "NHS CHESHIRE AND MERSEYSIDE INTEGRATED CARE BOARD",
+    "attended": 413155
+   },
+   "S0E4D": {
+    "name": "NHS THAMES VALLEY INTEGRATED CARE BOARD",
+    "attended": 200950
+   },
+   "S1Y5D": {
+    "name": "NHS CENTRAL EAST INTEGRATED CARE BOARD",
+    "attended": 390525
+   },
+   "S9B9J": {
+    "name": "NHS SURREY AND SUSSEX INTEGRATED CARE BOARD",
+    "attended": 227080
+   },
+   "T6Y0W": {
+    "name": "NHS NORFOLK AND SUFFOLK INTEGRATED CARE BOARD",
+    "attended": 190455
+   },
+   "Unknown": {
+    "name": "ICB UNKNOWN",
+    "attended": 1970
+   },
+   "Z9B2Z": {
+    "name": "NHS WEST AND NORTH LONDON INTEGRATED CARE BOARD",
+    "attended": 310790
+   }
+  }
+ },
+ "2026-07": {
+  "file": "csds-jul26-exp-core-data.zip",
+  "national": 7395420,
+  "report": 7395420,
+  "icb_sum": 7395425,
+  "icb": {
+   "D7T5G": {
+    "name": "NHS ESSEX INTEGRATED CARE BOARD",
+    "attended": 202750
+   },
+   "QE1": {
+    "name": "NHS LANCASHIRE AND SOUTH CUMBRIA INTEGRATED CARE BOARD",
+    "attended": 179580
+   },
+   "QF7": {
+    "name": "NHS SOUTH YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 208655
+   },
+   "QGH": {
+    "name": "NHS HEREFORDSHIRE AND WORCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 110350
+   },
+   "QHL": {
+    "name": "NHS BIRMINGHAM AND SOLIHULL INTEGRATED CARE BOARD",
+    "attended": 198720
+   },
+   "QHM": {
+    "name": "NHS NORTH EAST AND NORTH CUMBRIA INTEGRATED CARE BOARD",
+    "attended": 693785
+   },
+   "QJ2": {
+    "name": "NHS DERBY AND DERBYSHIRE INTEGRATED CARE BOARD",
+    "attended": 161460
+   },
+   "QJK": {
+    "name": "NHS DEVON INTEGRATED CARE BOARD",
+    "attended": 111875
+   },
+   "QJM": {
+    "name": "NHS LINCOLNSHIRE INTEGRATED CARE BOARD",
+    "attended": 95140
+   },
+   "QK1": {
+    "name": "NHS LEICESTER, LEICESTERSHIRE AND RUTLAND INTEGRATED CARE BOARD",
+    "attended": 114410
+   },
+   "QKK": {
+    "name": "NHS SOUTH EAST LONDON INTEGRATED CARE BOARD",
+    "attended": 227935
+   },
+   "QKS": {
+    "name": "NHS KENT AND MEDWAY INTEGRATED CARE BOARD",
+    "attended": 248955
+   },
+   "QMF": {
+    "name": "NHS NORTH EAST LONDON INTEGRATED CARE BOARD",
+    "attended": 247175
+   },
+   "QNC": {
+    "name": "NHS STAFFORDSHIRE AND STOKE-ON-TRENT INTEGRATED CARE BOARD",
+    "attended": 147280
+   },
+   "QOC": {
+    "name": "NHS SHROPSHIRE, TELFORD AND WREKIN INTEGRATED CARE BOARD",
+    "attended": 54360
+   },
+   "QOP": {
+    "name": "NHS GREATER MANCHESTER INTEGRATED CARE BOARD",
+    "attended": 462035
+   },
+   "QOQ": {
+    "name": "NHS HUMBER AND NORTH YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 279745
+   },
+   "QOX": {
+    "name": "NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",
+    "attended": 117225
+   },
+   "QPM": {
+    "name": "NHS NORTHAMPTONSHIRE INTEGRATED CARE BOARD",
+    "attended": 130105
+   },
+   "QR1": {
+    "name": "NHS GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 80375
+   },
+   "QRL": {
+    "name": "NHS HAMPSHIRE AND ISLE OF WIGHT INTEGRATED CARE BOARD",
+    "attended": 190555
+   },
+   "QSL": {
+    "name": "NHS SOMERSET INTEGRATED CARE BOARD",
+    "attended": 86445
+   },
+   "QT1": {
+    "name": "NHS NOTTINGHAM AND NOTTINGHAMSHIRE INTEGRATED CARE BOARD",
+    "attended": 152565
+   },
+   "QT6": {
+    "name": "NHS CORNWALL AND THE ISLES OF SCILLY INTEGRATED CARE BOARD",
+    "attended": 65935
+   },
+   "QUA": {
+    "name": "NHS BLACK COUNTRY INTEGRATED CARE BOARD",
+    "attended": 144500
+   },
+   "QUY": {
+    "name": "NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 106130
+   },
+   "QVV": {
+    "name": "NHS DORSET INTEGRATED CARE BOARD",
+    "attended": 23130
+   },
+   "QWE": {
+    "name": "NHS SOUTH WEST LONDON INTEGRATED CARE BOARD",
+    "attended": 162690
+   },
+   "QWO": {
+    "name": "NHS WEST YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 344040
+   },
+   "QWU": {
+    "name": "NHS COVENTRY AND WARWICKSHIRE INTEGRATED CARE BOARD",
+    "attended": 92885
+   },
+   "QYG": {
+    "name": "NHS CHESHIRE AND MERSEYSIDE INTEGRATED CARE BOARD",
+    "attended": 458220
+   },
+   "S0E4D": {
+    "name": "NHS THAMES VALLEY INTEGRATED CARE BOARD",
+    "attended": 226090
+   },
+   "S1Y5D": {
+    "name": "NHS CENTRAL EAST INTEGRATED CARE BOARD",
+    "attended": 441430
+   },
+   "S9B9J": {
+    "name": "NHS SURREY AND SUSSEX INTEGRATED CARE BOARD",
+    "attended": 258655
+   },
+   "T6Y0W": {
+    "name": "NHS NORFOLK AND SUFFOLK INTEGRATED CARE BOARD",
+    "attended": 212330
+   },
+   "Unknown": {
+    "name": "ICB UNKNOWN",
+    "attended": 2420
+   },
+   "Z9B2Z": {
+    "name": "NHS WEST AND NORTH LONDON INTEGRATED CARE BOARD",
+    "attended": 355490
+   }
+  }
+ },
+ "2025-08": {
+  "file": "csds-aug25-exp-core-data.zip",
+  "national": 6290450,
+  "report": 6290450,
+  "icb_sum": 6290445,
+  "icb": {
+   "QE1": {
+    "name": "NHS LANCASHIRE AND SOUTH CUMBRIA INTEGRATED CARE BOARD",
+    "attended": 154345
+   },
+   "QF7": {
+    "name": "NHS SOUTH YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 199145
+   },
+   "QGH": {
+    "name": "NHS HEREFORDSHIRE AND WORCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 87770
+   },
+   "QH8": {
+    "name": "NHS MID AND SOUTH ESSEX INTEGRATED CARE BOARD",
+    "attended": 122265
+   },
+   "QHG": {
+    "name": "NHS BEDFORDSHIRE, LUTON AND MILTON KEYNES INTEGRATED CARE BOARD",
+    "attended": 119190
+   },
+   "QHL": {
+    "name": "NHS BIRMINGHAM AND SOLIHULL INTEGRATED CARE BOARD",
+    "attended": 157180
+   },
+   "QHM": {
+    "name": "NHS NORTH EAST AND NORTH CUMBRIA INTEGRATED CARE BOARD",
+    "attended": 578515
+   },
+   "QJ2": {
+    "name": "NHS DERBY AND DERBYSHIRE INTEGRATED CARE BOARD",
+    "attended": 139765
+   },
+   "QJG": {
+    "name": "NHS SUFFOLK AND NORTH EAST ESSEX INTEGRATED CARE BOARD",
+    "attended": 101425
+   },
+   "QJK": {
+    "name": "NHS DEVON INTEGRATED CARE BOARD",
+    "attended": 62000
+   },
+   "QJM": {
+    "name": "NHS LINCOLNSHIRE INTEGRATED CARE BOARD",
+    "attended": 72245
+   },
+   "QK1": {
+    "name": "NHS LEICESTER, LEICESTERSHIRE AND RUTLAND INTEGRATED CARE BOARD",
+    "attended": 107435
+   },
+   "QKK": {
+    "name": "NHS SOUTH EAST LONDON INTEGRATED CARE BOARD",
+    "attended": 200125
+   },
+   "QKS": {
+    "name": "NHS KENT AND MEDWAY INTEGRATED CARE BOARD",
+    "attended": 208205
+   },
+   "QM7": {
+    "name": "NHS HERTFORDSHIRE AND WEST ESSEX INTEGRATED CARE BOARD",
+    "attended": 178110
+   },
+   "QMF": {
+    "name": "NHS NORTH EAST LONDON INTEGRATED CARE BOARD",
+    "attended": 212720
+   },
+   "QMJ": {
+    "name": "NHS NORTH CENTRAL LONDON INTEGRATED CARE BOARD",
+    "attended": 128605
+   },
+   "QMM": {
+    "name": "NHS NORFOLK AND WAVENEY INTEGRATED CARE BOARD",
+    "attended": 126755
+   },
+   "QNC": {
+    "name": "NHS STAFFORDSHIRE AND STOKE-ON-TRENT INTEGRATED CARE BOARD",
+    "attended": 140185
+   },
+   "QNQ": {
+    "name": "NHS FRIMLEY INTEGRATED CARE BOARD",
+    "attended": 45700
+   },
+   "QNX": {
+    "name": "NHS SUSSEX INTEGRATED CARE BOARD",
+    "attended": 170855
+   },
+   "QOC": {
+    "name": "NHS SHROPSHIRE, TELFORD AND WREKIN INTEGRATED CARE BOARD",
+    "attended": 47175
+   },
+   "QOP": {
+    "name": "NHS GREATER MANCHESTER INTEGRATED CARE BOARD",
+    "attended": 395000
+   },
+   "QOQ": {
+    "name": "NHS HUMBER AND NORTH YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 245685
+   },
+   "QOX": {
+    "name": "NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",
+    "attended": 2465
+   },
+   "QPM": {
+    "name": "NHS NORTHAMPTONSHIRE INTEGRATED CARE BOARD",
+    "attended": 106935
+   },
+   "QR1": {
+    "name": "NHS GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 69860
+   },
+   "QRL": {
+    "name": "NHS HAMPSHIRE AND ISLE OF WIGHT INTEGRATED CARE BOARD",
+    "attended": 155620
+   },
+   "QRV": {
+    "name": "NHS NORTH WEST LONDON INTEGRATED CARE BOARD",
+    "attended": 191355
+   },
+   "QSL": {
+    "name": "NHS SOMERSET INTEGRATED CARE BOARD",
+    "attended": 70905
+   },
+   "QT1": {
+    "name": "NHS NOTTINGHAM AND NOTTINGHAMSHIRE INTEGRATED CARE BOARD",
+    "attended": 141750
+   },
+   "QT6": {
+    "name": "NHS CORNWALL AND THE ISLES OF SCILLY INTEGRATED CARE BOARD",
+    "attended": 59540
+   },
+   "QU9": {
+    "name": "NHS BUCKINGHAMSHIRE, OXFORDSHIRE AND BERKSHIRE WEST INTEGRATED CARE BOARD",
+    "attended": 158380
+   },
+   "QUA": {
+    "name": "NHS BLACK COUNTRY INTEGRATED CARE BOARD",
+    "attended": 161240
+   },
+   "QUE": {
+    "name": "NHS CAMBRIDGESHIRE AND PETERBOROUGH INTEGRATED CARE BOARD",
+    "attended": 92625
+   },
+   "QUY": {
+    "name": "NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 112220
+   },
+   "QVV": {
+    "name": "NHS DORSET INTEGRATED CARE BOARD",
+    "attended": 18665
+   },
+   "QWE": {
+    "name": "NHS SOUTH WEST LONDON INTEGRATED CARE BOARD",
+    "attended": 136255
+   },
+   "QWO": {
+    "name": "NHS WEST YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 282585
+   },
+   "QWU": {
+    "name": "NHS COVENTRY AND WARWICKSHIRE INTEGRATED CARE BOARD",
+    "attended": 90200
+   },
+   "QXU": {
+    "name": "NHS SURREY HEARTLANDS INTEGRATED CARE BOARD",
+    "attended": 62125
+   },
+   "QYG": {
+    "name": "NHS CHESHIRE AND MERSEYSIDE INTEGRATED CARE BOARD",
+    "attended": 374855
+   },
+   "Unknown": {
+    "name": "ICB UNKNOWN",
+    "attended": 2465
+   }
+  }
+ },
+ "2026-08 provisional": {
+  "file": "csds-aug26-exp-prov-data.zip",
+  "national": 6422770,
+  "report": null,
+  "icb_sum": 6422770,
+  "icb": {
+   "D7T5G": {
+    "name": "NHS ESSEX INTEGRATED CARE BOARD",
+    "attended": 176935
+   },
+   "QE1": {
+    "name": "NHS LANCASHIRE AND SOUTH CUMBRIA INTEGRATED CARE BOARD",
+    "attended": 161075
+   },
+   "QF7": {
+    "name": "NHS SOUTH YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 192590
+   },
+   "QGH": {
+    "name": "NHS HEREFORDSHIRE AND WORCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 98215
+   },
+   "QHL": {
+    "name": "NHS BIRMINGHAM AND SOLIHULL INTEGRATED CARE BOARD",
+    "attended": 168200
+   },
+   "QHM": {
+    "name": "NHS NORTH EAST AND NORTH CUMBRIA INTEGRATED CARE BOARD",
+    "attended": 601315
+   },
+   "QJ2": {
+    "name": "NHS DERBY AND DERBYSHIRE INTEGRATED CARE BOARD",
+    "attended": 142490
+   },
+   "QJK": {
+    "name": "NHS DEVON INTEGRATED CARE BOARD",
+    "attended": 92750
+   },
+   "QJM": {
+    "name": "NHS LINCOLNSHIRE INTEGRATED CARE BOARD",
+    "attended": 83485
+   },
+   "QK1": {
+    "name": "NHS LEICESTER, LEICESTERSHIRE AND RUTLAND INTEGRATED CARE BOARD",
+    "attended": 103170
+   },
+   "QKK": {
+    "name": "NHS SOUTH EAST LONDON INTEGRATED CARE BOARD",
+    "attended": 198755
+   },
+   "QKS": {
+    "name": "NHS KENT AND MEDWAY INTEGRATED CARE BOARD",
+    "attended": 223155
+   },
+   "QMF": {
+    "name": "NHS NORTH EAST LONDON INTEGRATED CARE BOARD",
+    "attended": 199340
+   },
+   "QNC": {
+    "name": "NHS STAFFORDSHIRE AND STOKE-ON-TRENT INTEGRATED CARE BOARD",
+    "attended": 129170
+   },
+   "QOC": {
+    "name": "NHS SHROPSHIRE, TELFORD AND WREKIN INTEGRATED CARE BOARD",
+    "attended": 46735
+   },
+   "QOP": {
+    "name": "NHS GREATER MANCHESTER INTEGRATED CARE BOARD",
+    "attended": 402350
+   },
+   "QOQ": {
+    "name": "NHS HUMBER AND NORTH YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 217655
+   },
+   "QOX": {
+    "name": "NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",
+    "attended": 100965
+   },
+   "QPM": {
+    "name": "NHS NORTHAMPTONSHIRE INTEGRATED CARE BOARD",
+    "attended": 105230
+   },
+   "QR1": {
+    "name": "NHS GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 69155
+   },
+   "QRL": {
+    "name": "NHS HAMPSHIRE AND ISLE OF WIGHT INTEGRATED CARE BOARD",
+    "attended": 167930
+   },
+   "QSL": {
+    "name": "NHS SOMERSET INTEGRATED CARE BOARD",
+    "attended": 78325
+   },
+   "QT1": {
+    "name": "NHS NOTTINGHAM AND NOTTINGHAMSHIRE INTEGRATED CARE BOARD",
+    "attended": 136850
+   },
+   "QT6": {
+    "name": "NHS CORNWALL AND THE ISLES OF SCILLY INTEGRATED CARE BOARD",
+    "attended": 57850
+   },
+   "QUA": {
+    "name": "NHS BLACK COUNTRY INTEGRATED CARE BOARD",
+    "attended": 117160
+   },
+   "QUY": {
+    "name": "NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+    "attended": 96660
+   },
+   "QVV": {
+    "name": "NHS DORSET INTEGRATED CARE BOARD",
+    "attended": 19325
+   },
+   "QWE": {
+    "name": "NHS SOUTH WEST LONDON INTEGRATED CARE BOARD",
+    "attended": 119185
+   },
+   "QWO": {
+    "name": "NHS WEST YORKSHIRE INTEGRATED CARE BOARD",
+    "attended": 312805
+   },
+   "QWU": {
+    "name": "NHS COVENTRY AND WARWICKSHIRE INTEGRATED CARE BOARD",
+    "attended": 81205
+   },
+   "QYG": {
+    "name": "NHS CHESHIRE AND MERSEYSIDE INTEGRATED CARE BOARD",
+    "attended": 408920
+   },
+   "S0E4D": {
+    "name": "NHS THAMES VALLEY INTEGRATED CARE BOARD",
+    "attended": 200045
+   },
+   "S1Y5D": {
+    "name": "NHS CENTRAL EAST INTEGRATED CARE BOARD",
+    "attended": 391620
+   },
+   "S9B9J": {
+    "name": "NHS SURREY AND SUSSEX INTEGRATED CARE BOARD",
+    "attended": 226420
+   },
+   "T6Y0W": {
+    "name": "NHS NORFOLK AND SUFFOLK INTEGRATED CARE BOARD",
+    "attended": 189570
+   },
+   "Unknown": {
+    "name": "ICB UNKNOWN",
+    "attended": 1710
+   },
+   "Z9B2Z": {
+    "name": "NHS WEST AND NORTH LONDON INTEGRATED CARE BOARD",
+    "attended": 304455
+   }
+  }
+ },
+ "change": {
+  "mom": -937510,
+  "mom_pct": -12.7,
+  "yoy": 167460,
+  "yoy_pct": 2.7
+ }
+}

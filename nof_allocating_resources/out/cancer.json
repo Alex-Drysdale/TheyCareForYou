@@ -1,0 +1,252 @@
+{
+  "metric": "% of cancers diagnosed at stage 1 or 2, 12-month (NHS Oversight Framework 2026/27)",
+  "source": "raw/cancer/using_rcrd_to_measure_ed_technical_document_cas2610.html",
+  "source_url": "https://digital.nhs.uk/binaries/content/assets/website-assets/national-disease-registration-service/rcrd/using_rcrd_to_measure_ed_technical_document_cas2610.html",
+  "definition": "stage 1-2 / all staged (stage 1-4) cancers in RCRD stageable groups; unknown stage excluded",
+  "report": {
+    "Jul-26": 59.3,
+    "Jun-26": 59.3,
+    "Jul-25": 58.4
+  },
+  "rcrd_staged_cancer_groups": [
+    "Bladder",
+    "Breast",
+    "Cervix",
+    "Colon",
+    "Kidney",
+    "Lung",
+    "Lymphoma",
+    "Melanoma",
+    "Oesophagus",
+    "Ovary",
+    "Pancreas",
+    "Prostate",
+    "Rectal",
+    "Stomach",
+    "Uterus"
+  ],
+  "national_rcrd_quarterly": {
+    "2024-1": {
+      "n_staged": 57070,
+      "n_early": 32486
+    },
+    "2024-2": {
+      "n_staged": 58215,
+      "n_early": 33481
+    },
+    "2024-3": {
+      "n_staged": 58178,
+      "n_early": 34085
+    },
+    "2024-4": {
+      "n_staged": 56856,
+      "n_early": 33092
+    },
+    "2025-1": {
+      "n_staged": 59253,
+      "n_early": 34287
+    },
+    "2025-2": {
+      "n_staged": 60555,
+      "n_early": 35489
+    },
+    "2025-3": {
+      "n_staged": 61933,
+      "n_early": 36658
+    },
+    "2025-4": {
+      "n_staged": 59820,
+      "n_early": 35469
+    },
+    "2026-1": {
+      "n_staged": 58111,
+      "n_early": 34297
+    },
+    "2026-2": {
+      "n_staged": 53134,
+      "n_early": 31761
+    },
+    "2026-3": {
+      "n_staged": 16933,
+      "n_early": 10107
+    }
+  },
+  "national_12m": {
+    "Mar-26 (exact: Apr-25..Mar-26)": {
+      "quarters": [
+        "2025-2",
+        "2025-3",
+        "2025-4",
+        "2026-1"
+      ],
+      "n_early_stage12": 141913,
+      "n_staged": 240419,
+      "pooled_pct": 59.03,
+      "mean_of_quarterly_pct": 59.03
+    },
+    "Jun-26 (exact: Jul-25..Jun-26)": {
+      "quarters": [
+        "2025-3",
+        "2025-4",
+        "2026-1",
+        "2026-2"
+      ],
+      "n_early_stage12": 138185,
+      "n_staged": 232998,
+      "pooled_pct": 59.31,
+      "mean_of_quarterly_pct": 59.32
+    },
+    "Jul-26 (approx: Aug-25..Jul-26, Q3-25 scaled 2/3)": {
+      "quarters": [
+        "2025-3",
+        "2025-4",
+        "2026-1",
+        "2026-2",
+        "2026-3 (Jul only)"
+      ],
+      "n_early_stage12": 136072.7,
+      "n_staged": 229286.7,
+      "pooled_pct": 59.35,
+      "mean_of_quarterly_pct": null
+    },
+    "Jun-25 (exact: Jul-24..Jun-25; nearest to Jul-25)": {
+      "quarters": [
+        "2024-3",
+        "2024-4",
+        "2025-1",
+        "2025-2"
+      ],
+      "n_early_stage12": 136953,
+      "n_staged": 234842,
+      "pooled_pct": 58.32,
+      "mean_of_quarterly_pct": 58.32
+    },
+    "Jul-25 (approx: Q3-24 scaled 2/3, plus Q3-25 scaled 1/3)": {
+      "n_early_stage12": 137810.7,
+      "n_staged": 236093.7,
+      "pooled_pct": 58.37
+    }
+  },
+  "icb_5_groups_by_financial_year_NOT_THE_METRIC": {
+    "QSL": {
+      "2024-2025": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 1216,
+        "n_staged": 2067,
+        "pct": 58.83
+      },
+      "2025-2026": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 1329,
+        "n_staged": 2273,
+        "pct": 58.47
+      },
+      "2026-2027": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 425,
+        "n_staged": 698,
+        "pct": 60.89
+      }
+    },
+    "QOX": {
+      "2024-2025": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 1765,
+        "n_staged": 2810,
+        "pct": 62.81
+      },
+      "2025-2026": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 1848,
+        "n_staged": 2851,
+        "pct": 64.82
+      },
+      "2026-2027": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 411,
+        "n_staged": 697,
+        "pct": 58.97
+      }
+    },
+    "QUY": {
+      "2024-2025": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 1543,
+        "n_staged": 2623,
+        "pct": 58.83
+      },
+      "2025-2026": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 1888,
+        "n_staged": 3054,
+        "pct": 61.82
+      },
+      "2026-2027": {
+        "groups": [
+          "Breast",
+          "Colon",
+          "Lung",
+          "Prostate",
+          "Rectal"
+        ],
+        "n_early_stage12": 627,
+        "n_staged": 964,
+        "pct": 65.04
+      }
+    }
+  },
+  "notes": [
+    "Quarter '2026-3' (16,933 staged, about one month) is INFERRED to be July 2026 only; the document text says RCRD is included 'to June 2026'.",
+    "NDRS guidance page says 13 staged cancer types; RCRD page and this file show 15.",
+    "All-cancer denominator (incl. unstaged/unstageable) is not published in an official file; only staged-only can be tested.",
+    "ICB figures cover only 5 cancer groups by financial year; 2026-2027 is a partial year with uneven completeness (e.g. BSW breast 79 staged vs 781 in 2025-26): not a trend."
+  ]
+}

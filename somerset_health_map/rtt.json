@@ -1,0 +1,741 @@
+{
+ "_meta": {
+  "raw": [
+   {
+    "file": "raw/rtt_rows.csv",
+    "label": "NHS England RTT full extract: every row (all pathway types) for the 8 local providers, unchanged"
+   }
+  ],
+  "source_file": "rtt.zip",
+  "csv": "20260930-RTT-September-2026-full-extract.csv",
+  "period": "September 2026",
+  "processed": "2026-12-05T19:10:10",
+  "providers": [
+   "G3Z1Q",
+   "NFH",
+   "NT238",
+   "NT402",
+   "NTPH1",
+   "RA7",
+   "RD1",
+   "RH5"
+  ]
+ },
+ "G3Z1Q": {
+  "name": "Sulis Hospital Bath (Foxcote Avenue)",
+  "period": "September 2026",
+  "specialties": [
+   {
+    "name": "Trauma and Orthopaedic",
+    "total": 2119,
+    "pct18": 73.1,
+    "median": 10.1,
+    "over52": 2
+   },
+   {
+    "name": "Ear Nose and Throat",
+    "total": 679,
+    "pct18": 45.2,
+    "median": 19.3,
+    "over52": 0
+   },
+   {
+    "name": "General Surgery",
+    "total": 434,
+    "pct18": 62.4,
+    "median": 13.7,
+    "over52": 0
+   },
+   {
+    "name": "Ophthalmology",
+    "total": 360,
+    "pct18": 86.1,
+    "median": 7.1,
+    "over52": 0
+   },
+   {
+    "name": "Urology",
+    "total": 298,
+    "pct18": 62.1,
+    "median": 8.9,
+    "over52": 1
+   },
+   {
+    "name": "Gynaecology",
+    "total": 164,
+    "pct18": 72.6,
+    "median": 7.4,
+    "over52": 0
+   },
+   {
+    "name": "Gastroenterology",
+    "total": 75,
+    "pct18": 97.3,
+    "median": 4.3,
+    "over52": 0
+   },
+   {
+    "name": "Cardiology",
+    "total": 1,
+    "pct18": 100.0,
+    "median": 5.5,
+    "over52": 0
+   },
+   {
+    "name": "Other - Surgicals",
+    "total": 1,
+    "pct18": 100.0,
+    "median": 8.5,
+    "over52": 0
+   },
+   {
+    "name": "Other - Others",
+    "total": 1,
+    "pct18": 100.0,
+    "median": 3.5,
+    "over52": 0
+   }
+  ],
+  "total": 4132,
+  "pct18": 68.2,
+  "median": 11.3,
+  "over52": 3
+ },
+ "NT402": {
+  "name": "Bath Clinic",
+  "period": "September 2026",
+  "specialties": [
+   {
+    "name": "Trauma and Orthopaedic",
+    "total": 528,
+    "pct18": 77.8,
+    "median": 9.8,
+    "over52": 0
+   },
+   {
+    "name": "Ophthalmology",
+    "total": 117,
+    "pct18": 70.9,
+    "median": 11.5,
+    "over52": 0
+   },
+   {
+    "name": "General Surgery",
+    "total": 40,
+    "pct18": 75.0,
+    "median": 11.7,
+    "over52": 0
+   },
+   {
+    "name": "Other - Others",
+    "total": 6,
+    "pct18": 100.0,
+    "median": 2.0,
+    "over52": 0
+   },
+   {
+    "name": "Gastroenterology",
+    "total": 4,
+    "pct18": 100.0,
+    "median": 5.0,
+    "over52": 0
+   }
+  ],
+  "total": 695,
+  "pct18": 76.8,
+  "median": 10.2,
+  "over52": 0
+ },
+ "RD1": {
+  "name": "Royal United Hospitals Bath NHS Foundation Trust",
+  "period": "September 2026",
+  "specialties": [
+   {
+    "name": "Other - Medicals",
+    "total": 4418,
+    "pct18": 74.4,
+    "median": 10.6,
+    "over52": 26
+   },
+   {
+    "name": "Cardiology",
+    "total": 4122,
+    "pct18": 65.7,
+    "median": 13.7,
+    "over52": 3
+   },
+   {
+    "name": "General Surgery",
+    "total": 3764,
+    "pct18": 64.6,
+    "median": 14.1,
+    "over52": 23
+   },
+   {
+    "name": "Ear Nose and Throat",
+    "total": 3688,
+    "pct18": 54.8,
+    "median": 16.4,
+    "over52": 36
+   },
+   {
+    "name": "Gynaecology",
+    "total": 3295,
+    "pct18": 76.5,
+    "median": 11.1,
+    "over52": 2
+   },
+   {
+    "name": "Dermatology",
+    "total": 3225,
+    "pct18": 80.8,
+    "median": 8.6,
+    "over52": 0
+   },
+   {
+    "name": "Ophthalmology",
+    "total": 2876,
+    "pct18": 84.9,
+    "median": 8.0,
+    "over52": 0
+   },
+   {
+    "name": "Oral Surgery",
+    "total": 2870,
+    "pct18": 47.8,
+    "median": 19.0,
+    "over52": 20
+   },
+   {
+    "name": "Gastroenterology",
+    "total": 2790,
+    "pct18": 78.9,
+    "median": 11.1,
+    "over52": 3
+   },
+   {
+    "name": "Trauma and Orthopaedic",
+    "total": 2629,
+    "pct18": 68.7,
+    "median": 13.5,
+    "over52": 16
+   },
+   {
+    "name": "Urology",
+    "total": 2176,
+    "pct18": 74.4,
+    "median": 10.4,
+    "over52": 3
+   },
+   {
+    "name": "Other - Surgicals",
+    "total": 1799,
+    "pct18": 75.0,
+    "median": 10.2,
+    "over52": 4
+   },
+   {
+    "name": "Other - Paediatrics",
+    "total": 1370,
+    "pct18": 43.5,
+    "median": 20.5,
+    "over52": 6
+   },
+   {
+    "name": "Rheumatology",
+    "total": 1315,
+    "pct18": 67.5,
+    "median": 10.6,
+    "over52": 0
+   },
+   {
+    "name": "Neurology",
+    "total": 1231,
+    "pct18": 59.1,
+    "median": 13.0,
+    "over52": 0
+   },
+   {
+    "name": "Other - Others",
+    "total": 700,
+    "pct18": 96.0,
+    "median": 6.8,
+    "over52": 0
+   },
+   {
+    "name": "Respiratory Medicine",
+    "total": 417,
+    "pct18": 96.4,
+    "median": 7.6,
+    "over52": 0
+   },
+   {
+    "name": "Elderly Medicine",
+    "total": 151,
+    "pct18": 95.4,
+    "median": 7.0,
+    "over52": 0
+   },
+   {
+    "name": "General Internal Medicine",
+    "total": 17,
+    "pct18": 100.0,
+    "median": 3.5,
+    "over52": 0
+   }
+  ],
+  "total": 42853,
+  "pct18": 69.6,
+  "median": 12.2,
+  "over52": 142
+ },
+ "NT238": {
+  "name": "Nuffield Health, Taunton Hospital",
+  "period": "September 2026",
+  "specialties": [
+   {
+    "name": "Trauma and Orthopaedic",
+    "total": 605,
+    "pct18": 43.3,
+    "median": 20.4,
+    "over52": 3
+   }
+  ],
+  "total": 605,
+  "pct18": 43.3,
+  "median": 20.4,
+  "over52": 3
+ },
+ "NTPH1": {
+  "name": "Practice Plus Group Hospital - Shepton Mallet",
+  "period": "September 2026",
+  "specialties": [
+   {
+    "name": "Trauma and Orthopaedic",
+    "total": 1495,
+    "pct18": 62.3,
+    "median": 14.5,
+    "over52": 8
+   },
+   {
+    "name": "Ophthalmology",
+    "total": 697,
+    "pct18": 83.5,
+    "median": 7.8,
+    "over52": 13
+   },
+   {
+    "name": "General Surgery",
+    "total": 261,
+    "pct18": 76.6,
+    "median": 10.1,
+    "over52": 1
+   },
+   {
+    "name": "Ear Nose and Throat",
+    "total": 211,
+    "pct18": 66.8,
+    "median": 13.2,
+    "over52": 6
+   },
+   {
+    "name": "Gastroenterology",
+    "total": 193,
+    "pct18": 100.0,
+    "median": 4.0,
+    "over52": 0
+   },
+   {
+    "name": "Gynaecology",
+    "total": 95,
+    "pct18": 64.2,
+    "median": 13.5,
+    "over52": 1
+   },
+   {
+    "name": "Urology",
+    "total": 69,
+    "pct18": 89.9,
+    "median": 8.3,
+    "over52": 1
+   }
+  ],
+  "total": 3021,
+  "pct18": 71.8,
+  "median": 11.1,
+  "over52": 30
+ },
+ "RH5": {
+  "name": "Somerset NHS Foundation Trust",
+  "period": "September 2026",
+  "specialties": [
+   {
+    "name": "Trauma and Orthopaedic",
+    "total": 9217,
+    "pct18": 61.5,
+    "median": 13.2,
+    "over52": 372
+   },
+   {
+    "name": "Other - Surgicals",
+    "total": 5937,
+    "pct18": 61.5,
+    "median": 12.8,
+    "over52": 266
+   },
+   {
+    "name": "Ear Nose and Throat",
+    "total": 4725,
+    "pct18": 52.7,
+    "median": 16.8,
+    "over52": 189
+   },
+   {
+    "name": "Gynaecology",
+    "total": 4169,
+    "pct18": 53.9,
+    "median": 16.4,
+    "over52": 88
+   },
+   {
+    "name": "Other - Medicals",
+    "total": 3931,
+    "pct18": 73.0,
+    "median": 9.6,
+    "over52": 26
+   },
+   {
+    "name": "Dermatology",
+    "total": 3838,
+    "pct18": 75.8,
+    "median": 8.3,
+    "over52": 83
+   },
+   {
+    "name": "Oral Surgery",
+    "total": 3389,
+    "pct18": 34.6,
+    "median": 25.6,
+    "over52": 316
+   },
+   {
+    "name": "Urology",
+    "total": 3257,
+    "pct18": 53.5,
+    "median": 16.1,
+    "over52": 269
+   },
+   {
+    "name": "Ophthalmology",
+    "total": 3244,
+    "pct18": 76.7,
+    "median": 9.3,
+    "over52": 15
+   },
+   {
+    "name": "General Surgery",
+    "total": 2539,
+    "pct18": 67.8,
+    "median": 11.3,
+    "over52": 70
+   },
+   {
+    "name": "Cardiology",
+    "total": 2414,
+    "pct18": 79.5,
+    "median": 10.0,
+    "over52": 7
+   },
+   {
+    "name": "Gastroenterology",
+    "total": 2195,
+    "pct18": 70.3,
+    "median": 10.5,
+    "over52": 16
+   },
+   {
+    "name": "Neurology",
+    "total": 1956,
+    "pct18": 78.0,
+    "median": 9.4,
+    "over52": 8
+   },
+   {
+    "name": "Respiratory Medicine",
+    "total": 1605,
+    "pct18": 84.3,
+    "median": 8.2,
+    "over52": 0
+   },
+   {
+    "name": "Other - Paediatrics",
+    "total": 1206,
+    "pct18": 69.5,
+    "median": 10.4,
+    "over52": 19
+   },
+   {
+    "name": "Rheumatology",
+    "total": 967,
+    "pct18": 55.7,
+    "median": 14.5,
+    "over52": 16
+   },
+   {
+    "name": "Elderly Medicine",
+    "total": 715,
+    "pct18": 71.2,
+    "median": 10.6,
+    "over52": 4
+   },
+   {
+    "name": "Other - Others",
+    "total": 266,
+    "pct18": 98.1,
+    "median": 5.2,
+    "over52": 0
+   },
+   {
+    "name": "Plastic Surgery",
+    "total": 214,
+    "pct18": 82.7,
+    "median": 10.6,
+    "over52": 0
+   },
+   {
+    "name": "General Internal Medicine",
+    "total": 57,
+    "pct18": 70.2,
+    "median": 11.5,
+    "over52": 0
+   },
+   {
+    "name": "Cardiothoracic Surgery",
+    "total": 18,
+    "pct18": 100.0,
+    "median": 2.0,
+    "over52": 0
+   }
+  ],
+  "total": 55859,
+  "pct18": 63.9,
+  "median": 12.2,
+  "over52": 1764
+ },
+ "NFH": {
+  "name": "Somerset Surgical Services",
+  "period": "September 2026",
+  "specialties": [
+   {
+    "name": "Oral Surgery",
+    "total": 1194,
+    "pct18": 78.1,
+    "median": 7.3,
+    "over52": 0
+   },
+   {
+    "name": "Ophthalmology",
+    "total": 430,
+    "pct18": 82.3,
+    "median": 10.3,
+    "over52": 0
+   },
+   {
+    "name": "Trauma and Orthopaedic",
+    "total": 124,
+    "pct18": 63.7,
+    "median": 12.7,
+    "over52": 1
+   },
+   {
+    "name": "Plastic Surgery",
+    "total": 113,
+    "pct18": 98.2,
+    "median": 5.8,
+    "over52": 0
+   },
+   {
+    "name": "Other - Surgicals",
+    "total": 1,
+    "pct18": 100.0,
+    "median": 0.5,
+    "over52": 0
+   }
+  ],
+  "total": 1862,
+  "pct18": 79.3,
+  "median": 8.1,
+  "over52": 1
+ },
+ "RA7": {
+  "name": "Bristol NHS Foundation Trust",
+  "period": "September 2026",
+  "specialties": [
+   {
+    "name": "Other - Surgicals",
+    "total": 10469,
+    "pct18": 74.6,
+    "median": 9.5,
+    "over52": 89
+   },
+   {
+    "name": "Gynaecology",
+    "total": 10312,
+    "pct18": 60.9,
+    "median": 13.6,
+    "over52": 41
+   },
+   {
+    "name": "Other - Medicals",
+    "total": 9511,
+    "pct18": 78.2,
+    "median": 9.2,
+    "over52": 0
+   },
+   {
+    "name": "Other - Paediatrics",
+    "total": 9362,
+    "pct18": 56.4,
+    "median": 15.4,
+    "over52": 204
+   },
+   {
+    "name": "Trauma and Orthopaedic",
+    "total": 8860,
+    "pct18": 60.5,
+    "median": 14.4,
+    "over52": 96
+   },
+   {
+    "name": "Ophthalmology",
+    "total": 7411,
+    "pct18": 75.8,
+    "median": 8.2,
+    "over52": 1
+   },
+   {
+    "name": "Cardiology",
+    "total": 6699,
+    "pct18": 59.9,
+    "median": 13.5,
+    "over52": 0
+   },
+   {
+    "name": "Ear Nose and Throat",
+    "total": 5680,
+    "pct18": 64.2,
+    "median": 12.7,
+    "over52": 0
+   },
+   {
+    "name": "Dermatology",
+    "total": 5610,
+    "pct18": 80.1,
+    "median": 8.0,
+    "over52": 1
+   },
+   {
+    "name": "Urology",
+    "total": 5508,
+    "pct18": 75.9,
+    "median": 9.8,
+    "over52": 0
+   },
+   {
+    "name": "Neurology",
+    "total": 4637,
+    "pct18": 68.5,
+    "median": 12.0,
+    "over52": 1
+   },
+   {
+    "name": "Plastic Surgery",
+    "total": 3012,
+    "pct18": 69.0,
+    "median": 10.0,
+    "over52": 35
+   },
+   {
+    "name": "Oral Surgery",
+    "total": 2287,
+    "pct18": 64.6,
+    "median": 12.8,
+    "over52": 6
+   },
+   {
+    "name": "Respiratory Medicine",
+    "total": 1934,
+    "pct18": 78.0,
+    "median": 8.6,
+    "over52": 0
+   },
+   {
+    "name": "Rheumatology",
+    "total": 1833,
+    "pct18": 64.6,
+    "median": 11.4,
+    "over52": 0
+   },
+   {
+    "name": "Gastroenterology",
+    "total": 1640,
+    "pct18": 81.7,
+    "median": 7.6,
+    "over52": 3
+   },
+   {
+    "name": "Neurosurgical",
+    "total": 1286,
+    "pct18": 74.3,
+    "median": 9.6,
+    "over52": 1
+   },
+   {
+    "name": "General Surgery",
+    "total": 681,
+    "pct18": 75.5,
+    "median": 11.2,
+    "over52": 1
+   },
+   {
+    "name": "Cardiothoracic Surgery",
+    "total": 492,
+    "pct18": 75.4,
+    "median": 10.7,
+    "over52": 0
+   },
+   {
+    "name": "Other - Others",
+    "total": 449,
+    "pct18": 85.1,
+    "median": 2.2,
+    "over52": 0
+   },
+   {
+    "name": "Elderly Medicine",
+    "total": 347,
+    "pct18": 93.9,
+    "median": 6.0,
+    "over52": 0
+   },
+   {
+    "name": "Other - Mental Healths",
+    "total": 17,
+    "pct18": 94.1,
+    "median": 3.2,
+    "over52": 0
+   },
+   {
+    "name": "General Internal Medicine",
+    "total": 1,
+    "pct18": 0.0,
+    "median": 27.5,
+    "over52": 0
+   }
+  ],
+  "total": 98038,
+  "pct18": 68.8,
+  "median": 11.0,
+  "over52": 479
+ }
+}

@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Musgrove Park Hospital",
+  "postcode": "TA1 5DA",
+  "kind": "Acute",
+  "operator": "Somerset NHS FT",
+  "note": "Major hospital with A&E",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Yeovil District Hospital",
+  "postcode": "BA21 4AT",
+  "kind": "Acute",
+  "operator": "Somerset NHS FT",
+  "note": "Major hospital with A&E",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Bridgwater Community Hospital",
+  "postcode": "TA6 4GU",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "Urgent Treatment Centre",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Burnham-on-Sea War Memorial Hospital",
+  "postcode": "TA8 1ED",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Chard Hospital",
+  "postcode": "TA20 1NF",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Crewkerne Hospital",
+  "postcode": "TA18 8BG",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Frome Community Hospital",
+  "postcode": "BA11 2FH",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Minehead Community Hospital",
+  "postcode": "TA24 6DF",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Shepton Mallet Community Hospital",
+  "postcode": "BA4 4PG",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "South Petherton Hospital",
+  "postcode": "TA13 5AR",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Wellington & District Cottage Hospital",
+  "postcode": "TA21 8QQ",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "West Mendip Community Hospital",
+  "postcode": "BA6 8JD",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "Community urgent care",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Williton Hospital",
+  "postcode": "TA4 4RA",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Wincanton Community Hospital",
+  "postcode": "BA9 9DQ",
+  "kind": "Community",
+  "operator": "Somerset NHS FT",
+  "note": "",
+  "rtt_provider_code": "RH5"
+ },
+ {
+  "name": "Shepton Mallet Treatment Centre",
+  "postcode": "BA4 4LP",
+  "kind": "Treatment centre",
+  "operator": "Independent (NHS-funded)",
+  "note": "Planned surgery",
+  "rtt_provider_code": "NTPH1"
+ },
+ {
+  "name": "Nuffield Health Taunton Hospital",
+  "postcode": "TA2 6AN",
+  "kind": "Independent",
+  "operator": "Nuffield Health",
+  "note": "",
+  "rtt_provider_code": "NT238"
+ },
+ {
+  "name": "Trinity Hospital, Taunton",
+  "postcode": "TA1 3JG",
+  "kind": "Independent",
+  "operator": "Independent",
+  "note": "",
+  "rtt_provider_code": ""
+ },
+ {
+  "name": "Wellesley Hospital, Wellington",
+  "postcode": "TA21 9FF",
+  "kind": "Independent",
+  "operator": "Independent",
+  "note": "",
+  "rtt_provider_code": ""
+ },
+ {
+  "name": "Butleigh Hospital",
+  "postcode": "BA6 8TF",
+  "kind": "Independent",
+  "operator": "Independent",
+  "note": "",
+  "rtt_provider_code": ""
+ },
+ {
+  "name": "Royal United Hospital Bath",
+  "postcode": "BA1 3NG",
+  "kind": "Acute",
+  "operator": "Royal United Hospitals Bath NHS FT",
+  "note": "Major hospital with A&E; includes the Royal National Hospital for Rheumatic Diseases",
+  "rtt_provider_code": "RD1"
+ },
+ {
+  "name": "Paulton Hospital",
+  "postcode": "BS39 7SB",
+  "kind": "Community",
+  "operator": "NHS",
+  "note": "",
+  "rtt_provider_code": "RD1"
+ },
+ {
+  "name": "St Martin's Hospital, Bath",
+  "postcode": "BA2 5RP",
+  "kind": "Community",
+  "operator": "NHS",
+  "note": "",
+  "rtt_provider_code": "RD1"
+ },
+ {
+  "name": "Sulis Hospital Bath",
+  "postcode": "BA2 8SF",
+  "kind": "Independent",
+  "operator": "Owned by RUH Bath NHS FT",
+  "note": "Private and NHS planned care",
+  "rtt_provider_code": "G3Z1Q"
+ },
+ {
+  "name": "The Bath Clinic",
+  "postcode": "BA2 7BR",
+  "kind": "Independent",
+  "operator": "Circle Health Group",
+  "note": "",
+  "rtt_provider_code": "NT402"
+ },
+ {
+  "name": "Weston General Hospital",
+  "postcode": "BS23 4TQ",
+  "kind": "Acute",
+  "operator": "Bristol NHS FT",
+  "note": "A&E (check opening hours)",
+  "rtt_provider_code": "RA7"
+ },
+ {
+  "name": "Clevedon Hospital",
+  "postcode": "BS21 6BS",
+  "kind": "Community",
+  "operator": "Bristol NHS FT",
+  "note": "Outpatient clinics",
+  "rtt_provider_code": "RA7"
+ }
+]

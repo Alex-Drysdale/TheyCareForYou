@@ -1,0 +1,210 @@
+{
+  "definition": "% of clinically urgent GP appointments that take place on the same day (NOF 2026/27, IPR Nov 2026).\n\nSource: NHS England, Appointments in General Practice (Official Statistics in Development).\nDefinition used by the publication (Table 1a note 11 / Table 3i note 1):\n  clinically urgent = NATIONAL_CATEGORY 'General Consultation Acute'\n  numerator   = those with TIME_BETWEEN_BOOK_AND_APPT = 'Same Day'\n  denominator = all of them (all appointment statuses, HCP types, modes; incl. 'Unknown / Data Quality')\n  scope       = activity in GP practice appointment systems (PCN-system activity not included).",
+  "months": {
+    "2026-09": {
+      "national": {
+        "name": "England",
+        "same_day": 5323545,
+        "total": 6785592,
+        "pct_published": 78.454,
+        "pct": 78.454
+      },
+      "icbs": {
+        "QSL": {
+          "name": "NHS Somerset Integrated Care Board",
+          "same_day": 48425,
+          "total": 58644,
+          "pct_published": 82.575,
+          "pct": 82.575,
+          "short": "Somerset"
+        },
+        "QOX": {
+          "name": "NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",
+          "same_day": 75105,
+          "total": 93481,
+          "pct_published": 80.343,
+          "pct": 80.343,
+          "short": "BSW"
+        },
+        "QUY": {
+          "name": "NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",
+          "same_day": 72989,
+          "total": 86664,
+          "pct_published": 84.221,
+          "pct": 84.221,
+          "short": "BNSSG"
+        }
+      },
+      "source": "Sep-26 release (29 Oct 2026), Table 3i"
+    },
+    "2026-08": {
+      "national": {
+        "name": "England",
+        "same_day": 4448498,
+        "total": 5717524,
+        "pct_published": 77.805,
+        "pct": 77.805
+      },
+      "icbs": {
+        "QSL": {
+          "name": "NHS Somerset Integrated Care Board",
+          "same_day": 40776,
+          "total": 48857,
+          "pct_published": 83.46,
+          "pct": 83.46,
+          "short": "Somerset"
+        },
+        "QOX": {
+          "name": "NHS Bath and North East Somerset, Swindon and Wiltshire Integrated Care Board",
+          "same_day": 61197,
+          "total": 75690,
+          "pct_published": 80.852,
+          "pct": 80.852,
+          "short": "BSW"
+        },
+        "QUY": {
+          "name": "NHS Bristol, North Somerset and South Gloucestershire Integrated Care Board",
+          "same_day": 63461,
+          "total": 75377,
+          "pct_published": 84.191,
+          "pct": 84.191,
+          "short": "BNSSG"
+        }
+      },
+      "source": "Aug-26 release (24 Sep 2026), Table 3i"
+    },
+    "2025-09": {
+      "national": {
+        "same_day": 4192922,
+        "total": 5765328,
+        "pct": 72.727
+      },
+      "icbs": {
+        "QSL": {
+          "same_day": 44991,
+          "total": 59023,
+          "pct": 76.226,
+          "short": "Somerset"
+        },
+        "QOX": {
+          "same_day": 57555,
+          "total": 77239,
+          "pct": 74.515,
+          "short": "BSW"
+        },
+        "QUY": {
+          "same_day": 69355,
+          "total": 90761,
+          "pct": 76.415,
+          "short": "BNSSG"
+        }
+      },
+      "source": "Sep-25 release (30 Oct 2025), practice crosstab",
+      "national_revised_sep26_release": {
+        "pct": 74.559,
+        "total": 6135170,
+        "same_day_implied": 4574321
+      },
+      "note": "national/icbs = original Sep-25 extract (crosstab); national_revised_sep26_release matches the IPR"
+    }
+  },
+  "table1a_series_oct26_release": {
+    "2026-10": 78.751,
+    "2026-09": 78.697,
+    "2026-08": 78.221,
+    "2026-07": 77.545,
+    "2026-06": 77.517,
+    "2026-05": 76.869,
+    "2026-04": 75.879,
+    "2026-03": 74.363,
+    "2026-02": 73.826,
+    "2026-01": 74.873,
+    "2025-12": 75.57,
+    "2025-11": 73.87,
+    "2025-10": 73.699,
+    "2025-09": 74.711,
+    "2025-08": 74.589,
+    "2025-07": 74.082,
+    "2025-06": 74.407,
+    "2025-05": 73.861,
+    "2025-04": 74.046,
+    "2025-03": 74.146,
+    "2025-02": 73.985,
+    "2025-01": 75.027,
+    "2024-12": 75.846,
+    "2024-11": 73.427,
+    "2024-10": 72.876,
+    "2024-09": 74.044,
+    "2024-08": 74.326,
+    "2024-07": 73.733,
+    "2024-06": 73.785,
+    "2024-05": 73.55
+  },
+  "oct26_table3i_national": {
+    "name": "England",
+    "same_day": 5386222,
+    "total": 6839595,
+    "pct_published": 78.751,
+    "pct": 78.751
+  },
+  "table1a_series_sep26_release": {
+    "2026-09": 78.454,
+    "2026-08": 77.972,
+    "2026-07": 77.299,
+    "2026-06": 77.278,
+    "2026-05": 76.659,
+    "2026-04": 75.687,
+    "2026-03": 74.142,
+    "2026-02": 73.579,
+    "2026-01": 74.631,
+    "2025-12": 75.344,
+    "2025-11": 73.623,
+    "2025-10": 73.541,
+    "2025-09": 74.559,
+    "2025-08": 74.438,
+    "2025-07": 73.847,
+    "2025-06": 74.177,
+    "2025-05": 73.861,
+    "2025-04": 74.046,
+    "2025-03": 74.146,
+    "2025-02": 73.985,
+    "2025-01": 75.027,
+    "2024-12": 75.846,
+    "2024-11": 73.427,
+    "2024-10": 72.876,
+    "2024-09": 74.044,
+    "2024-08": 74.326,
+    "2024-07": 73.733,
+    "2024-06": 73.785,
+    "2024-05": 73.55,
+    "2024-04": 74.031
+  },
+  "national_overview_gca_denominators": {
+    "SEP2026": 6785592,
+    "AUG2026": 5745745,
+    "SEP2025": 6135170
+  },
+  "comparison": {
+    "2026-09": {
+      "report": 78.5,
+      "ours": 78.454,
+      "ours_1dp": 78.5,
+      "table1a_sep26_release": 78.454,
+      "match_1dp": true
+    },
+    "2026-08": {
+      "report": 78.0,
+      "ours": 77.805,
+      "ours_1dp": 77.8,
+      "table1a_sep26_release": 77.972,
+      "match_1dp": true
+    },
+    "2025-09": {
+      "report": 74.6,
+      "ours": 72.727,
+      "ours_1dp": 72.7,
+      "table1a_sep26_release": 74.559,
+      "match_1dp": true
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "metric": "MHS107b: % adult and older adult acute admissions with no contact with MH services in the prior year (rolling quarter)",
+  "numerator": "MHS106b",
+  "denominator": "MHS106",
+  "notes": [
+    "Published measure is already a pooled rolling quarter (3 months); single-month counts are not published, so mean-of-monthly-% is not computable.",
+    "Age filter in metadata: 'All ages'; 'adult' comes from bed type (adult and older adult acute); exact bed-type codes only in NHS England GitHub code (not checked).",
+    "ICB breakdown: 'ICB of GP Practice or Residence'. ICB counts rounded to nearest 5, '*' suppressed; ICB % rounded to integer and computed from unrounded counts.",
+    "IPR Sep-25 value matches the Performance (first-published) file, not the End of Year Final refresh."
+  ],
+  "periods": {
+    "Sep-26": {
+      "file": "MHSDS Data_SepPerf_2026.zip",
+      "publication": "Performance Sep 2026, published 2026-11-12",
+      "reporting_period": "01/07/2026-30/09/2026",
+      "status": "Performance",
+      "england": {
+        "admissions_MHS106": 15903.0,
+        "with_contact_MHS106a": 14389.0,
+        "no_contact_MHS106b": 1514.0,
+        "published_pct_MHS107b": 9.520216,
+        "pooled_pct": 9.5202,
+        "pooled_pct_1dp": 9.5
+      },
+      "report_pct": 9.5,
+      "icb": {
+        "QOX": {
+          "name": "Bath and North East Somerset, Swindon and Wiltshire",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 165.0,
+          "no_contact_MHS106b_r5": 20.0,
+          "published_pct_MHS107b": 11.0,
+          "pct_from_rounded_counts_indicative_only": 12.1212
+        },
+        "QSL": {
+          "name": "Somerset",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 100.0,
+          "no_contact_MHS106b_r5": 10.0,
+          "published_pct_MHS107b": 9.0,
+          "pct_from_rounded_counts_indicative_only": 10.0
+        },
+        "QUY": {
+          "name": "Bristol, North Somerset and South Gloucestershire",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 190.0,
+          "no_contact_MHS106b_r5": 30.0,
+          "published_pct_MHS107b": 16.0,
+          "pct_from_rounded_counts_indicative_only": 15.7895
+        }
+      },
+      "match_1dp": true
+    },
+    "Aug-26": {
+      "file": "MHSDS Data_AugPerf_2026.zip",
+      "publication": "Performance Aug 2026, published 2026-10-08",
+      "reporting_period": "01/06/2026-31/08/2026",
+      "status": "Performance",
+      "england": {
+        "admissions_MHS106": 16220.0,
+        "with_contact_MHS106a": 14645.0,
+        "no_contact_MHS106b": 1575.0,
+        "published_pct_MHS107b": 9.710235,
+        "pooled_pct": 9.7102,
+        "pooled_pct_1dp": 9.7
+      },
+      "report_pct": 9.7,
+      "icb": {
+        "QOX": {
+          "name": "Bath and North East Somerset, Swindon and Wiltshire",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 175.0,
+          "no_contact_MHS106b_r5": 20.0,
+          "published_pct_MHS107b": 12.0,
+          "pct_from_rounded_counts_indicative_only": 11.4286
+        },
+        "QSL": {
+          "name": "Somerset",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 105.0,
+          "no_contact_MHS106b_r5": 10.0,
+          "published_pct_MHS107b": 8.0,
+          "pct_from_rounded_counts_indicative_only": 9.5238
+        },
+        "QUY": {
+          "name": "Bristol, North Somerset and South Gloucestershire",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 210.0,
+          "no_contact_MHS106b_r5": 40.0,
+          "published_pct_MHS107b": 18.0,
+          "pct_from_rounded_counts_indicative_only": 19.0476
+        }
+      },
+      "match_1dp": true
+    },
+    "Sep-25 (performance)": {
+      "file": "MHSDS Data_SepPerf_2025.zip",
+      "publication": "Performance Sep 2025, published 2025-11-13",
+      "reporting_period": "01/07/2025-30/09/2025",
+      "status": "Performance",
+      "england": {
+        "admissions_MHS106": 15882.0,
+        "with_contact_MHS106a": 14124.0,
+        "no_contact_MHS106b": 1758.0,
+        "published_pct_MHS107b": 11.069135,
+        "pooled_pct": 11.0691,
+        "pooled_pct_1dp": 11.1
+      },
+      "report_pct": 11.1,
+      "icb": {
+        "QOX": {
+          "name": "Bath and North East Somerset, Swindon and Wiltshire",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 165.0,
+          "no_contact_MHS106b_r5": 10.0,
+          "published_pct_MHS107b": 7.0,
+          "pct_from_rounded_counts_indicative_only": 6.0606
+        },
+        "QSL": {
+          "name": "Somerset",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 120.0,
+          "no_contact_MHS106b_r5": 15.0,
+          "published_pct_MHS107b": 12.0,
+          "pct_from_rounded_counts_indicative_only": 12.5
+        },
+        "QUY": {
+          "name": "Bristol, North Somerset and South Gloucestershire",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 205.0,
+          "no_contact_MHS106b_r5": 30.0,
+          "published_pct_MHS107b": 16.0,
+          "pct_from_rounded_counts_indicative_only": 14.6341
+        }
+      },
+      "match_1dp": true
+    },
+    "Sep-25 (final)": {
+      "file": "MHSDS Data_SepFinal__2025.zip",
+      "publication": "End of Year Final 2025-26 version of Sep 2025 (on the Sep 2025 page; release date not established)",
+      "reporting_period": "2025-07-01-2025-09-30",
+      "status": "Final",
+      "england": {
+        "admissions_MHS106": 15882.0,
+        "with_contact_MHS106a": 14143.0,
+        "no_contact_MHS106b": 1739.0,
+        "published_pct_MHS107b": 10.949503,
+        "pooled_pct": 10.9495,
+        "pooled_pct_1dp": 10.9
+      },
+      "report_pct": 11.1,
+      "icb": {
+        "QOX": {
+          "name": "Bath and North East Somerset, Swindon and Wiltshire",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 170.0,
+          "no_contact_MHS106b_r5": 10.0,
+          "published_pct_MHS107b": 7.0,
+          "pct_from_rounded_counts_indicative_only": 5.8824
+        },
+        "QSL": {
+          "name": "Somerset",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 120.0,
+          "no_contact_MHS106b_r5": 15.0,
+          "published_pct_MHS107b": 11.0,
+          "pct_from_rounded_counts_indicative_only": 12.5
+        },
+        "QUY": {
+          "name": "Bristol, North Somerset and South Gloucestershire",
+          "breakdown": "ICB of GP Practice or Residence",
+          "admissions_MHS106_r5": 205.0,
+          "no_contact_MHS106b_r5": 30.0,
+          "published_pct_MHS107b": 15.0,
+          "pct_from_rounded_counts_indicative_only": 14.6341
+        }
+      },
+      "match_1dp": false
+    }
+  }
+}
