@@ -170,12 +170,34 @@
   #lin-detail dt { color: #666; } #lin-detail dd { margin: 0; word-break: break-word; }
   #lin-detail pre { white-space: pre-wrap; word-break: break-all; background: #f6f6f6; padding: 6px; font-size: 11px; max-height: 220px; overflow: auto; }
   .lin-legend { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 6px; }
+  #metrics { display: flex; background: #fff; }
+  #metrics[hidden] { display: none; }
+  #m-list { width: 220px; flex: none; border-right: 1px solid #ddd; padding: 14px 0; overflow: auto; }
+  #m-list a { display: block; padding: 7px 18px; color: #222; text-decoration: none; font-size: 14px; }
+  #m-list a.on { background: #e8eef7; font-weight: 600; }
+  #m-page { flex: 1; overflow: auto; padding: 20px 32px 40px; font-size: 14px; line-height: 1.5; }
+  #m-page > * { max-width: 860px; }
+  #m-page h2 { margin: 0; font-size: 22px; }
+  #m-page .one { font-size: 16px; margin: 4px 0 2px; }
+  #m-page h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #555; margin: 26px 0 8px; border-bottom: 1px solid #eee; padding-bottom: 4px; }
+  #m-page ul { margin: 0; padding-left: 18px; } #m-page li { margin: 5px 0; }
+  table.cases { border-collapse: collapse; width: 100%; }
+  table.cases td { border-top: 1px solid #eee; padding: 6px 8px; vertical-align: top; }
+  table.cases td.vd { width: 26px; text-align: center; font-size: 16px; font-weight: 700; }
+  .vd.yes { color: #2e7d32; } .vd.no { color: #c62828; } .vd.maybe { color: #b26a00; }
+  sup.s a { font-size: 10px; color: #1f4e8c; text-decoration: none; margin-left: 1px; }
+  .kind { font-size: 10px; font-weight: 600; border-radius: 8px; padding: 1px 6px; margin-right: 6px; white-space: nowrap; }
+  .kind.documented { background: #fdecea; color: #8a1c1c; } .kind.possible { background: #f0f0f0; color: #555; }
+  .evid { margin: 4px 0 2px; padding: 6px 10px; background: #fafbfd; border-left: 3px solid #c9d3e3; font-size: 12px; }
+  ol.refs { font-size: 12px; color: #444; padding-left: 22px; } ol.refs li { margin: 3px 0; word-break: break-word; }
+  a.mlink { font-size: 11px; color: #1f4e8c; margin-left: 4px; text-decoration: none; border: 1px solid #c9d3e3; border-radius: 50%; padding: 0 4px; }
   .problems { background: #fdecea; color: #8a1c1c; padding: 6px 10px; border-radius: 6px; margin-bottom: 8px; }
 </style>
 </head>
 <body>
 <nav class="tabs">
   <button data-view="mapview" class="active">Map</button>
+  <button data-view="metrics">Metrics</button>
   <button data-view="provenance">Data provenance</button>
   <button data-view="askdata">Ask the data</button>
 </nav>
@@ -189,6 +211,7 @@
 </div>
 <aside id="card" hidden></aside>
 </div>
+<div id="metrics" class="view" hidden><nav id="m-list"></nav><article id="m-page"></article></div>
 <div id="provenance" class="view" hidden></div>
 <div id="askdata" class="view" hidden>
   <div class="ask-wrap">
@@ -238,6 +261,7 @@ const DATA = __DATA__;
 const PROVENANCE = __PROVENANCE__;
 const ESTATE = __ESTATE__;
 const LINEAGE = __LINEAGE__;
+const METRICS = __METRICS__;
 const map = L.map('map', { preferCanvas: true }).setView([51.1, -2.95], 9);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 19, attribution: '&copy; OpenStreetMap contributors'
@@ -363,6 +387,10 @@ function runCheck(c, rows) {
   else if (c.type === 'sum') got = sum(c.columns);
   else if (c.type === 'ratio_pct') got = round(100 * sum(c.num) / sum(c.den), c.dp);
   else if (c.type === 'one_minus_ratio_pct') got = round(100 * (1 - sum(c.num) / sum(c.den)), c.dp);
+  else if (c.type === 'mean' || c.type === 'count_values') {
+    const vals = rows.map(r => String(r[c.column] ?? '').replace(/,/g, '')).filter(v => v !== '' && !isNaN(v)).map(Number);
+    got = c.type === 'count_values' ? vals.length : vals.length ? round(vals.reduce((a, b) => a + b, 0) / vals.length, c.dp) : undefined;
+  }
   const expect = c.expect;
   const ok = expect === undefined ? got !== undefined : String(got) === String(expect) || Number(got) === Number(expect);
   return { got, ok };
@@ -403,7 +431,7 @@ async function showTrace(row, f) {
 }
 function openCard(p) {
   const card = document.getElementById('card');
-  const rows = (p.fields || []).map((f, i) => `<tr data-i="${i}"><td>${esc(f.label)}${f.scope === 'trust' ? `<span class="scope" title="${esc(f.via || '')}">trust-wide</span>` : ''}</td>`
+  const rows = (p.fields || []).map((f, i) => `<tr data-i="${i}"><td>${esc(f.label)}${f.metric && METRICS.some(m => m.id === f.metric) ? `<a class="mlink" href="#metric/${f.metric}" title="What this metric means">?</a>` : ''}${f.scope === 'trust' ? `<span class="scope" title="${esc(f.via || '')}">trust-wide</span>` : ''}</td>`
     + `<td class="v">${f.value === null || f.value === undefined ? '<span class="muted">none</span>' : esc(typeof f.value === 'number' ? f.value.toLocaleString('en-GB') : f.value)}</td>`
     + `<td>${f.path ? '<button class="from">from ▸</button>' : ''}</td></tr>`).join('');
   const others = (p.at_address || []).map(x => `<li>${esc(x.name)} <span class="muted">${esc(x.category)}${x.run_by ? ' · ' + esc(x.run_by) : ''}${x.closed ? ' · closed body' : ''}</span></li>`).join('');
@@ -427,7 +455,51 @@ function showView(id) {
   if (id === 'mapview') map.invalidateSize();
   if (id === 'provenance') drawGraph();
 }
-document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
+
+// ---- metric pages ----
+function showMetric(id) {
+  const m = METRICS.find(x => x.id === id) || METRICS[0];
+  if (!m) { document.getElementById('m-page').innerHTML = '<p class="muted">No metric pages yet.</p>'; return; }
+  document.querySelectorAll('#m-list a').forEach(a => a.classList.toggle('on', a.dataset.id === m.id));
+  const num = Object.fromEntries((m.sources || []).map((x, i) => [x.id, i + 1]));
+  const cite = src => (src || []).filter(k => num[k]).map(k => `<sup class="s"><a href="#ref-${m.id}-${k}">[${num[k]}]</a></sup>`).join('');
+  const list = items => items && items.length ? `<ul>${items.map((x, i) => `<li>${x.kind ? `<span class="kind ${esc(x.kind)}">${x.kind === 'documented' ? 'documented' : 'question'}</span>` : ''}${esc(x.text)}${cite(x.src)}${x.evidence ? `<div class="evid" data-ev="${i}">Checking against raw data…</div>` : ''}</li>`).join('')}</ul>` : '';
+  const sect = (title, html) => html ? `<h3>${title}</h3>${html}` : '';
+  const mark = { 'counts': ['✓', 'yes'], 'does not count': ['✗', 'no'], 'depends': ['?', 'maybe'] };
+  const cases = (m.counts || []).length ? `<table class="cases">${m.counts.map(c => { const [sym, cls] = mark[c.verdict] || ['?', 'maybe'];
+    return `<tr><td class="vd ${cls}" title="${esc(c.verdict)}">${sym}</td><td><b>${esc(c.case)}</b><br><span class="muted">${esc(c.why)}</span>${cite(c.src)}</td></tr>`; }).join('')}</table>` : '';
+  const pg = document.getElementById('m-page');
+  pg.innerHTML = `<h2>${esc(m.title)}</h2><p class="one">${esc(m.one_line)}</p><div class="muted">${esc(m.published || '')}</div>`
+    + sect('What it is', list(m.what)) + sect('Does it count?', cases) + sect('How it is recorded', list(m.recorded))
+    + `<div data-sec="differs">${sect('Recorded differently', list(m.differs))}</div>`
+    + sect('Better recording', list(m.improve)) + sect('Gaming the number', list(m.gaming))
+    + sect('Sources', `<ol class="refs">${(m.sources || []).map(x => `<li id="ref-${m.id}-${esc(x.id)}">${esc(x.label)}${x.publisher ? ', ' + esc(x.publisher) : ''}${x.date ? ', ' + esc(x.date) : ''}. <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.url)}</a></li>`).join('')}</ol>`);
+  pg.scrollTop = 0;
+  pg.querySelectorAll('[data-sec="differs"] .evid').forEach(async box => {
+    const ev = m.differs[+box.dataset.ev].evidence;
+    try {
+      const rows = await rawRows(ev.raw), c = runCheck(ev.check, rows);
+      box.innerHTML = `<span class="${c.ok ? 'ok' : 'bad'}">${c.ok ? '✓' : '✗'}</span> ${esc(ev.label || '')}: ${esc(c.got)} <span class="muted">· ${esc(ev.raw.file)}, ${rows.length} rows</span> <button class="linkbtn">Open file</button>`;
+      box.querySelector('button').onclick = () => openRaw(ev.raw.file, ev.raw.file);
+    } catch (e) { box.innerHTML = `<span class="bad">${esc(e.message)}</span>`; }
+  });
+}
+document.getElementById('m-list').innerHTML = METRICS.map(m => `<a href="#metric/${m.id}" data-id="${m.id}">${esc(m.title)}</a>`).join('');
+function route() {
+  const m = location.hash.match(/^#metric\/(\w+)/);
+  if (m) { showView('metrics'); showMetric(m[1]); }
+}
+window.addEventListener('hashchange', route);
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
+  if (b.dataset.view === 'metrics') {
+    const want = '#metric/' + ((document.querySelector('#m-list a.on') || {}).dataset?.id || (METRICS[0] || {}).id);
+    if (location.hash === want) route(); else location.hash = want;
+  } else {
+    if (location.hash) history.replaceState(null, '', location.pathname);
+    showView(b.dataset.view);
+  }
+});
+setTimeout(route, 0);
 
 // ---- data provenance ----
 (function renderProvenance() {

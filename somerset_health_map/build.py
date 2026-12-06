@@ -38,7 +38,7 @@ TRUSTS = {"RH5", "RD1", "RA7"}
 COMPLAINT_SITES = {"Weston General Hospital": "RA7C2"}
 
 STEP = {"id": "build", "label": "build.py", "does": "Join everything onto hospitals and GP practices; write the map page",
-        "inputs": ["src:ods-api", "src:postcodes", "estate.json", "rtt.json", "ae.json", "complaints.json", "provenance.json"],
+        "inputs": ["src:ods-api", "src:postcodes", "estate.json", "rtt.json", "ae.json", "corridor.json", "complaints.json", "provenance.json"],
         "rules": ["build.py:HOSPITALS", "build.py:AREAS", "build.py:COMPLAINT_SITES", "build.py:TRUSTS"],
         "outputs": ["raw/postcodes.json", "raw/hospitals_curated.json", "raw/ods_gp_records.json", "obj:Hospital", "obj:GP practice",
                     "obj:NHS site", "places.json", "index.html"]}
@@ -188,6 +188,12 @@ def coverage(src, today):
                 "frequency": "Monthly, published on the second Thursday of the following month",
                 "evidence": "Period column of the CSV reads MSitAE-OCTOBER-2026 on every provider row (plus one TOTAL row); "
                             "file Last-Modified 12 Nov 2026; England 74.0% within 4 hours matches the NHS England board report (Nov 2026)"}
+    if sid == "corridor" and src.get("period"):
+        d = datetime.datetime.strptime(src["period"], "%B %Y")
+        return {"type": "period", "start": d.date().isoformat(), "end": month_end(d.year, d.month),
+                "label": f"Corridor care each day of {src['period']} (provisional)",
+                "frequency": "Monthly, about 6 weeks after month end; previous month revised to final",
+                "evidence": "Period column runs 01-Oct-26 to 31-Oct-26; file name says prov; England 2,718 per day matches the NHS England board report (Nov 2026)"}
     if sid == "mhsds":
         return {"type": "period", "start": "2025-10-01", "end": "2026-09-30",
                 "label": "Mostly September 2026; some measures are rolling 3 months (Jul-Sep 2026) or 12 months (Oct 2025-Sep 2026)",
@@ -217,6 +223,19 @@ AE_OVER = ["Attendances over 4hrs Type 1", "Attendances over 4hrs Type 2", "Atte
            "Attendances over 4hrs Booked Appointments Type 1", "Attendances over 4hrs Booked Appointments Type 2", "Attendances over 4hrs Booked Appointments Other Department"]
 
 
+CORRIDOR_SRC = "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv"
+METRIC_OF = {"rtt_total": "rtt_18w", "rtt_pct18": "rtt_18w", "rtt_over52": "rtt_18w", "ae_pct4h": "ae_4h", "corridor_ed": "corridor_ed"}
+
+
+def load_metrics():
+    """metrics/<id>.json pages (files starting research_ are drafts and are skipped)."""
+    out = []
+    for f in sorted((HERE / "metrics").glob("*.json")):
+        if not f.name.startswith("research_"):
+            out.append(json.loads(f.read_text(encoding="utf-8")))
+    return out
+
+
 def hospital_fields(p, estate):
     code, site = p["trust_code"], p["site_code"]
     reg = next((x for x in estate.get("sites", []) if x["code"] == site), None)
@@ -225,7 +244,8 @@ def hospital_fields(p, estate):
     F = []
 
     def f(key, label, value, path, raw=None, check=None, scope="site", via=None):
-        F.append({"key": key, "label": label, "value": value, "path": path, "raw": raw, "check": check, "scope": scope, "via": via})
+        F.append({"key": key, "label": label, "value": value, "path": path, "raw": raw, "check": check, "scope": scope, "via": via,
+                  "metric": METRIC_OF.get(key)})
 
     hosp = ["rule:build.py:HOSPITALS", "step:build", "obj:Hospital"]
     f("name", "Name", p["name"], hosp, {**curated, "columns": ["name"]}, {"type": "equals", "column": "name"})
@@ -257,7 +277,7 @@ def hospital_fields(p, estate):
       {"file": "estate.json", "format": "json", "list": "sites", "find": {"postcode": p["postcode"]}, "columns": ["code", "name", "category", "run_by"]},
       {"type": "count", "expect": len(here) + (1 if reg and reg["postcode"] == p["postcode"] else 0)}, scope="address")
     trust = f"whole trust {code}" if code in TRUSTS else None
-    via_trust = "trust code from build.py:HOSPITALS" if code else None
+    via_trust = f"whole trust: {p['operator']} ({code}), all its hospitals; trust code from build.py:HOSPITALS" if code else None
     r = p.get("rtt")
     rtt_path = ["src:rtt", "file:raw/rtt_full_extract_sep26.zip", "step:rtt", "file:raw/rtt_rows.csv", "step:rtt", "file:rtt.json", "step:build", "obj:Hospital"]
     if r:
@@ -274,6 +294,12 @@ def hospital_fields(p, estate):
           ["src:ae", "file:raw/ae/ae_oct26.csv", "step:ae", "file:raw/ae/ae_local_rows.csv", "step:ae", "file:ae.json", "step:build", "obj:Hospital"],
           {"file": "raw/ae/ae_local_rows.csv", "format": "csv", "find": {"Org Code": code}, "columns": AE_ATT + AE_OVER},
           {"type": "one_minus_ratio_pct", "num": AE_OVER, "den": AE_ATT, "dp": 1, "expect": a["pct4h"]}, scope="trust", via=via_trust)
+    cc = (p.get("corridor") or {}).get("ed")
+    if cc and cc["avg"] is not None:
+        f("corridor_ed", f"Corridor care in A&E, per day ({p['corridor']['period']})", cc["avg"],
+          ["src:corridor", "file:" + CORRIDOR_SRC, "step:corridor", "file:raw/corridor/corridor_local_rows.csv", "step:corridor", "file:corridor.json", "step:build", "obj:Hospital"],
+          {"file": "raw/corridor/corridor_local_rows.csv", "format": "csv", "find": {"Org Code": code, "Subject": "CorridorCare_ED", "Metric": "Daily"}, "columns": ["Period", "Value"]},
+          {"type": "mean", "column": "Value", "dp": 0, "expect": cc["avg"]}, scope="trust", via=via_trust)
     c = p.get("complaints")
     if c:
         site_level = c.get("scope") == "site"
@@ -306,7 +332,7 @@ def save_places_table(places):
     (HERE / "places.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
-def update_provenance(places, rtt, comp, ae=None, estate=None):
+def update_provenance(places, rtt, comp, ae=None, estate=None, corridor=None):
     """Refresh the automated fields in provenance.json and log this build."""
     path = HERE / "provenance.json"
     prov = json.loads(path.read_text(encoding="utf-8"))
@@ -340,6 +366,10 @@ def update_provenance(places, rtt, comp, ae=None, estate=None):
                             {"file": "raw/estate_relationships.json", "label": "ODS: which body runs each site, and whether it still legally exists"},
                             {"file": "raw/estate_postcodes.json", "label": "postcodes.io: location and council for every postcode found"},
                             {"file": "raw/estate_outcodes.json", "label": "postcodes.io: the postcode districts searched and the councils each overlaps"}])
+        elif src["id"] == "corridor" and corridor:
+            cm = corridor["_meta"]
+            src.update(period=cm["period"], processed=cm["processed"],
+                       records=f"{sum(p['type'] == 'hospital' and p.get('corridor') is not None for p in places)} of {hosp} hospitals (trust-wide figures)")
         elif src["id"] == "ae" and ae:
             am = ae["_meta"]
             src.update(raw=am["raw"], period=am["period"], processed=am["processed"],
@@ -358,6 +388,7 @@ def main():
     hospital_raw()
     load = lambda f: json.loads((HERE / f).read_text(encoding="utf-8")) if (HERE / f).exists() else {}
     rtt, comp, ae = load("rtt.json"), load("complaints.json"), load("ae.json")
+    corridor = load("corridor.json")
     for p in places:
         p["complaints"] = comp.get("gp", {}).get(p["code"])
     def hospital_complaints(name, code):
@@ -368,7 +399,7 @@ def main():
             return {**comp["org"][code], "scope": "trust"}
         return None
     places += [{"type": "hospital", "name": n, "postcode": pc, "kind": k, "operator": op, "note": note,
-                "rtt": rtt.get(code), "trustwide": code in TRUSTS, "ae": ae.get(code), "trust_code": code, "site_code": site,
+                "rtt": rtt.get(code), "trustwide": code in TRUSTS, "ae": ae.get(code), "corridor": corridor.get(code), "trust_code": code, "site_code": site,
                 "complaints": hospital_complaints(n, code)}
                for n, pc, k, op, note, code, site in HOSPITALS]
     geo = geocode(p["postcode"] for p in places)
@@ -387,14 +418,15 @@ def main():
     for p in places:
         if p["type"] == "hospital":
             p["fields"], p["register"], p["at_address"] = hospital_fields(p, estate)
-    prov = update_provenance(places, rtt, comp, ae, estate)
+    prov = update_provenance(places, rtt, comp, ae, estate, corridor)
     save_places_table(places)
     html = (HERE / "template.html").read_text(encoding="utf-8")
     import lineage
     lin = lineage.build()
     estate_nhs = {**estate, "sites": [x for x in estate.get("sites", []) if x["tier"] == "NHS-run"]}
     html = (html.replace("__DATA__", json.dumps(places)).replace("__PROVENANCE__", json.dumps(prov))
-            .replace("__ESTATE__", json.dumps(estate_nhs)).replace("__LINEAGE__", json.dumps(lin)))
+            .replace("__ESTATE__", json.dumps(estate_nhs)).replace("__LINEAGE__", json.dumps(lin))
+            .replace("__METRICS__", json.dumps(load_metrics())))
     (HERE / "index.html").write_text(html, encoding="utf-8")
     for area in sorted({p["area"] for p in places}):
         n = lambda t: sum(p["type"] == t and p["area"] == area for p in places)

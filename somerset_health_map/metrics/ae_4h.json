@@ -1,0 +1,600 @@
+{
+ "id": "ae_4h",
+ "title": "A&E 4-hour standard",
+ "one_line": "Share of A&E attendances, all types, admitted, transferred or discharged within 4 hours of arrival.",
+ "published": "Monthly, NHS England, A&E Attendances and Emergency Admissions (trust SitRep via SDCS)",
+ "sources": [
+  {
+   "id": "defs",
+   "label": "NHS England: A&E Attendances and Emergency Admissions Monthly Return Definitions v5.0",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/AE-Attendances-Emergency-Definitions-v5.0-final-August-2020.pdf",
+   "publisher": "NHS England and NHS Improvement",
+   "date": "2020-08"
+  },
+  {
+   "id": "page",
+   "label": "NHS England: A&E Attendances and Emergency Admissions (statistics landing page)",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
+   "publisher": "NHS England",
+   "date": "2026-12"
+  },
+  {
+   "id": "dq",
+   "label": "NHS England: A&E data quality statement",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/data-quality/",
+   "publisher": "NHS England",
+   "date": "2026"
+  },
+  {
+   "id": "comm_oct",
+   "label": "NHS England: A&E Statistical Commentary, October 2026",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Statistical-commentary-October-2026-DW43tf.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "comm_sep",
+   "label": "NHS England: A&E Statistical Commentary, September 2026",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Statistical-commentary-September-2026-QF76ds.pdf",
+   "publisher": "NHS England",
+   "date": "2026-10"
+  },
+  {
+   "id": "csv_oct",
+   "label": "NHS England: A&E monthly CSV, October 2026",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/October-2026-CSV-WD35qg.csv",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "sft_utc",
+   "label": "Somerset NHS FT: Urgent treatment centres and minor injury units",
+   "url": "https://www.somersetft.nhs.uk/minor-injury-units",
+   "publisher": "Somerset NHS Foundation Trust",
+   "date": "2026"
+  },
+  {
+   "id": "ecds_2025",
+   "label": "NHS England letter: Changes to the ECDS supplementary analysis publication, November 2025",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/ECDS-Publication-Changes-November-2025-1.pdf",
+   "publisher": "NHS England",
+   "date": "2025-10-30"
+  },
+  {
+   "id": "uec_2018",
+   "label": "NHS England: Urgent & Emergency Care Attendances, January 2018 Commentary",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2018/03/UEC-Pathways-Commentary-January-2018-Final.pdf",
+   "publisher": "NHS England",
+   "date": "2018-03"
+  },
+  {
+   "id": "osr_jan18",
+   "label": "OSR: Ed Humpherson to Mark Svenson, A&E statistics in England",
+   "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2018/01/AE-statistics-in-England-Ed-Humpherson-to-Mark-Svenson.pdf",
+   "publisher": "Office for Statistics Regulation",
+   "date": "2018-01-22"
+  },
+  {
+   "id": "nhse_feb18",
+   "label": "NHS England: Mark Svenson to UKSA, A&E statistics in England",
+   "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2018/02/AE-statistics-in-England-Mark-Svenson-to-UKSA.pdf",
+   "publisher": "NHS England",
+   "date": "2018-02-07"
+  },
+  {
+   "id": "osr_may18",
+   "label": "OSR: Ed Humpherson to Mark Svenson, follow-up on A&E statistics",
+   "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2018/05/A-and-E-statistics-Ed-Humpherson-to-Mark-Svenson.pdf",
+   "publisher": "Office for Statistics Regulation",
+   "date": "2018-05-17"
+  },
+  {
+   "id": "rcem_site",
+   "label": "RCEM Position Statement: site-specific reporting against emergency access standards and disaggregated data",
+   "url": "https://rcem.ac.uk/wp-content/uploads/2024/05/RCEM_Position_Statement_Regarding_Site_Specific_Reporting_Against_Emergency_Access_Standards_and_Reporting_of_Disaggregated_Data_v1.pdf",
+   "publisher": "Royal College of Emergency Medicine",
+   "date": "2024-05"
+  },
+  {
+   "id": "rcem_cap",
+   "label": "RCEM Acute Insight Series: Capital Incentive Schemes",
+   "url": "https://rcem.ac.uk/wp-content/uploads/2025/09/NEW-Capital-Incentive-Scheme-Analysis-2024-25-1.pdf",
+   "publisher": "Royal College of Emergency Medicine",
+   "date": "2025-09"
+  },
+  {
+   "id": "rcem_iceberg",
+   "label": "RCEM: Tip of the Iceberg, 12-hour stays in the Emergency Department",
+   "url": "https://rcem.ac.uk/wp-content/uploads/2022/06/Tip-of-the-Iceberg-12-Hour-Stays-in-the-Emergency-Department.pdf",
+   "publisher": "Royal College of Emergency Medicine",
+   "date": "2022-06"
+  },
+  {
+   "id": "rcem_explains",
+   "label": "RCEM Explains: long waits and excess mortality",
+   "url": "https://rcem.ac.uk/wp-content/uploads/2023/02/RCEM_Explains_long_waits_and_excess_mortality.pdf",
+   "publisher": "Royal College of Emergency Medicine",
+   "date": "2023-02"
+  },
+  {
+   "id": "crs_2020",
+   "label": "NHS England: Transformation of urgent and emergency care: models of care and measurement (Clinically-led Review of Standards)",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2020/12/transformation-of-urgent-and-emergency-care-models-of-care-and-measurement.pdf",
+   "publisher": "NHS England",
+   "date": "2020-12"
+  },
+  {
+   "id": "locker2005",
+   "label": "Locker TE, Mason SM. Analysis of the distribution of time that patients spend in emergency departments. BMJ 2005;330:1188-9",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC558017",
+   "publisher": "BMJ",
+   "date": "2005"
+  },
+  {
+   "id": "eatock2017",
+   "label": "Eatock J, Cooke M, Young TP. Performing or not performing: what's in a target? Future Healthcare Journal 2017;4(3):167-72",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6502571",
+   "publisher": "Royal College of Physicians",
+   "date": "2017"
+  },
+  {
+   "id": "momesso",
+   "label": "Momesso T, Gokpinar B, Ibrahim R, Boyle A. The effect of removing the four-hour access standard in the ED (author manuscript)",
+   "url": "https://discovery.ucl.ac.uk/10173918/1/Ibrahim_Final_Manuscript.pdf",
+   "publisher": "UCL Discovery",
+   "date": "2023"
+  },
+  {
+   "id": "bevan2009",
+   "label": "Bevan G, Hamblin R. Hitting and missing targets by ambulance services for emergency calls. JRSS A 2009;172(1):161-90",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2667302",
+   "publisher": "Royal Statistical Society",
+   "date": "2009"
+  },
+  {
+   "id": "kelman",
+   "label": "Kelman S, Friedman JN. Performance improvement and performance dysfunction: the emergency room wait-time target in the English NHS (working paper abstract)",
+   "url": "https://www.hks.harvard.edu/publications/performance-improvement-and-performance-dysfunction-empirical-examination-impacts",
+   "publisher": "Harvard Kennedy School",
+   "date": "2007-08"
+  },
+  {
+   "id": "nuffield",
+   "label": "Nuffield Trust: A&E waiting times (QualityWatch indicator)",
+   "url": "https://www.nuffieldtrust.org.uk/resource/a-e-waiting-times",
+   "publisher": "Nuffield Trust",
+   "date": "2026-06-25"
+  },
+  {
+   "id": "nao2026",
+   "label": "NAO: Managing the flow of patients through hospital from A&E",
+   "url": "https://www.nao.org.uk/reports/managing-the-flow-of-patients-through-hospital-from-ae/",
+   "publisher": "National Audit Office",
+   "date": "2026-09-09"
+  }
+ ],
+ "what": [
+  {
+   "text": "Our figure: 1 minus attendances over 4 hours divided by all attendances, across types 1, 2 and 3 including booked appointments. England October 2026: 74.0%.",
+   "src": [
+    "comm_oct",
+    "csv_oct"
+   ]
+  },
+  {
+   "text": "Constitutional standard is 95% within 4 hours of arrival. No trust with a type 1 department met it in October 2026.",
+   "src": [
+    "comm_oct"
+   ]
+  },
+  {
+   "text": "Type 1: consultant-led 24-hour A&E with full resuscitation. Type 2: consultant-led single specialty, such as eye or dental. Type 3: urgent treatment centres and remaining minor injury units or walk-in centres.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "text": "A breach is a total time of 4:00:01 or more. Exactly 4:00:00 is within the standard.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "text": "The NAO says the 95% standard was last met nationally in 2013-14. Performance was 74.9% in 2025-26.",
+   "src": [
+    "nao2026"
+   ]
+  },
+  {
+   "text": "Nationally in October 2026, type 1 departments managed 60.1% within 4 hours; type 3 managed 96.5%.",
+   "src": [
+    "comm_oct"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Walk-in to the UTC beside Yeovil ED, seen and sent home in 1 hour",
+   "verdict": "counts",
+   "why": "Counted as a type 3 attendance, within 4 hours. It raises the all-types figure but not the type 1 figure.",
+   "src": [
+    "defs",
+    "sft_utc"
+   ]
+  },
+  {
+   "case": "Arrives at type 1 ED, streamed to a co-located UTC, leaves after 4h30 in total",
+   "verdict": "counts",
+   "why": "One type 3 attendance and one breach. The clock runs from arrival at the first department, not from arrival at the UTC.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "case": "Ambulance patient kept outside for 2 hours before handover",
+   "verdict": "counts",
+   "why": "The clock starts at handover or 15 minutes after the ambulance arrives, whichever is earlier. About 1h45 is already on the clock at handover.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "case": "Moved to an assessment or observation ward at 3h55",
+   "verdict": "depends",
+   "why": "Stops the clock only if the area meets the ward criteria: privacy, toilets, no thoroughfare, storage, visitor space, hot meals. A trolley or chair in a corridor does not stop it.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "case": "Sent to same-day emergency care (SDEC) at the front door",
+   "verdict": "does not count",
+   "why": "Streaming to SDEC on arrival is not a reportable A&E attendance. If treated in ED first, it counts, and the clock stops on transfer to SDEC.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "case": "Appointment booked via NHS 111 or a GP at a UTC or ED",
+   "verdict": "counts",
+   "why": "Attended booked appointments are included. The clock starts at the booked time, or at arrival if late, or when seen if early.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "case": "Planned return visit to remove sutures",
+   "verdict": "does not count",
+   "why": "Planned follow-ups are excluded. Unplanned returns for the same condition are included.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "case": "Patient leaves before treatment without telling staff",
+   "verdict": "counts",
+   "why": "Stays in the count. The departure time is when staff find the patient has gone, so late discovery can turn it into a breach.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "case": "Treatment finished at 3h30, waiting 2 hours for hospital transport home",
+   "verdict": "counts",
+   "why": "Counted as a breach. With hospital transport or social care, the clock runs until the patient leaves. With family transport it stops when care is complete.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "case": "Patient sent by GP straight to the medical assessment unit",
+   "verdict": "does not count",
+   "why": "Not an A&E attendance. If admitted, it is recorded as an emergency admission by another route.",
+   "src": [
+    "defs"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Each trust submits one aggregate monthly return via SDCS. NHS England checks it against the trust's past returns and queries outliers.",
+   "src": [
+    "defs",
+    "comm_sep"
+   ]
+  },
+  {
+   "text": "Arrival time is recorded by the triage clinician or reception, whichever is earlier.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "text": "Only providers averaging over 200 attendances a month, or admitting 40 emergencies, must report. Data go against the trust code, not the site.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "text": "Patients streamed between co-located departments are one attendance, recorded against the department where the wait ends.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "text": "An acute trust may report a nearby type 3 unit only if it runs it clinically, or an independent provider runs it on the same site by agreement.",
+   "src": [
+    "defs"
+   ]
+  },
+  {
+   "text": "The ECDS patient-level dataset carries type 1 and 2 four-hour figures from November 2025. It is experimental; the SitRep return stays the official source.",
+   "src": [
+    "ecds_2025",
+    "page"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "Somerset FT (RH5) includes its own minor injury and urgent treatment units: 9,386 of 21,948 attendances in October 2026. All types: 71.8% within 4 hours.",
+   "src": [
+    "csv_oct"
+   ],
+   "evidence": {
+    "label": "RH5 all types",
+    "raw": {
+     "file": "raw/ae/ae_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Org Code": "RH5"
+     },
+     "columns": [
+      "A&E attendances Type 1",
+      "A&E attendances Type 2",
+      "A&E attendances Other A&E Department",
+      "A&E attendances Booked Appointments Type 1",
+      "A&E attendances Booked Appointments Type 2",
+      "A&E attendances Booked Appointments Other Department",
+      "Attendances over 4hrs Type 1",
+      "Attendances over 4hrs Type 2",
+      "Attendances over 4hrs Other Department",
+      "Attendances over 4hrs Booked Appointments Type 1",
+      "Attendances over 4hrs Booked Appointments Type 2",
+      "Attendances over 4hrs Booked Appointments Other Department"
+     ]
+    },
+    "check": {
+     "type": "one_minus_ratio_pct",
+     "num": [
+      "Attendances over 4hrs Type 1",
+      "Attendances over 4hrs Type 2",
+      "Attendances over 4hrs Other Department",
+      "Attendances over 4hrs Booked Appointments Type 1",
+      "Attendances over 4hrs Booked Appointments Type 2",
+      "Attendances over 4hrs Booked Appointments Other Department"
+     ],
+     "den": [
+      "A&E attendances Type 1",
+      "A&E attendances Type 2",
+      "A&E attendances Other A&E Department",
+      "A&E attendances Booked Appointments Type 1",
+      "A&E attendances Booked Appointments Type 2",
+      "A&E attendances Booked Appointments Other Department"
+     ],
+     "dp": 1,
+     "expect": 71.8
+    }
+   }
+  },
+  {
+   "text": "Its major A&E departments alone (type 1, Musgrove and Yeovil) managed 52.5%. Same trust, same month, a 19-point gap.",
+   "src": [
+    "csv_oct"
+   ],
+   "evidence": {
+    "label": "RH5 type 1 only",
+    "raw": {
+     "file": "raw/ae/ae_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Org Code": "RH5"
+     },
+     "columns": [
+      "A&E attendances Type 1",
+      "A&E attendances Booked Appointments Type 1",
+      "Attendances over 4hrs Type 1",
+      "Attendances over 4hrs Booked Appointments Type 1"
+     ]
+    },
+    "check": {
+     "type": "one_minus_ratio_pct",
+     "num": [
+      "Attendances over 4hrs Type 1",
+      "Attendances over 4hrs Booked Appointments Type 1"
+     ],
+     "den": [
+      "A&E attendances Type 1",
+      "A&E attendances Booked Appointments Type 1"
+     ],
+     "dp": 1,
+     "expect": 52.5
+    }
+   }
+  },
+  {
+   "text": "The trust runs UTCs and a minor injury unit at community hospitals, plus a UTC next to Yeovil ED. Its page lists no UTC at Musgrove.",
+   "src": [
+    "sft_utc"
+   ]
+  },
+  {
+   "text": "This is separate from acute footprint mapping. Since November 2017 NHS England also publishes figures with other providers' type 3 activity assigned to the nearest type 1 trust.",
+   "src": [
+    "comm_oct"
+   ]
+  },
+  {
+   "text": "RCEM found 11 of 33 trusts rewarded for 4-hour performance in 2024/25 looked better after mapping, by 0.7 to 17.5 points. For six of eight, a top-10 place depended on it.",
+   "src": [
+    "rcem_cap"
+   ]
+  },
+  {
+   "text": "Comparing all-types figures across trusts mixes different case mixes. RCEM says on-site UTCs or eye units can skew a trust's headline figure.",
+   "src": [
+    "rcem_site"
+   ]
+  },
+  {
+   "text": "Nationally, type 2 and 3 units nearly always meet 4 hours, while type 1 lags far behind. A trust's type 3 share drives much of its headline figure.",
+   "src": [
+    "nuffield",
+    "comm_oct"
+   ]
+  },
+  {
+   "text": "From May 2019 to June 2023, 14 field-testing trusts sent attendances but no 4-hour breaches. Compare across those years with care.",
+   "src": [
+    "comm_sep",
+    "dq"
+   ]
+  },
+  {
+   "text": "Revisions are made only when material at aggregate level. Missing trust submissions are flagged in each month's commentary.",
+   "src": [
+    "dq"
+   ]
+  },
+  {
+   "text": "The statistics regulator said the 2017 recording changes needed clearer explanation. It said ongoing uncertainty undermined public confidence in the statistics.",
+   "src": [
+    "osr_jan18",
+    "osr_may18"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "RCEM asks for site-level reporting, with type 1, type 2 and type 3/4 shown separately, plus admitted and non-admitted type 1 results.",
+   "src": [
+    "rcem_site"
+   ]
+  },
+  {
+   "text": "RCEM asks for the 12-hour wait to be measured from arrival, not from decision to admit. In 2022: 1,656,206 from arrival vs 347,703 from decision to admit.",
+   "src": [
+    "rcem_iceberg",
+    "rcem_explains"
+   ]
+  },
+  {
+   "text": "The clinical review of standards proposed dropping the 4-hour target for mean time in department, split by admitted and non-admitted, and the share over 12 hours.",
+   "src": [
+    "crs_2020"
+   ]
+  },
+  {
+   "text": "NHS England began publishing ECDS site-level four-hour figures for type 1 and 2 in November 2025, including admitted, non-admitted and under-16s.",
+   "src": [
+    "ecds_2025"
+   ]
+  },
+  {
+   "text": "RCEM says incentive schemes should adjust for type 3 mapping, be tied to 12-hour waits, and use quarters or years instead of single months.",
+   "src": [
+    "rcem_cap"
+   ]
+  },
+  {
+   "text": "Eatock and colleagues suggest tracking leaving within 2 hours and leaving in the final 20 minutes alongside the 4-hour figure.",
+   "src": [
+    "eatock2017"
+   ]
+  },
+  {
+   "text": "On this site: show type 1 performance next to the all-types figure, and the type 3 share of attendances.",
+   "src": [
+    "csv_oct",
+    "rcem_site"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "In April 2004, 83 English EDs showed a spike in departures in the final 20 minutes before 4 hours. It affected 12.3% of admitted and 3.6% of discharged patients. The authors did not allege manipulation.",
+   "kind": "documented",
+   "src": [
+    "locker2005"
+   ]
+  },
+  {
+   "text": "At one of two hospitals studied, a large share of patients left in the last 10 to 20 minutes before 4 hours. The authors suggest some admissions were made to meet the target.",
+   "kind": "documented",
+   "src": [
+    "eatock2017"
+   ]
+  },
+  {
+   "text": "When one ED stopped reporting the 4-hour standard, short-stay admissions fell from about 18% to 13%, but time in ED rose.",
+   "kind": "documented",
+   "src": [
+    "momesso"
+   ]
+  },
+  {
+   "text": "A Commission for Health Improvement report, cited by Bevan and Hamblin, found some hospitals kept patients in ambulances outside. The 15-minute handover rule now limits this.",
+   "kind": "documented",
+   "src": [
+    "bevan2009",
+    "defs"
+   ]
+  },
+  {
+   "text": "After a 2017 NHSI letter, some trusts added off-site type 3 attendances and new pathways to their returns. Review: up to 26,000 a month, 0.11 to 0.18 points.",
+   "kind": "documented",
+   "src": [
+    "uec_2018",
+    "osr_jan18",
+    "nhse_feb18"
+   ]
+  },
+  {
+   "text": "One trust rose from 67.1% to 88.4% four-hour performance in the single month that decided incentive funds. Such surges often fell back afterwards. RCEM called it a possible risk of gaming.",
+   "kind": "documented",
+   "src": [
+    "rcem_cap"
+   ]
+  },
+  {
+   "text": "Could moving patients to an assessment area at 3h55 stop the clock without changing their care? The definitions allow it if the area meets ward criteria.",
+   "kind": "possible",
+   "src": [
+    "defs",
+    "eatock2017"
+   ]
+  },
+  {
+   "text": "Could a trust lift its all-types figure by moving minor cases to its type 3 unit while type 1 waits stay long? RCEM warns of this risk.",
+   "kind": "possible",
+   "src": [
+    "rcem_cap"
+   ]
+  },
+  {
+   "text": "The 12-hour trolley wait starts at the decision to admit. Could a late recorded decision make long waits look shorter? The definitions take the decision time as recorded.",
+   "kind": "possible",
+   "src": [
+    "defs",
+    "rcem_iceberg"
+   ]
+  },
+  {
+   "text": "Is gaming widespread? A study of all 155 English hospitals, 2003 to 2006, found large gains and no evidence of gaming or neglect of unmeasured work (working-paper abstract only).",
+   "kind": "possible",
+   "src": [
+    "kelman"
+   ]
+  }
+ ]
+}

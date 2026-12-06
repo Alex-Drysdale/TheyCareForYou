@@ -88,6 +88,14 @@ def run_check(c, rows):
         got = round(100 * s(c["num"]) / s(c["den"]), c["dp"])
     elif c["type"] == "one_minus_ratio_pct":
         got = round(100 * (1 - s(c["num"]) / s(c["den"])), c["dp"])
+    elif c["type"] in ("mean", "count_values"):
+        vals = []
+        for r in rows:
+            try:
+                vals.append(float(str(r.get(c["column"], "")).replace(",", "")))
+            except ValueError:
+                pass
+        got = len(vals) if c["type"] == "count_values" else (round(sum(vals) / len(vals), c["dp"]) if vals else None)
     else:
         raise ValueError(c["type"])
     expect = c.get("expect")

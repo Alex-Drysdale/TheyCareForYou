@@ -102,3 +102,12 @@ def test_known_published_figures():
     assert a["_meta"]["period"] == "October 2026" and a["_meta"]["england"]["pct4h"] == 74.0   # NHS England board report, Nov 2026
     r = json.loads((ROOT / "rtt.json").read_text(encoding="utf-8"))
     assert r["RD1"]["total"] == 42853 and r["RD1"]["pct18"] == 69.6
+    c = json.loads((ROOT / "corridor.json").read_text(encoding="utf-8"))
+    assert c["_meta"]["england"]["ed"]["published_avg"] == 2718 and c["_meta"]["england"]["ed"]["avg"] == 2718   # board report, Nov 2026
+    assert c["_meta"]["england"]["bed_total"]["published_avg"] == 840
+
+
+def test_trust_averages_match_published(hospitals):
+    c = json.loads((ROOT / "corridor.json").read_text(encoding="utf-8"))
+    for code in ("RH5", "RD1", "RA7"):
+        assert c[code]["ed"]["avg"] == c[code]["ed"]["published_avg"], code

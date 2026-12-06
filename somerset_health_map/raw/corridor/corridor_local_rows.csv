@@ -1,0 +1,321 @@
+Region,ICB Name,Org Code,Org Name,Provider Type,Subject,Metric,Period,Value
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Monthly Average,01-Oct-26,"2,718"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Monthly Average,01-Oct-26,232
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Monthly Average,01-Oct-26,21
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Monthly Average,01-Oct-26,27
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Monthly Average,01-Oct-26,3
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,01-Oct-26,"2,916"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,01-Oct-26,275
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,01-Oct-26,17
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,01-Oct-26,29
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,01-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,02-Oct-26,"2,826"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,02-Oct-26,257
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,02-Oct-26,22
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,02-Oct-26,14
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,02-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,03-Oct-26,"2,500"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,03-Oct-26,230
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,03-Oct-26,20
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,03-Oct-26,10
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,03-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,04-Oct-26,"2,443"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,04-Oct-26,230
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,04-Oct-26,31
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,04-Oct-26,25
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,04-Oct-26,4
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,05-Oct-26,"2,829"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,05-Oct-26,317
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,05-Oct-26,26
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,05-Oct-26,30
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,05-Oct-26,15
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,06-Oct-26,"3,188"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,06-Oct-26,313
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,06-Oct-26,24
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,06-Oct-26,27
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,06-Oct-26,12
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,07-Oct-26,"2,911"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,07-Oct-26,183
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,07-Oct-26,19
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,07-Oct-26,18
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,07-Oct-26,12
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,08-Oct-26,"2,656"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,08-Oct-26,166
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,08-Oct-26,19
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,08-Oct-26,20
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,08-Oct-26,4
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,09-Oct-26,"2,525"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,09-Oct-26,159
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,09-Oct-26,22
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,09-Oct-26,0
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,09-Oct-26,3
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,10-Oct-26,"2,377"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,10-Oct-26,143
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,10-Oct-26,23
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,10-Oct-26,1
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,10-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,11-Oct-26,"2,123"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,11-Oct-26,162
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,11-Oct-26,20
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,11-Oct-26,1
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,11-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,12-Oct-26,"2,763"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,12-Oct-26,246
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,12-Oct-26,17
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,12-Oct-26,25
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,12-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,13-Oct-26,"3,193"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,13-Oct-26,323
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,13-Oct-26,20
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,13-Oct-26,56
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,13-Oct-26,10
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,14-Oct-26,"2,972"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,14-Oct-26,249
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,14-Oct-26,24
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,14-Oct-26,35
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,14-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,15-Oct-26,"2,696"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,15-Oct-26,253
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,15-Oct-26,20
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,15-Oct-26,48
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,15-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,16-Oct-26,"2,839"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,16-Oct-26,203
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,16-Oct-26,20
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,16-Oct-26,15
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,16-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,17-Oct-26,"2,385"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,17-Oct-26,211
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,17-Oct-26,27
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,17-Oct-26,22
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,17-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,18-Oct-26,"2,198"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,18-Oct-26,226
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,18-Oct-26,26
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,18-Oct-26,27
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,18-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,19-Oct-26,"2,671"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,19-Oct-26,216
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,19-Oct-26,13
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,19-Oct-26,63
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,19-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,20-Oct-26,"2,914"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,20-Oct-26,251
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,20-Oct-26,15
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,20-Oct-26,52
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,20-Oct-26,4
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,21-Oct-26,"2,765"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,21-Oct-26,207
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,21-Oct-26,18
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,21-Oct-26,19
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,21-Oct-26,7
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,22-Oct-26,"2,743"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,22-Oct-26,196
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,22-Oct-26,21
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,22-Oct-26,12
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,22-Oct-26,6
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,23-Oct-26,"2,821"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,23-Oct-26,215
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,23-Oct-26,17
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,23-Oct-26,13
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,23-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,24-Oct-26,"2,540"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,24-Oct-26,210
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,24-Oct-26,29
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,24-Oct-26,18
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,24-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,25-Oct-26,"2,499"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,25-Oct-26,238
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,25-Oct-26,23
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,25-Oct-26,42
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,25-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,26-Oct-26,"3,004"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,26-Oct-26,314
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,26-Oct-26,16
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,26-Oct-26,38
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,26-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,27-Oct-26,"3,058"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,27-Oct-26,279
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,27-Oct-26,17
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,27-Oct-26,58
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,27-Oct-26,9
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,28-Oct-26,"3,071"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,28-Oct-26,223
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,28-Oct-26,17
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,28-Oct-26,9
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,28-Oct-26,6
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,29-Oct-26,"2,801"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,29-Oct-26,237
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,29-Oct-26,19
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,29-Oct-26,51
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,29-Oct-26,6
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,30-Oct-26,"2,634"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,30-Oct-26,217
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,30-Oct-26,19
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,30-Oct-26,37
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,30-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_ED,Daily,31-Oct-26,"2,389"
+,,Y58,SOUTH WEST,,CorridorCare_ED,Daily,31-Oct-26,229
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,31-Oct-26,27
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,31-Oct-26,24
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_ED,Daily,31-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Monthly Average,01-Oct-26,840
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Monthly Average,01-Oct-26,103
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Monthly Average,01-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Monthly Average,01-Oct-26,64
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Monthly Average,01-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,01-Oct-26,862
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,01-Oct-26,124
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,01-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,01-Oct-26,74
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,01-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,02-Oct-26,801
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,02-Oct-26,105
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,02-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,02-Oct-26,59
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,02-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,03-Oct-26,659
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,03-Oct-26,80
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,03-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,03-Oct-26,54
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,03-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,04-Oct-26,644
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,04-Oct-26,82
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,04-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,04-Oct-26,50
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,04-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,05-Oct-26,815
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,05-Oct-26,95
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,05-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,05-Oct-26,52
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,05-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,06-Oct-26,917
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,06-Oct-26,112
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,06-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,06-Oct-26,61
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,06-Oct-26,13
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,07-Oct-26,935
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,07-Oct-26,122
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,07-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,07-Oct-26,61
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,07-Oct-26,13
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,08-Oct-26,824
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,08-Oct-26,94
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,08-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,08-Oct-26,60
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,08-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,09-Oct-26,807
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,09-Oct-26,94
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,09-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,09-Oct-26,62
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,09-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,10-Oct-26,610
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,10-Oct-26,69
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,10-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,10-Oct-26,57
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,10-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,11-Oct-26,698
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,11-Oct-26,71
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,11-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,11-Oct-26,49
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,11-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,12-Oct-26,856
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,12-Oct-26,83
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,12-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,12-Oct-26,49
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,12-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,13-Oct-26,953
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,13-Oct-26,112
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,13-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,13-Oct-26,75
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,13-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,14-Oct-26,938
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,14-Oct-26,132
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,14-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,14-Oct-26,84
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,14-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,15-Oct-26,923
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,15-Oct-26,130
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,15-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,15-Oct-26,81
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,15-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,16-Oct-26,855
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,16-Oct-26,112
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,16-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,16-Oct-26,74
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,16-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,17-Oct-26,748
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,17-Oct-26,92
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,17-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,17-Oct-26,67
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,17-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,18-Oct-26,748
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,18-Oct-26,84
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,18-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,18-Oct-26,47
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,18-Oct-26,1
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,19-Oct-26,889
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,19-Oct-26,111
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,19-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,19-Oct-26,63
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,19-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,20-Oct-26,974
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,20-Oct-26,127
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,20-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,20-Oct-26,78
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,20-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,21-Oct-26,915
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,21-Oct-26,126
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,21-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,21-Oct-26,78
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,21-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,22-Oct-26,852
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,22-Oct-26,113
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,22-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,22-Oct-26,68
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,22-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,23-Oct-26,849
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,23-Oct-26,105
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,23-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,23-Oct-26,61
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,23-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,24-Oct-26,709
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,24-Oct-26,49
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,24-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,24-Oct-26,21
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,24-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,25-Oct-26,775
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,25-Oct-26,85
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,25-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,25-Oct-26,50
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,25-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,26-Oct-26,937
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,26-Oct-26,109
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,26-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,26-Oct-26,58
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,26-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,27-Oct-26,"1,066"
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,27-Oct-26,138
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,27-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,27-Oct-26,78
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,27-Oct-26,7
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,28-Oct-26,"1,018"
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,28-Oct-26,127
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,28-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,28-Oct-26,79
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,28-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,29-Oct-26,927
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,29-Oct-26,117
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,29-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,29-Oct-26,81
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,29-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,30-Oct-26,830
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,30-Oct-26,108
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,30-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,30-Oct-26,70
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,30-Oct-26,0
+,,Total,ENGLAND (All Acute Trusts),,CorridorCare_bed_total,Daily,31-Oct-26,715
+,,Y58,SOUTH WEST,,CorridorCare_bed_total,Daily,31-Oct-26,94
+SOUTH WEST,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",RD1,Royal United Hospitals Bath NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,31-Oct-26,0
+SOUTH WEST,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",RA7,Bristol NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,31-Oct-26,68
+SOUTH WEST,NHS SOMERSET INTEGRATED CARE BOARD,RH5,Somerset NHS Foundation Trust,Type 1,CorridorCare_bed_total,Daily,31-Oct-26,0

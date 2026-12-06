@@ -2,6 +2,7 @@
  "title": "Somerset hospitals",
  "tabs": [
   "Map",
+  "Metrics",
   "Data provenance",
   "Ask the data"
  ],
@@ -24,10 +25,11 @@
   "Ward, council",
   "Map position",
   "Other register records at this postcode",
-  "Waiting list (September 2026)trust-wide",
-  "Waiting under 18 weekstrust-wide",
-  "Waiting over 52 weekstrust-wide",
-  "A&E within 4 hours (October 2026)trust-wide",
+  "Waiting list (September 2026)?trust-wide",
+  "Waiting under 18 weeks?trust-wide",
+  "Waiting over 52 weeks?trust-wide",
+  "A&E within 4 hours (October 2026)?trust-wide",
+  "Corridor care in A&E, per day (October 2026)?trust-wide",
   "Written complaints (2025-26)trust-wide"
  ],
  "graph_types": [
@@ -37,23 +39,23 @@
   ],
   [
    "raw",
-   19
+   23
   ],
   [
    "rule",
-   12
+   13
   ],
   [
    "source",
-   6
+   7
   ],
   [
    "step",
-   8
+   9
   ],
   [
    "table",
-   7
+   8
   ],
   [
    "view",
@@ -67,9 +69,15 @@
   "rtt",
   "complaints",
   "ae",
+  "corridor",
   "mhsds",
   "postcodes",
   "basemap",
   "ask-rtt"
+ ],
+ "metrics": [
+  "ae_4h",
+  "corridor_ed",
+  "rtt_18w"
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T19:23:25",
+ "generated": "2026-12-06T21:21:39",
  "nodes": [
   {
    "id": "src:ods-api",
@@ -28,6 +28,13 @@
    "label": "NHS England A&E attendances",
    "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2026-27/",
    "card": "ae"
+  },
+  {
+   "id": "src:corridor",
+   "type": "source",
+   "label": "NHS England corridor care (UEC SitRep)",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/corridor-care-urgent-and-emergency-care-daily-situation-reports/",
+   "card": "corridor"
   },
   {
    "id": "src:complaints",
@@ -82,6 +89,40 @@
    "sha256": "05c1863cba42",
    "rows": 192,
    "columns": 22
+  },
+  {
+   "id": "file:raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
+   "type": "raw",
+   "label": "Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
+   "path": "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
+   "exists": true,
+   "bytes": 3242174,
+   "modified": "2026-12-06T21:13:31",
+   "sha256": "092aaa551eb4",
+   "rows": 22656,
+   "columns": 9
+  },
+  {
+   "id": "file:raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv",
+   "type": "raw",
+   "label": "Corridor-Care-Publication-2026.09-September-final-v1-csv.csv",
+   "path": "raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv",
+   "exists": true,
+   "bytes": 3140799,
+   "modified": "2026-12-06T21:13:31",
+   "sha256": "53a4daea09f0",
+   "rows": 21948,
+   "columns": 9
+  },
+  {
+   "id": "file:raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1.xlsx",
+   "type": "raw",
+   "label": "Corridor-Care-Publication-2026.10-October-prov-v1.xlsx",
+   "path": "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1.xlsx",
+   "exists": true,
+   "bytes": 162655,
+   "modified": "2026-12-06T21:13:31",
+   "sha256": "658b432c2ae6"
   },
   {
    "id": "file:raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip",
@@ -324,6 +365,47 @@
    "rows": 4
   },
   {
+   "id": "step:corridor",
+   "type": "step",
+   "label": "corridor.py",
+   "does": "Keep the local trusts' daily corridor care rows; monthly averages over days submitted",
+   "script": "corridor.py",
+   "line": 21
+  },
+  {
+   "id": "rule:corridor.py:TRUSTS",
+   "type": "rule",
+   "label": "corridor.py:TRUSTS",
+   "script": "corridor.py",
+   "variable": "TRUSTS",
+   "line": 23,
+   "entries": 3,
+   "preview": "[\"RA7\", \"RD1\", \"RH5\"]"
+  },
+  {
+   "id": "file:raw/corridor/corridor_local_rows.csv",
+   "type": "raw",
+   "label": "corridor_local_rows.csv",
+   "path": "raw/corridor/corridor_local_rows.csv",
+   "exists": true,
+   "bytes": 39918,
+   "modified": "2026-12-06T21:13:32",
+   "sha256": "43a1f384a325",
+   "rows": 320,
+   "columns": 9
+  },
+  {
+   "id": "file:corridor.json",
+   "type": "table",
+   "label": "corridor.json",
+   "path": "corridor.json",
+   "exists": true,
+   "bytes": 1649,
+   "modified": "2026-12-06T21:13:32",
+   "sha256": "2ced1d767dbb",
+   "rows": 4
+  },
+  {
    "id": "step:complaints",
    "type": "step",
    "label": "complaints.py",
@@ -442,9 +524,9 @@
    "label": "provenance.json",
    "path": "provenance.json",
    "exists": true,
-   "bytes": 22069,
-   "modified": "2026-12-06T19:23:24",
-   "sha256": "ce24ea431dd9",
+   "bytes": 25023,
+   "modified": "2026-12-06T21:21:38",
+   "sha256": "ac16998f07dc",
    "rows": 3
   },
   {
@@ -494,7 +576,7 @@
    "path": "raw/postcodes.json",
    "exists": true,
    "bytes": 782154,
-   "modified": "2026-12-06T19:23:24",
+   "modified": "2026-12-06T21:21:38",
    "sha256": "f83217aa3e6f",
    "rows": 326
   },
@@ -505,7 +587,7 @@
    "path": "raw/hospitals_curated.json",
    "exists": true,
    "bytes": 5912,
-   "modified": "2026-12-06T19:23:24",
+   "modified": "2026-12-06T21:21:38",
    "sha256": "9fff92334893",
    "rows": 26
   },
@@ -516,7 +598,7 @@
    "path": "raw/ods_gp_records.json",
    "exists": true,
    "bytes": 614887,
-   "modified": "2026-12-06T19:23:23",
+   "modified": "2026-12-06T21:21:37",
    "sha256": "df2f81942eaf",
    "rows": 164
   },
@@ -542,7 +624,7 @@
    "path": "places.json",
    "exists": true,
    "bytes": 81479,
-   "modified": "2026-12-06T19:23:24",
+   "modified": "2026-12-06T21:21:38",
    "sha256": "10b046983f34",
    "rows": 120
   },
@@ -552,9 +634,9 @@
    "label": "index.html",
    "path": "index.html",
    "exists": true,
-   "bytes": 965154,
-   "modified": "2026-12-06T19:21:53",
-   "sha256": "2785cac5dcdb"
+   "bytes": 1021529,
+   "modified": "2026-12-06T21:17:58",
+   "sha256": "a60fb1b5a15b"
   },
   {
    "id": "step:chat",
@@ -584,6 +666,21 @@
   {
    "from": "src:ae",
    "to": "file:raw/ae/ae_sep26.csv",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:corridor",
+   "to": "file:raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:corridor",
+   "to": "file:raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:corridor",
+   "to": "file:raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1.xlsx",
    "how": "downloaded by hand"
   },
   {
@@ -707,6 +804,26 @@
    "how": "wrote"
   },
   {
+   "from": "file:raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
+   "to": "step:corridor",
+   "how": "read"
+  },
+  {
+   "from": "rule:corridor.py:TRUSTS",
+   "to": "step:corridor",
+   "how": "rule"
+  },
+  {
+   "from": "step:corridor",
+   "to": "file:raw/corridor/corridor_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:corridor",
+   "to": "file:corridor.json",
+   "how": "wrote"
+  },
+  {
    "from": "file:raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip",
    "to": "step:complaints",
    "how": "read"
@@ -778,6 +895,11 @@
   },
   {
    "from": "file:ae.json",
+   "to": "step:build",
+   "how": "read"
+  },
+  {
+   "from": "file:corridor.json",
    "to": "step:build",
    "how": "read"
   },
@@ -863,6 +985,16 @@
   },
   {
    "from": "file:raw/ae/ae_oct26.csv",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv",
    "to": "step:chat",
    "how": "read"
   },

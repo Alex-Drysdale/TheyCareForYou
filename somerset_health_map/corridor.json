@@ -1,0 +1,86 @@
+{
+ "RH5": {
+  "ed": {
+   "published_avg": 3.0,
+   "avg": 3,
+   "days_submitted": 31,
+   "days": 31
+  },
+  "name": "Somerset NHS Foundation Trust",
+  "bed_total": {
+   "published_avg": 1.0,
+   "avg": 1,
+   "days_submitted": 31,
+   "days": 31
+  },
+  "period": "October 2026"
+ },
+ "RD1": {
+  "ed": {
+   "published_avg": 21.0,
+   "avg": 21,
+   "days_submitted": 31,
+   "days": 31
+  },
+  "name": "Royal United Hospitals Bath NHS Foundation Trust",
+  "bed_total": {
+   "published_avg": 0.0,
+   "avg": 0,
+   "days_submitted": 31,
+   "days": 31
+  },
+  "period": "October 2026"
+ },
+ "RA7": {
+  "ed": {
+   "published_avg": 27.0,
+   "avg": 27,
+   "days_submitted": 31,
+   "days": 31
+  },
+  "name": "Bristol NHS Foundation Trust",
+  "bed_total": {
+   "published_avg": 64.0,
+   "avg": 64,
+   "days_submitted": 31,
+   "days": 31
+  },
+  "period": "October 2026"
+ },
+ "_meta": {
+  "period": "October 2026",
+  "provisional": true,
+  "source_file": "Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
+  "england": {
+   "ed": {
+    "published_avg": 2718.0,
+    "avg": 2718,
+    "days_submitted": 31,
+    "days": 31
+   },
+   "name": "ENGLAND (All Acute Trusts)",
+   "bed_total": {
+    "published_avg": 840.0,
+    "avg": 840,
+    "days_submitted": 31,
+    "days": 31
+   }
+  },
+  "south_west": {
+   "ed": {
+    "published_avg": 232.0,
+    "avg": 232,
+    "days_submitted": 31,
+    "days": 31
+   },
+   "name": "SOUTH WEST",
+   "bed_total": {
+    "published_avg": 103.0,
+    "avg": 103,
+    "days_submitted": 31,
+    "days": 31
+   }
+  },
+  "processed": "2026-12-06T21:13:32"
+ }
+}

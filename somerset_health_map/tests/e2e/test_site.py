@@ -125,6 +125,33 @@ def test_ask_tab_quick_look(page):
     shot(page, "07_ask")
 
 
+def test_card_links_to_metric_page(page):
+    page.evaluate("showView('mapview')")
+    open_hospital(page, "Royal United Hospital Bath")
+    page.locator("table.fields tr", has_text="Corridor care in A&E").locator("a.mlink").click()
+    page.wait_for_selector("#metrics:not([hidden]) #m-page h2")
+    assert page.locator("#m-page h2").inner_text() == "Corridor care in A&E"
+    assert page.locator("#m-list a.on").inner_text() == "Corridor care in A&E"
+
+
+def test_metric_page_sections_and_evidence(page):
+    page.evaluate("location.hash = '#metric/corridor_ed'")
+    page.wait_for_selector("#m-page h2")
+    heads = page.locator("#m-page h3").all_inner_texts()
+    assert [h.lower() for h in heads][:3] == ["what it is", "does it count?", "how it is recorded"]
+    page.wait_for_function("[...document.querySelectorAll('#m-page .evid')].every(e => e.querySelector('.ok, .bad'))", timeout=20000)
+    assert page.locator("#m-page .evid .bad").count() == 0
+    assert page.locator("#m-page .evid .ok").count() == page.locator("#m-page .evid").count() >= 4
+    assert page.locator("#m-page .kind.documented").count() >= 1
+    shot(page, "08_metric_page")
+
+
+def test_metric_citations_jump_to_sources(page):
+    page.evaluate("location.hash = '#metric/corridor_ed'")
+    href = page.locator("#m-page sup.s a").first.get_attribute("href")
+    assert page.locator(href.replace("#", "#", 1)).count() == 1
+
+
 def test_no_javascript_errors(page):
     assert page.errors == []
 
@@ -141,6 +168,7 @@ def test_page_snapshot(page):
       card_fields: [...document.querySelectorAll('table.fields tr')].map(r => r.cells[0].textContent),
       graph_types: Object.entries(LINEAGE.nodes.reduce((a, n) => (a[n.type] = (a[n.type] || 0) + 1, a), {})).sort(),
       provenance_sources: PROVENANCE.sources.map(s => s.id),
+      metrics: METRICS.map(m => m.id),
     })""")
     base = HERE / "baseline.json"
     if os.environ.get("UPDATE_BASELINE") == "1" or not base.exists():

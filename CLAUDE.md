@@ -15,7 +15,8 @@ Also follow `C:\Users\drysd\Documents\agent-learnings\LEARNINGS.md` where it app
 - Hospitals first. Only NHS-run sites on the page and in the chat. No independent, primary-care or non-NHS sites.
 - Text has to justify itself: no explanatory paragraphs, short labels, details on click.
 - Every new dataset: a `STEP` dict in its script, raw file saved under `raw/`, fields with `path` / `raw` / `check`, and one published figure pinned in `tests/test_pipeline.py::test_known_published_figures`.
-- Trust-level figures (RTT, A&E, complaints) are marked trust-wide on site cards; never present them as the site's own.
+- Every card metric gets a page in `somerset_health_map/metrics/<id>.json` (schema in `metrics/SCHEMA.md`): every claim cites a source that was read; 'documented' gaming needs a source showing it happened, otherwise phrase it as a question; examples from our data carry an evidence check.
+- Trust-level figures (RTT, A&E, corridor care, complaints) are marked trust-wide on site cards; never present them as the site's own.
 - Lineage is read from `STEP` dicts with `ast`; scripts are never run to build the graph.
 - Libraries: Cytoscape.js + dagre, Leaflet, pandas, pytest, Playwright with installed Chrome. No Kedro.
 - Chat model: `deepseek/deepseek-v4-pro` via OpenRouter.

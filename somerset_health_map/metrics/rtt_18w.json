@@ -1,0 +1,970 @@
+{
+ "id": "rtt_18w",
+ "title": "Waiting under 18 weeks for planned hospital treatment",
+ "one_line": "Share of people still waiting for consultant-led planned treatment at month end who have waited 18 weeks or less; the same data counts those waiting over 52 weeks.",
+ "published": "Monthly, NHS England, Referral to Treatment (RTT) waiting times statistics; September 2026 data came out on 12 November 2026",
+ "sources": [
+  {
+   "id": "rttpage",
+   "label": "NHS England: Consultant-led Referral to Treatment waiting times",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "rttdata",
+   "label": "NHS England: RTT data 2026-27 (monthly provider and commissioner files)",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "userg",
+   "label": "NHS England: RTT statistics user guidance, definitions and quality",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-statistics-user-guidance/",
+   "publisher": "NHS England",
+   "date": "2026-10"
+  },
+  {
+   "id": "rules",
+   "label": "DHSC: Referral to treatment consultant-led waiting times rules suite",
+   "url": "https://www.gov.uk/government/publications/right-to-start-consultant-led-treatment-within-18-weeks/referral-to-treatment-consultant-led-waiting-times-rules-suite-october-2022",
+   "publisher": "Department of Health and Social Care",
+   "date": "2022-10"
+  },
+  {
+   "id": "guid",
+   "label": "NHS England: Recording and reporting RTT waiting times for consultant-led elective care, v5.2",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+   "publisher": "NHS England",
+   "date": "2025-02"
+  },
+  {
+   "id": "faq",
+   "label": "NHS England: Recording and reporting RTT guidance, accompanying FAQs v1.5",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Recording-and-reporting-RTT-waiting-times-guidance-Accompanying-FAQs-v1.5-Oct26.pdf",
+   "publisher": "NHS England",
+   "date": "2026-10"
+  },
+  {
+   "id": "guidpage",
+   "label": "NHS England: RTT rules and guidance page",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-guidance/",
+   "publisher": "NHS England",
+   "date": "2026-10"
+  },
+  {
+   "id": "spn",
+   "label": "NHS England: RTT statistical press notice, September 2026",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Sep26-RTT-SPN-publication-PDF-391K-ojyW5x.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "ur",
+   "label": "NHS England: Derived unreported removals summary",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/20260414-Unreported-Removals-Summary.docx",
+   "publisher": "NHS England",
+   "date": "2026-04-14"
+  },
+  {
+   "id": "osr",
+   "label": "OSR: Review of compliance with the Code of Practice for Statistics, RTT statistics",
+   "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/2026/03/NHSE_referral_to_treatment_rtt_compliance_review_report.pdf",
+   "publisher": "Office for Statistics Regulation",
+   "date": "2026-03"
+  },
+  {
+   "id": "nuff",
+   "label": "Nuffield Trust (QualityWatch): Why is the planned care waiting list coming down and what does the data really tell us?",
+   "url": "https://www.nuffieldtrust.org.uk/news-item/why-is-the-planned-care-waiting-list-coming-down-and-what-does-the-data-really-tell-us",
+   "publisher": "Nuffield Trust",
+   "date": "2025-08-13"
+  },
+  {
+   "id": "nao14",
+   "label": "NAO: NHS waiting times for elective care in England (HC 964)",
+   "url": "https://www.nao.org.uk/wp-content/uploads/2014/01/NHS-waiting-times-for-elective-care-in-England-summary.pdf",
+   "publisher": "National Audit Office",
+   "date": "2014-01-23"
+  },
+  {
+   "id": "ons",
+   "label": "ONS: NHS planned care waiting times across the UK",
+   "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthcaresystem/articles/nhsplannedcarewaitingtimesacrosstheuk/2024-06-18",
+   "publisher": "Office for National Statistics",
+   "date": "2024-06-18"
+  },
+  {
+   "id": "reform",
+   "label": "NHS England: Reforming elective care for patients",
+   "url": "https://www.england.nhs.uk/long-read/reforming-elective-care-for-patients/",
+   "publisher": "NHS England",
+   "date": "2025-01"
+  },
+  {
+   "id": "stg",
+   "label": "St George's: St George's to return to reporting its RTT data",
+   "url": "https://www.stgeorges.nhs.uk/newsitem/st-georges-to-return-to-reporting-its-referral-to-treatment-rtt-data/",
+   "publisher": "St George's University Hospitals NHS FT",
+   "date": "2019-02-07"
+  },
+  {
+   "id": "hsj_kett",
+   "label": "HSJ: Trust cut thousands of patients from waiting lists in 'unsafe' practice (paywalled; opening text read)",
+   "url": "https://hsj.co.uk/kettering-general-hospital-nhs-foundation-trust/trust-cut-thousands-of-patients-from-waiting-lists-in-unsafe-practice/7020022.article",
+   "publisher": "HSJ",
+   "date": "2017-06-28"
+  },
+  {
+   "id": "hsj_1800",
+   "label": "HSJ: 'Computer error' removed 1,800 patients from trust's elective waiting list (paywalled; opening text read)",
+   "url": "https://www.hsj.co.uk/quality-and-performance/exclusive-computer-error-removed-1800-patients-from-trusts-elective-waiting-list/7032353.article",
+   "publisher": "HSJ",
+   "date": "2022-04-26"
+  },
+  {
+   "id": "hsj_ur",
+   "label": "HSJ: Elective target hit after spike in 'unreported removals' (paywalled; opening text read)",
+   "url": "https://www.hsj.co.uk/quality-and-performance/elective-target-hit-after-spike-in-unreported-removals/7041721.article",
+   "publisher": "HSJ",
+   "date": "2026-05-14"
+  }
+ ],
+ "what": [
+  {
+   "text": "Incomplete pathways are people still waiting to start treatment at month end. The headline is the share in the 0-18 week bands. The operational standard is 92%.",
+   "src": [
+    "userg"
+   ]
+  },
+  {
+   "text": "The same returns count long waits: over 52, 65, 78 and 104 weeks.",
+   "src": [
+    "userg",
+    "spn"
+   ]
+  },
+  {
+   "text": "September 2026, England, with estimates for missing trusts: 7.4 million pathways waiting, 65.8% within 18 weeks, 116,353 waiting over 52 weeks. Median wait 12.2 weeks.",
+   "src": [
+    "spn"
+   ]
+  },
+  {
+   "text": "It counts pathways, not people. One person can wait on several. NHS England estimates about 85 unique patients per 100 pathways, around 6.2 million people.",
+   "src": [
+    "spn",
+    "ons"
+   ]
+  },
+  {
+   "text": "Published monthly per provider trust and per commissioner, with incomplete, admitted, non-admitted and new-period files.",
+   "src": [
+    "rttdata",
+    "rttpage"
+   ]
+  },
+  {
+   "text": "Incomplete pathways are reported against the treatment function they sit in at submission; it can change as the pathway moves on.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Only consultant-led care is in scope. A clock starts at referral and stops at first definitive treatment or a decision that none is needed.",
+   "src": [
+    "rules"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Consultant decides to watch and wait (active monitoring) with no treatment for now",
+   "verdict": "does not count",
+   "why": "Starting active monitoring stops the clock, so the person leaves the waiting list. A later decision to treat starts a new clock.",
+   "src": [
+    "rules",
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient does not attend their first appointment",
+   "verdict": "does not count",
+   "why": "The clock is nullified, removed from measurement entirely, if the provider can show the appointment was clearly communicated. A new clock starts only on rebooking or re-referral.",
+   "src": [
+    "rules"
+   ]
+  },
+  {
+   "case": "Patient misses a later appointment",
+   "verdict": "depends",
+   "why": "The clock stops only if the patient is discharged to the GP under a published DNA policy that protects vulnerable patients. If the trust keeps them, the clock keeps running.",
+   "src": [
+    "rules"
+   ]
+  },
+  {
+   "case": "Patient declines two reasonable dates offered",
+   "verdict": "depends",
+   "why": "The clock may stop via active monitoring. It stays open if an offer was unreasonable. They should be reviewed every 12 weeks; returning starts a new clock at zero.",
+   "src": [
+    "rules",
+    "faq"
+   ]
+  },
+  {
+   "case": "Patient asks to put off surgery for a holiday",
+   "verdict": "depends",
+   "why": "There has been no clock pause since 1 October 2015. The clock keeps running unless the clinician places the patient on active monitoring, which stops it.",
+   "src": [
+    "rules",
+    "guidpage",
+    "guid"
+   ]
+  },
+  {
+   "case": "Consultant refers the patient to another consultant in the same trust for a new condition",
+   "verdict": "counts",
+   "why": "A new, separate clock starts for the new condition. The original pathway's clock is unaffected.",
+   "src": [
+    "rules",
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient admitted as a day case for a diagnostic test only",
+   "verdict": "counts",
+   "why": "A diagnostic-only admission does not stop the clock. The person stays on the list until first definitive treatment.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "GP sends patient straight to a test under an agreed straight-to-test pathway",
+   "verdict": "counts",
+   "why": "Straight-to-test arrangements start a clock. Direct access diagnostics without such an arrangement do not.",
+   "src": [
+    "rules"
+   ]
+  },
+  {
+   "case": "Patient on a suspected cancer pathway",
+   "verdict": "counts",
+   "why": "Patients covered by cancer waiting time standards are also covered by RTT and should be reported on the RTT return.",
+   "src": [
+    "faq"
+   ]
+  },
+  {
+   "case": "Second eye cataract after the first eye is done",
+   "verdict": "depends",
+   "why": "The first operation stops its clock. A new clock starts when the patient is fit and ready for the second, not when capacity exists.",
+   "src": [
+    "rules",
+    "guid"
+   ]
+  },
+  {
+   "case": "Child waiting for community paediatrics",
+   "verdict": "does not count",
+   "why": "Community service pathways left RTT from February 2024 and moved to community health services collections.",
+   "src": [
+    "userg"
+   ]
+  },
+  {
+   "case": "Pregnant woman booked under obstetrics",
+   "verdict": "does not count",
+   "why": "Pregnancy referrals start a clock only for a separate condition needing consultant-led medical or surgical care.",
+   "src": [
+    "rules"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Providers submit aggregate monthly returns. Commissioners check them by the 18th working day; NHS England runs central validation checks listed in Annex B of the guidance.",
+   "src": [
+    "userg",
+    "guid"
+   ]
+  },
+  {
+   "text": "Pathways are linked by a patient pathway identifier plus provider code, joining outpatient, diagnostic and inpatient events.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "When clinical responsibility moves to another provider, the reporting moves too. A referral just for a test or opinion stays with the first provider.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Providers that cannot identify a clock start report it as unknown; under 0.05% of completed pathways in 2025/26.",
+   "src": [
+    "guid",
+    "userg"
+   ]
+  },
+  {
+   "text": "Where an acute trust does not submit, NHS England adds an estimate from its last return to national figures. Trust-level tables carry no figures for that month.",
+   "src": [
+    "spn",
+    "userg"
+   ]
+  },
+  {
+   "text": "Revisions are usually released in January and July.",
+   "src": [
+    "userg"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "Somerset NHS FT reports one waiting list for Musgrove Park and Yeovil: 63.9% under 18 weeks in September 2026. The data can't split the two hospitals.",
+   "src": [
+    "rttdata"
+   ],
+   "evidence": {
+    "label": "RH5 % under 18 weeks",
+    "raw": {
+     "file": "raw/rtt_rows.csv",
+     "format": "csv",
+     "find": {
+      "Provider Org Code": "RH5",
+      "RTT Part Type": "Part_2",
+      "Treatment Function Code": "C_999"
+     },
+     "columns": [
+      "Gt 00 To 01 Weeks SUM 1",
+      "Gt 01 To 02 Weeks SUM 1",
+      "Gt 02 To 03 Weeks SUM 1",
+      "Gt 03 To 04 Weeks SUM 1",
+      "Gt 04 To 05 Weeks SUM 1",
+      "Gt 05 To 06 Weeks SUM 1",
+      "Gt 06 To 07 Weeks SUM 1",
+      "Gt 07 To 08 Weeks SUM 1",
+      "Gt 08 To 09 Weeks SUM 1",
+      "Gt 09 To 10 Weeks SUM 1",
+      "Gt 10 To 11 Weeks SUM 1",
+      "Gt 11 To 12 Weeks SUM 1",
+      "Gt 12 To 13 Weeks SUM 1",
+      "Gt 13 To 14 Weeks SUM 1",
+      "Gt 14 To 15 Weeks SUM 1",
+      "Gt 15 To 16 Weeks SUM 1",
+      "Gt 16 To 17 Weeks SUM 1",
+      "Gt 17 To 18 Weeks SUM 1",
+      "Gt 18 To 19 Weeks SUM 1",
+      "Gt 19 To 20 Weeks SUM 1",
+      "Gt 20 To 21 Weeks SUM 1",
+      "Gt 21 To 22 Weeks SUM 1",
+      "Gt 22 To 23 Weeks SUM 1",
+      "Gt 23 To 24 Weeks SUM 1",
+      "Gt 24 To 25 Weeks SUM 1",
+      "Gt 25 To 26 Weeks SUM 1",
+      "Gt 26 To 27 Weeks SUM 1",
+      "Gt 27 To 28 Weeks SUM 1",
+      "Gt 28 To 29 Weeks SUM 1",
+      "Gt 29 To 30 Weeks SUM 1",
+      "Gt 30 To 31 Weeks SUM 1",
+      "Gt 31 To 32 Weeks SUM 1",
+      "Gt 32 To 33 Weeks SUM 1",
+      "Gt 33 To 34 Weeks SUM 1",
+      "Gt 34 To 35 Weeks SUM 1",
+      "Gt 35 To 36 Weeks SUM 1",
+      "Gt 36 To 37 Weeks SUM 1",
+      "Gt 37 To 38 Weeks SUM 1",
+      "Gt 38 To 39 Weeks SUM 1",
+      "Gt 39 To 40 Weeks SUM 1",
+      "Gt 40 To 41 Weeks SUM 1",
+      "Gt 41 To 42 Weeks SUM 1",
+      "Gt 42 To 43 Weeks SUM 1",
+      "Gt 43 To 44 Weeks SUM 1",
+      "Gt 44 To 45 Weeks SUM 1",
+      "Gt 45 To 46 Weeks SUM 1",
+      "Gt 46 To 47 Weeks SUM 1",
+      "Gt 47 To 48 Weeks SUM 1",
+      "Gt 48 To 49 Weeks SUM 1",
+      "Gt 49 To 50 Weeks SUM 1",
+      "Gt 50 To 51 Weeks SUM 1",
+      "Gt 51 To 52 Weeks SUM 1",
+      "Gt 52 To 53 Weeks SUM 1",
+      "Gt 53 To 54 Weeks SUM 1",
+      "Gt 54 To 55 Weeks SUM 1",
+      "Gt 55 To 56 Weeks SUM 1",
+      "Gt 56 To 57 Weeks SUM 1",
+      "Gt 57 To 58 Weeks SUM 1",
+      "Gt 58 To 59 Weeks SUM 1",
+      "Gt 59 To 60 Weeks SUM 1",
+      "Gt 60 To 61 Weeks SUM 1",
+      "Gt 61 To 62 Weeks SUM 1",
+      "Gt 62 To 63 Weeks SUM 1",
+      "Gt 63 To 64 Weeks SUM 1",
+      "Gt 64 To 65 Weeks SUM 1",
+      "Gt 65 To 66 Weeks SUM 1",
+      "Gt 66 To 67 Weeks SUM 1",
+      "Gt 67 To 68 Weeks SUM 1",
+      "Gt 68 To 69 Weeks SUM 1",
+      "Gt 69 To 70 Weeks SUM 1",
+      "Gt 70 To 71 Weeks SUM 1",
+      "Gt 71 To 72 Weeks SUM 1",
+      "Gt 72 To 73 Weeks SUM 1",
+      "Gt 73 To 74 Weeks SUM 1",
+      "Gt 74 To 75 Weeks SUM 1",
+      "Gt 75 To 76 Weeks SUM 1",
+      "Gt 76 To 77 Weeks SUM 1",
+      "Gt 77 To 78 Weeks SUM 1",
+      "Gt 78 To 79 Weeks SUM 1",
+      "Gt 79 To 80 Weeks SUM 1",
+      "Gt 80 To 81 Weeks SUM 1",
+      "Gt 81 To 82 Weeks SUM 1",
+      "Gt 82 To 83 Weeks SUM 1",
+      "Gt 83 To 84 Weeks SUM 1",
+      "Gt 84 To 85 Weeks SUM 1",
+      "Gt 85 To 86 Weeks SUM 1",
+      "Gt 86 To 87 Weeks SUM 1",
+      "Gt 87 To 88 Weeks SUM 1",
+      "Gt 88 To 89 Weeks SUM 1",
+      "Gt 89 To 90 Weeks SUM 1",
+      "Gt 90 To 91 Weeks SUM 1",
+      "Gt 91 To 92 Weeks SUM 1",
+      "Gt 92 To 93 Weeks SUM 1",
+      "Gt 93 To 94 Weeks SUM 1",
+      "Gt 94 To 95 Weeks SUM 1",
+      "Gt 95 To 96 Weeks SUM 1",
+      "Gt 96 To 97 Weeks SUM 1",
+      "Gt 97 To 98 Weeks SUM 1",
+      "Gt 98 To 99 Weeks SUM 1",
+      "Gt 99 To 100 Weeks SUM 1",
+      "Gt 100 To 101 Weeks SUM 1",
+      "Gt 101 To 102 Weeks SUM 1",
+      "Gt 102 To 103 Weeks SUM 1",
+      "Gt 103 To 104 Weeks SUM 1",
+      "Gt 104 Weeks SUM 1"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Gt 00 To 01 Weeks SUM 1",
+      "Gt 01 To 02 Weeks SUM 1",
+      "Gt 02 To 03 Weeks SUM 1",
+      "Gt 03 To 04 Weeks SUM 1",
+      "Gt 04 To 05 Weeks SUM 1",
+      "Gt 05 To 06 Weeks SUM 1",
+      "Gt 06 To 07 Weeks SUM 1",
+      "Gt 07 To 08 Weeks SUM 1",
+      "Gt 08 To 09 Weeks SUM 1",
+      "Gt 09 To 10 Weeks SUM 1",
+      "Gt 10 To 11 Weeks SUM 1",
+      "Gt 11 To 12 Weeks SUM 1",
+      "Gt 12 To 13 Weeks SUM 1",
+      "Gt 13 To 14 Weeks SUM 1",
+      "Gt 14 To 15 Weeks SUM 1",
+      "Gt 15 To 16 Weeks SUM 1",
+      "Gt 16 To 17 Weeks SUM 1",
+      "Gt 17 To 18 Weeks SUM 1"
+     ],
+     "den": [
+      "Gt 00 To 01 Weeks SUM 1",
+      "Gt 01 To 02 Weeks SUM 1",
+      "Gt 02 To 03 Weeks SUM 1",
+      "Gt 03 To 04 Weeks SUM 1",
+      "Gt 04 To 05 Weeks SUM 1",
+      "Gt 05 To 06 Weeks SUM 1",
+      "Gt 06 To 07 Weeks SUM 1",
+      "Gt 07 To 08 Weeks SUM 1",
+      "Gt 08 To 09 Weeks SUM 1",
+      "Gt 09 To 10 Weeks SUM 1",
+      "Gt 10 To 11 Weeks SUM 1",
+      "Gt 11 To 12 Weeks SUM 1",
+      "Gt 12 To 13 Weeks SUM 1",
+      "Gt 13 To 14 Weeks SUM 1",
+      "Gt 14 To 15 Weeks SUM 1",
+      "Gt 15 To 16 Weeks SUM 1",
+      "Gt 16 To 17 Weeks SUM 1",
+      "Gt 17 To 18 Weeks SUM 1",
+      "Gt 18 To 19 Weeks SUM 1",
+      "Gt 19 To 20 Weeks SUM 1",
+      "Gt 20 To 21 Weeks SUM 1",
+      "Gt 21 To 22 Weeks SUM 1",
+      "Gt 22 To 23 Weeks SUM 1",
+      "Gt 23 To 24 Weeks SUM 1",
+      "Gt 24 To 25 Weeks SUM 1",
+      "Gt 25 To 26 Weeks SUM 1",
+      "Gt 26 To 27 Weeks SUM 1",
+      "Gt 27 To 28 Weeks SUM 1",
+      "Gt 28 To 29 Weeks SUM 1",
+      "Gt 29 To 30 Weeks SUM 1",
+      "Gt 30 To 31 Weeks SUM 1",
+      "Gt 31 To 32 Weeks SUM 1",
+      "Gt 32 To 33 Weeks SUM 1",
+      "Gt 33 To 34 Weeks SUM 1",
+      "Gt 34 To 35 Weeks SUM 1",
+      "Gt 35 To 36 Weeks SUM 1",
+      "Gt 36 To 37 Weeks SUM 1",
+      "Gt 37 To 38 Weeks SUM 1",
+      "Gt 38 To 39 Weeks SUM 1",
+      "Gt 39 To 40 Weeks SUM 1",
+      "Gt 40 To 41 Weeks SUM 1",
+      "Gt 41 To 42 Weeks SUM 1",
+      "Gt 42 To 43 Weeks SUM 1",
+      "Gt 43 To 44 Weeks SUM 1",
+      "Gt 44 To 45 Weeks SUM 1",
+      "Gt 45 To 46 Weeks SUM 1",
+      "Gt 46 To 47 Weeks SUM 1",
+      "Gt 47 To 48 Weeks SUM 1",
+      "Gt 48 To 49 Weeks SUM 1",
+      "Gt 49 To 50 Weeks SUM 1",
+      "Gt 50 To 51 Weeks SUM 1",
+      "Gt 51 To 52 Weeks SUM 1",
+      "Gt 52 To 53 Weeks SUM 1",
+      "Gt 53 To 54 Weeks SUM 1",
+      "Gt 54 To 55 Weeks SUM 1",
+      "Gt 55 To 56 Weeks SUM 1",
+      "Gt 56 To 57 Weeks SUM 1",
+      "Gt 57 To 58 Weeks SUM 1",
+      "Gt 58 To 59 Weeks SUM 1",
+      "Gt 59 To 60 Weeks SUM 1",
+      "Gt 60 To 61 Weeks SUM 1",
+      "Gt 61 To 62 Weeks SUM 1",
+      "Gt 62 To 63 Weeks SUM 1",
+      "Gt 63 To 64 Weeks SUM 1",
+      "Gt 64 To 65 Weeks SUM 1",
+      "Gt 65 To 66 Weeks SUM 1",
+      "Gt 66 To 67 Weeks SUM 1",
+      "Gt 67 To 68 Weeks SUM 1",
+      "Gt 68 To 69 Weeks SUM 1",
+      "Gt 69 To 70 Weeks SUM 1",
+      "Gt 70 To 71 Weeks SUM 1",
+      "Gt 71 To 72 Weeks SUM 1",
+      "Gt 72 To 73 Weeks SUM 1",
+      "Gt 73 To 74 Weeks SUM 1",
+      "Gt 74 To 75 Weeks SUM 1",
+      "Gt 75 To 76 Weeks SUM 1",
+      "Gt 76 To 77 Weeks SUM 1",
+      "Gt 77 To 78 Weeks SUM 1",
+      "Gt 78 To 79 Weeks SUM 1",
+      "Gt 79 To 80 Weeks SUM 1",
+      "Gt 80 To 81 Weeks SUM 1",
+      "Gt 81 To 82 Weeks SUM 1",
+      "Gt 82 To 83 Weeks SUM 1",
+      "Gt 83 To 84 Weeks SUM 1",
+      "Gt 84 To 85 Weeks SUM 1",
+      "Gt 85 To 86 Weeks SUM 1",
+      "Gt 86 To 87 Weeks SUM 1",
+      "Gt 87 To 88 Weeks SUM 1",
+      "Gt 88 To 89 Weeks SUM 1",
+      "Gt 89 To 90 Weeks SUM 1",
+      "Gt 90 To 91 Weeks SUM 1",
+      "Gt 91 To 92 Weeks SUM 1",
+      "Gt 92 To 93 Weeks SUM 1",
+      "Gt 93 To 94 Weeks SUM 1",
+      "Gt 94 To 95 Weeks SUM 1",
+      "Gt 95 To 96 Weeks SUM 1",
+      "Gt 96 To 97 Weeks SUM 1",
+      "Gt 97 To 98 Weeks SUM 1",
+      "Gt 98 To 99 Weeks SUM 1",
+      "Gt 99 To 100 Weeks SUM 1",
+      "Gt 100 To 101 Weeks SUM 1",
+      "Gt 101 To 102 Weeks SUM 1",
+      "Gt 102 To 103 Weeks SUM 1",
+      "Gt 103 To 104 Weeks SUM 1",
+      "Gt 104 Weeks SUM 1"
+     ],
+     "dp": 1,
+     "expect": 63.9
+    }
+   }
+  },
+  {
+   "text": "Same month: Somerset had 1,764 waiting over 52 weeks, RUH Bath 142, from a list less than a third smaller.",
+   "src": [
+    "rttdata"
+   ],
+   "evidence": {
+    "label": "RH5 over 52 weeks",
+    "raw": {
+     "file": "raw/rtt_rows.csv",
+     "format": "csv",
+     "find": {
+      "Provider Org Code": "RH5",
+      "RTT Part Type": "Part_2",
+      "Treatment Function Code": "C_999"
+     },
+     "columns": [
+      "Gt 00 To 01 Weeks SUM 1",
+      "Gt 01 To 02 Weeks SUM 1",
+      "Gt 02 To 03 Weeks SUM 1",
+      "Gt 03 To 04 Weeks SUM 1",
+      "Gt 04 To 05 Weeks SUM 1",
+      "Gt 05 To 06 Weeks SUM 1",
+      "Gt 06 To 07 Weeks SUM 1",
+      "Gt 07 To 08 Weeks SUM 1",
+      "Gt 08 To 09 Weeks SUM 1",
+      "Gt 09 To 10 Weeks SUM 1",
+      "Gt 10 To 11 Weeks SUM 1",
+      "Gt 11 To 12 Weeks SUM 1",
+      "Gt 12 To 13 Weeks SUM 1",
+      "Gt 13 To 14 Weeks SUM 1",
+      "Gt 14 To 15 Weeks SUM 1",
+      "Gt 15 To 16 Weeks SUM 1",
+      "Gt 16 To 17 Weeks SUM 1",
+      "Gt 17 To 18 Weeks SUM 1",
+      "Gt 18 To 19 Weeks SUM 1",
+      "Gt 19 To 20 Weeks SUM 1",
+      "Gt 20 To 21 Weeks SUM 1",
+      "Gt 21 To 22 Weeks SUM 1",
+      "Gt 22 To 23 Weeks SUM 1",
+      "Gt 23 To 24 Weeks SUM 1",
+      "Gt 24 To 25 Weeks SUM 1",
+      "Gt 25 To 26 Weeks SUM 1",
+      "Gt 26 To 27 Weeks SUM 1",
+      "Gt 27 To 28 Weeks SUM 1",
+      "Gt 28 To 29 Weeks SUM 1",
+      "Gt 29 To 30 Weeks SUM 1",
+      "Gt 30 To 31 Weeks SUM 1",
+      "Gt 31 To 32 Weeks SUM 1",
+      "Gt 32 To 33 Weeks SUM 1",
+      "Gt 33 To 34 Weeks SUM 1",
+      "Gt 34 To 35 Weeks SUM 1",
+      "Gt 35 To 36 Weeks SUM 1",
+      "Gt 36 To 37 Weeks SUM 1",
+      "Gt 37 To 38 Weeks SUM 1",
+      "Gt 38 To 39 Weeks SUM 1",
+      "Gt 39 To 40 Weeks SUM 1",
+      "Gt 40 To 41 Weeks SUM 1",
+      "Gt 41 To 42 Weeks SUM 1",
+      "Gt 42 To 43 Weeks SUM 1",
+      "Gt 43 To 44 Weeks SUM 1",
+      "Gt 44 To 45 Weeks SUM 1",
+      "Gt 45 To 46 Weeks SUM 1",
+      "Gt 46 To 47 Weeks SUM 1",
+      "Gt 47 To 48 Weeks SUM 1",
+      "Gt 48 To 49 Weeks SUM 1",
+      "Gt 49 To 50 Weeks SUM 1",
+      "Gt 50 To 51 Weeks SUM 1",
+      "Gt 51 To 52 Weeks SUM 1",
+      "Gt 52 To 53 Weeks SUM 1",
+      "Gt 53 To 54 Weeks SUM 1",
+      "Gt 54 To 55 Weeks SUM 1",
+      "Gt 55 To 56 Weeks SUM 1",
+      "Gt 56 To 57 Weeks SUM 1",
+      "Gt 57 To 58 Weeks SUM 1",
+      "Gt 58 To 59 Weeks SUM 1",
+      "Gt 59 To 60 Weeks SUM 1",
+      "Gt 60 To 61 Weeks SUM 1",
+      "Gt 61 To 62 Weeks SUM 1",
+      "Gt 62 To 63 Weeks SUM 1",
+      "Gt 63 To 64 Weeks SUM 1",
+      "Gt 64 To 65 Weeks SUM 1",
+      "Gt 65 To 66 Weeks SUM 1",
+      "Gt 66 To 67 Weeks SUM 1",
+      "Gt 67 To 68 Weeks SUM 1",
+      "Gt 68 To 69 Weeks SUM 1",
+      "Gt 69 To 70 Weeks SUM 1",
+      "Gt 70 To 71 Weeks SUM 1",
+      "Gt 71 To 72 Weeks SUM 1",
+      "Gt 72 To 73 Weeks SUM 1",
+      "Gt 73 To 74 Weeks SUM 1",
+      "Gt 74 To 75 Weeks SUM 1",
+      "Gt 75 To 76 Weeks SUM 1",
+      "Gt 76 To 77 Weeks SUM 1",
+      "Gt 77 To 78 Weeks SUM 1",
+      "Gt 78 To 79 Weeks SUM 1",
+      "Gt 79 To 80 Weeks SUM 1",
+      "Gt 80 To 81 Weeks SUM 1",
+      "Gt 81 To 82 Weeks SUM 1",
+      "Gt 82 To 83 Weeks SUM 1",
+      "Gt 83 To 84 Weeks SUM 1",
+      "Gt 84 To 85 Weeks SUM 1",
+      "Gt 85 To 86 Weeks SUM 1",
+      "Gt 86 To 87 Weeks SUM 1",
+      "Gt 87 To 88 Weeks SUM 1",
+      "Gt 88 To 89 Weeks SUM 1",
+      "Gt 89 To 90 Weeks SUM 1",
+      "Gt 90 To 91 Weeks SUM 1",
+      "Gt 91 To 92 Weeks SUM 1",
+      "Gt 92 To 93 Weeks SUM 1",
+      "Gt 93 To 94 Weeks SUM 1",
+      "Gt 94 To 95 Weeks SUM 1",
+      "Gt 95 To 96 Weeks SUM 1",
+      "Gt 96 To 97 Weeks SUM 1",
+      "Gt 97 To 98 Weeks SUM 1",
+      "Gt 98 To 99 Weeks SUM 1",
+      "Gt 99 To 100 Weeks SUM 1",
+      "Gt 100 To 101 Weeks SUM 1",
+      "Gt 101 To 102 Weeks SUM 1",
+      "Gt 102 To 103 Weeks SUM 1",
+      "Gt 103 To 104 Weeks SUM 1",
+      "Gt 104 Weeks SUM 1"
+     ]
+    },
+    "check": {
+     "type": "sum",
+     "columns": [
+      "Gt 52 To 53 Weeks SUM 1",
+      "Gt 53 To 54 Weeks SUM 1",
+      "Gt 54 To 55 Weeks SUM 1",
+      "Gt 55 To 56 Weeks SUM 1",
+      "Gt 56 To 57 Weeks SUM 1",
+      "Gt 57 To 58 Weeks SUM 1",
+      "Gt 58 To 59 Weeks SUM 1",
+      "Gt 59 To 60 Weeks SUM 1",
+      "Gt 60 To 61 Weeks SUM 1",
+      "Gt 61 To 62 Weeks SUM 1",
+      "Gt 62 To 63 Weeks SUM 1",
+      "Gt 63 To 64 Weeks SUM 1",
+      "Gt 64 To 65 Weeks SUM 1",
+      "Gt 65 To 66 Weeks SUM 1",
+      "Gt 66 To 67 Weeks SUM 1",
+      "Gt 67 To 68 Weeks SUM 1",
+      "Gt 68 To 69 Weeks SUM 1",
+      "Gt 69 To 70 Weeks SUM 1",
+      "Gt 70 To 71 Weeks SUM 1",
+      "Gt 71 To 72 Weeks SUM 1",
+      "Gt 72 To 73 Weeks SUM 1",
+      "Gt 73 To 74 Weeks SUM 1",
+      "Gt 74 To 75 Weeks SUM 1",
+      "Gt 75 To 76 Weeks SUM 1",
+      "Gt 76 To 77 Weeks SUM 1",
+      "Gt 77 To 78 Weeks SUM 1",
+      "Gt 78 To 79 Weeks SUM 1",
+      "Gt 79 To 80 Weeks SUM 1",
+      "Gt 80 To 81 Weeks SUM 1",
+      "Gt 81 To 82 Weeks SUM 1",
+      "Gt 82 To 83 Weeks SUM 1",
+      "Gt 83 To 84 Weeks SUM 1",
+      "Gt 84 To 85 Weeks SUM 1",
+      "Gt 85 To 86 Weeks SUM 1",
+      "Gt 86 To 87 Weeks SUM 1",
+      "Gt 87 To 88 Weeks SUM 1",
+      "Gt 88 To 89 Weeks SUM 1",
+      "Gt 89 To 90 Weeks SUM 1",
+      "Gt 90 To 91 Weeks SUM 1",
+      "Gt 91 To 92 Weeks SUM 1",
+      "Gt 92 To 93 Weeks SUM 1",
+      "Gt 93 To 94 Weeks SUM 1",
+      "Gt 94 To 95 Weeks SUM 1",
+      "Gt 95 To 96 Weeks SUM 1",
+      "Gt 96 To 97 Weeks SUM 1",
+      "Gt 97 To 98 Weeks SUM 1",
+      "Gt 98 To 99 Weeks SUM 1",
+      "Gt 99 To 100 Weeks SUM 1",
+      "Gt 100 To 101 Weeks SUM 1",
+      "Gt 101 To 102 Weeks SUM 1",
+      "Gt 102 To 103 Weeks SUM 1",
+      "Gt 103 To 104 Weeks SUM 1",
+      "Gt 104 Weeks SUM 1"
+     ],
+     "expect": 1764
+    }
+   }
+  },
+  {
+   "text": "Six trusts sent no data for September 2026, including Sheffield (last full data June 2025), Torbay, Plymouth, Northampton and Nottingham.",
+   "src": [
+    "spn"
+   ]
+  },
+  {
+   "text": "Sheffield's July and August 2025 data were withdrawn after data quality problems following a new electronic patient record go-live.",
+   "src": [
+    "spn"
+   ]
+  },
+  {
+   "text": "Missing trusts barely move the England percentage, but a large trust with an unusual percentage can shift it materially.",
+   "src": [
+    "spn",
+    "userg"
+   ]
+  },
+  {
+   "text": "Moving community paediatrics out in February 2024 cut about 43,000 pathways and about 4,400 52-week waits from the series.",
+   "src": [
+    "userg"
+   ]
+  },
+  {
+   "text": "Unreported removals are pathways leaving the list without a recorded completion. They averaged about 245,000 a month, around 3% of the list, in April 2023 to March 2025.",
+   "src": [
+    "nuff"
+   ]
+  },
+  {
+   "text": "NHS England says unreported removals were 14% of all removals since 2021. Where a reason was recorded, about half had started treatment; 11% were first-appointment DNAs.",
+   "src": [
+    "ur"
+   ]
+  },
+  {
+   "text": "Late-found historic removals, duplicates removed in validation, nullified clocks and trusts pausing submissions all appear as unreported removals.",
+   "src": [
+    "ur"
+   ]
+  },
+  {
+   "text": "e-Referral referrals stuck on Appointment Slot Issues lists are auto-removed after 180 days and not always reported, so some may vanish from the record.",
+   "src": [
+    "nuff"
+   ]
+  },
+  {
+   "text": "A national validation push began in April 2025. Public data cannot show what share of removals were real completed treatment.",
+   "src": [
+    "nuff"
+   ]
+  },
+  {
+   "text": "OSR said public information does not give users confidence in the scale or meaning of unreported removals, and asked NHS England to publish more.",
+   "src": [
+    "osr"
+   ]
+  },
+  {
+   "text": "The NAO found local differences in applying the rules meant trusts were not directly comparable; most access policies were not public or out of date.",
+   "src": [
+    "nao14"
+   ]
+  },
+  {
+   "text": "UK nations count differently. England counts consultant-led pathways; Wales adds some non-consultant pathways; Scotland and Northern Ireland have no comparable open-pathway total.",
+   "src": [
+    "ons"
+   ]
+  },
+  {
+   "text": "England nullifies a clock only for a first-appointment DNA and ignores patient cancellations; other nations reset or adjust clocks.",
+   "src": [
+    "ons"
+   ]
+  },
+  {
+   "text": "St George's stopped RTT reporting from July 2016 to early 2019 over historic data quality, then validated old records and ran a clinical harm review.",
+   "src": [
+    "stg"
+   ]
+  },
+  {
+   "text": "A trust found about 1,800 patients removed from its elective waiting list by a computer error.",
+   "src": [
+    "hsj_1800"
+   ]
+  },
+  {
+   "text": "The NAO audited 650 orthopaedic waits in seven trusts in 2014: 167 had errors, with net under-recording of three weeks per patient on average.",
+   "src": [
+    "nao14"
+   ]
+  },
+  {
+   "text": "North West London Hospitals failed to record waits for 2,700 elective inpatients; Barnet and Chase Farm failed to monitor over 2,000 waiting patients.",
+   "src": [
+    "nao14"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "Publish more on unreported removals, analyse why pathways close, and set out actions in a public workplan.",
+   "src": [
+    "osr"
+   ]
+  },
+  {
+   "text": "Bring guidance, definitions and methods into one resource, and keep a public log of organisational and series changes.",
+   "src": [
+    "osr"
+   ]
+  },
+  {
+   "text": "Validate lists so people treated privately or who left the country come off, and describe removals meaningfully in public data.",
+   "src": [
+    "nuff"
+   ]
+  },
+  {
+   "text": "Test trusts' waiting time controls directly and seek extra assurance, such as test checking, until records are reliable.",
+   "src": [
+    "nao14"
+   ]
+  },
+  {
+   "text": "Record and report waiting times the same way in every trust, with trained staff and public, up-to-date access policies.",
+   "src": [
+    "nao14"
+   ]
+  },
+  {
+   "text": "NHS England plans to publish unreported removals in the official statistics and share trust-level rates through its elective data quality programme.",
+   "src": [
+    "ur"
+   ]
+  },
+  {
+   "text": "Contact patients during their wait to check they still want to be on the list, under minimum national standards.",
+   "src": [
+    "reform"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "CQC found Colchester had altered dates on its cancer waiting times system in 22 cases after whistle-blowers; police investigated. A related target, not RTT.",
+   "kind": "documented",
+   "src": [
+    "nao14"
+   ]
+  },
+  {
+   "text": "HSJ reported in 2017 that Kettering General cut thousands of patients from waiting lists each month, by a method an independent review called unsafe.",
+   "kind": "documented",
+   "src": [
+    "hsj_kett"
+   ]
+  },
+  {
+   "kind": "possible",
+   "src": [
+    "hsj_ur"
+   ],
+   "text": "HSJ reported experts attributing most of the March 2026 rise to a record spike in unreported removals. Were those patients actually treated?"
+  },
+  {
+   "text": "The NAO said a perverse incentive once favoured recent additions over long waiters. Does the 18-week percentage still reward treating short waiters first?",
+   "kind": "possible",
+   "src": [
+    "nao14",
+    "userg"
+   ]
+  },
+  {
+   "text": "Commentators worry validation incentive payments could encourage gaming. Are removals checked to confirm patients no longer need care?",
+   "kind": "possible",
+   "src": [
+    "nuff"
+   ]
+  },
+  {
+   "text": "The rules allow active monitoring after two declined dates. Is it ever used to stop clocks for patients who still want treatment soon?",
+   "kind": "possible",
+   "src": [
+    "rules",
+    "faq"
+   ]
+  },
+  {
+   "text": "A trust that stops submitting drops out of trust tables. Could a trust with poor figures look better by pausing reporting?",
+   "kind": "possible",
+   "src": [
+    "spn",
+    "ur"
+   ]
+  }
+ ]
+}

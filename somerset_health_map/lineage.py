@@ -23,7 +23,7 @@ import pathlib
 import zipfile
 
 HERE = pathlib.Path(__file__).parent
-SCRIPTS = ["estate.py", "rtt.py", "ae.py", "complaints.py", "mh.py", "build.py", "chat_server.py"]
+SCRIPTS = ["estate.py", "rtt.py", "ae.py", "corridor.py", "complaints.py", "mh.py", "build.py", "chat_server.py"]
 
 SOURCES = {
     "src:ods-api": {"label": "NHS organisation register (ODS)", "url": "https://directory.spineservices.nhs.uk/ORD/2-0-0/organisations",
@@ -31,6 +31,7 @@ SOURCES = {
     "src:postcodes": {"label": "postcodes.io", "url": "https://api.postcodes.io/", "card": "postcodes"},
     "src:rtt": {"label": "NHS England RTT waiting times", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/", "card": "rtt"},
     "src:ae": {"label": "NHS England A&E attendances", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2026-27/", "card": "ae"},
+    "src:corridor": {"label": "NHS England corridor care (UEC SitRep)", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/corridor-care-urgent-and-emergency-care-daily-situation-reports/", "card": "corridor"},
     "src:complaints": {"label": "NHS written complaints (KO41a/b)", "url": "https://digital.nhs.uk/data-and-information/publications/statistical/data-on-written-complaints-in-the-nhs/2025-26", "card": "complaints"},
     "src:mhsds": {"label": "NHS mental health statistics (MHSDS)", "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics", "card": "mhsds"},
 }
@@ -40,6 +41,9 @@ DOWNLOADS = [
     ("src:rtt", "raw/rtt_full_extract_sep26.zip"),
     ("src:ae", "raw/ae/ae_oct26.csv"),
     ("src:ae", "raw/ae/ae_sep26.csv"),
+    ("src:corridor", "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv"),
+    ("src:corridor", "raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv"),
+    ("src:corridor", "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1.xlsx"),
     ("src:complaints", "raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip"),
     ("src:mhsds", "raw/mh/mhsds_sep26_performance.zip"),
     ("src:mhsds", "raw/mh/mhsds-combined-metadata-11112026.xlsx"),

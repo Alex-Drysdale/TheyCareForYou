@@ -1,0 +1,569 @@
+{
+ "id": "corridor_ed",
+ "title": "Corridor care in A&E",
+ "one_line": "Patients cared for in an A&E corridor or other unsuitable space for more than 45 minutes, per day.",
+ "published": "Monthly from May 2026, NHS England, from the UEC Daily SitRep (experimental)",
+ "sources": [
+  {
+   "id": "stats",
+   "label": "NHS England: Corridor care - UEC Daily Situation Reports (statistics page)",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/corridor-care-urgent-and-emergency-care-daily-situation-reports/",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "def",
+   "label": "NHS England: Corridor care definition (PRN02378)",
+   "url": "https://www.england.nhs.uk/long-read/corridor-care-definition/",
+   "publisher": "NHS England",
+   "date": "2026-03-04 (updated 2026-11-27)"
+  },
+  {
+   "id": "examples",
+   "label": "NHS England: Corridor care - worked examples",
+   "url": "https://www.england.nhs.uk/long-read/corridor-care-worked-examples/",
+   "publisher": "NHS England",
+   "date": "2026-03-04 (updated 2026-11-27)"
+  },
+  {
+   "id": "letter",
+   "label": "NHS England letter: Additional actions to virtually eliminate corridor care (Sarah-Jane Marsh)",
+   "url": "https://www.england.nhs.uk/long-read/additional-actions-to-virtually-eliminate-corridor-care/",
+   "publisher": "NHS England",
+   "date": "2026-03-04"
+  },
+  {
+   "id": "principles",
+   "label": "NHS England: Principles for providing patient care in corridors",
+   "url": "https://www.england.nhs.uk/long-read/principles-for-providing-patient-care-in-corridors/",
+   "publisher": "NHS England",
+   "date": "2025-12-11 (updated 2026-06-11)"
+  },
+  {
+   "id": "rcem_def",
+   "label": "RCEM: NHS England corridor care definition interesting but meaningful change must follow",
+   "url": "https://rcem.ac.uk/?p=39565",
+   "publisher": "Royal College of Emergency Medicine",
+   "date": "2026-03-04"
+  },
+  {
+   "id": "rcem_data",
+   "label": "RCEM: Corridor care data welcome but accuracy and action are essential",
+   "url": "https://rcem.ac.uk/?p=42946",
+   "publisher": "Royal College of Emergency Medicine",
+   "date": "2026-06-11"
+  },
+  {
+   "id": "rcn_def",
+   "label": "RCN welcomes progress towards tackling corridor care, but urges more investment",
+   "url": "https://www.rcn.org.uk/news-and-events/news/uk-rcn-welcomes-progress-towards-tackling-corridor-care-but-urges-more-investment-040326",
+   "publisher": "Royal College of Nursing",
+   "date": "2026-03-04"
+  },
+  {
+   "id": "rcp_def",
+   "label": "RCP welcomes commitment to a timeline for corridor care data publication",
+   "url": "https://rcp.ac.uk/news-and-media/news-and-opinion/royal-college-of-physicians-welcomes-commitment-to-a-timeline-for-corridor-care-data-publication/",
+   "publisher": "Royal College of Physicians",
+   "date": "2026-03-04"
+  },
+  {
+   "id": "rcp_tce",
+   "label": "RCP position: Measurement, management and elimination of temporary care environments",
+   "url": "https://rcp.ac.uk/policy-and-campaigns/policy-documents/measurement-management-and-elimination-of-temporary-care-environments-for-patients-admitted-to-hospital/",
+   "publisher": "Royal College of Physicians",
+   "date": "2025-01-22"
+  },
+  {
+   "id": "hssib",
+   "label": "HSSIB: Patient care in temporary care environments - investigation report",
+   "url": "https://hssib.org.uk/patient-safety-investigations/patient-care-in-temporary-care-environments/investigation-report",
+   "publisher": "Health Services Safety Investigations Body",
+   "date": "2026-01-08"
+  },
+  {
+   "id": "lowdown",
+   "label": "The Lowdown: Corridor care needs action and funding, not words (John Lister)",
+   "url": "https://lowdownnhs.info/hospitals/corridor-care-needs-action-and-funding-not-words/",
+   "publisher": "The Lowdown",
+   "date": "2026-07-14"
+  },
+  {
+   "id": "sherwood",
+   "label": "Newark Advertiser: Sherwood Forest Hospitals records zero 'corridor care' cases",
+   "url": "https://www.newarkadvertiser.co.uk/news/hospitals-buck-the-trend-as-trust-records-zero-cases-of-cor-9476042/",
+   "publisher": "Newark Advertiser",
+   "date": "2026-07-28"
+  },
+  {
+   "id": "stemlyns",
+   "label": "St Emlyn's: Making sense of the latest corridor care update (Stevan Bruijns)",
+   "url": "https://www.stemlynsblog.org/corridor-care-updates/",
+   "publisher": "St Emlyn's (clinical blog)",
+   "date": "2026-01-08"
+  }
+ ],
+ "what": [
+  {
+   "text": "Daily count of patients who received corridor care in the ED for more than 45 minutes in the previous midnight-to-midnight period, counted like attendances.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "text": "Includes patients being treated or waiting for assessment, admission or transfer. Limited to the ED.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "text": "A patient is in corridor care if the answer is no to any Table A question: safe setting with oxygen and call bells; privacy; dignity incl. food, water, toilets; lights off for sleep; IPC team approval.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "text": "Ambulance handover delays are excluded and reported separately.",
+   "src": [
+    "def",
+    "letter"
+   ]
+  },
+  {
+   "text": "Companion inpatient metric: adult general and acute patients on a ward outside a bed space for over 45 minutes, as an 8am snapshot.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "text": "The 45-minute threshold matches the W45 ambulance protocol. NHS England aims to cut both to 30 minutes in 2027/28.",
+   "src": [
+    "letter"
+   ]
+  },
+  {
+   "text": "Published monthly from May 2026 data as an experimental, immature collection with minimal validation.",
+   "src": [
+    "stats",
+    "letter"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Patient on a trolley in an ED corridor for 2 hours waiting for admission",
+   "verdict": "counts",
+   "why": "Waiting for admission outside a cubicle for over 45 minutes counts, with or without privacy and dignity.",
+   "src": [
+    "examples",
+    "def"
+   ]
+  },
+  {
+   "case": "Patient in a chair in a corridor for 50 minutes waiting for an x-ray, no privacy",
+   "verdict": "counts",
+   "why": "Over 45 minutes in a corridor without privacy and dignity counts.",
+   "src": [
+    "examples"
+   ]
+  },
+  {
+   "case": "Patient waits for an x-ray in a corridor, comfortable and safe, with a plan to move on",
+   "verdict": "does not count",
+   "why": "Worked example A: waiting for diagnostics where comfortable and safe is not corridor care.",
+   "src": [
+    "examples"
+   ]
+  },
+  {
+   "case": "Patient on an ambulance trolley in the ED queue, crew still with them",
+   "verdict": "does not count",
+   "why": "Not counted until the crew completes handover and leaves. Handover delays are reported separately.",
+   "src": [
+    "examples",
+    "def"
+   ]
+  },
+  {
+   "case": "Escalation space with oxygen and call bells, curtains, food and toilets, IPC-approved",
+   "verdict": "depends",
+   "why": "Only out of the count if every Table A answer is yes, including lights off and noise low for sleep.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "case": "Extra trolley placed in a ward bay outside a bed space for 3 hours",
+   "verdict": "depends",
+   "why": "Not an ED case. Counts in the inpatient corridor care bed metric only if the patient is there at the 8am snapshot.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "case": "Inpatient temporarily bedded in a theatre recovery area for extra capacity",
+   "verdict": "does not count",
+   "why": "Only corridor spaces not designed for clinical care are counted; other clinical areas are excluded.",
+   "src": [
+    "examples"
+   ]
+  },
+  {
+   "case": "Patient waits over 45 minutes outside a cubicle to move to the discharge lounge",
+   "verdict": "counts",
+   "why": "Over 45 minutes outside a bed space or cubicle counts, with or without privacy and dignity.",
+   "src": [
+    "examples"
+   ]
+  },
+  {
+   "case": "Well child with a decision to admit, moving between playroom and waiting room, cubicle kept for them",
+   "verdict": "does not count",
+   "why": "Not counted while an allocated clinical space is available. Counts if no space is allocated and the wait exceeds 45 minutes.",
+   "src": [
+    "examples",
+    "def"
+   ]
+  },
+  {
+   "case": "Admitted patient waiting in a rapid assessment area or a space not designated as ED",
+   "verdict": "depends",
+   "why": "RCEM says such patients would not be captured by the ED definition, though they may still face harmful waits.",
+   "src": [
+    "rcem_def"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Acute trusts submit daily through the UEC Daily SitRep. New fields went live from 6 March 2026.",
+   "src": [
+    "stats",
+    "letter"
+   ]
+  },
+  {
+   "text": "ED: count of qualifying patients for the previous midnight-to-midnight day. Wards: snapshot at 8am on the reporting day.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "text": "EPR duration thresholds may support consistent reporting, but the main test is whether the space is clinically appropriate and safe.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "text": "Trusts must make nil returns when no corridor care is provided.",
+   "src": [
+    "principles"
+   ]
+  },
+  {
+   "text": "Blank means no submission; zero means no instances reported. Figures can be revised for 14 days only.",
+   "src": [
+    "stats"
+   ]
+  },
+  {
+   "text": "Trust averages are taken over the number of submissions, not days in the month.",
+   "src": [
+    "stats"
+   ]
+  },
+  {
+   "text": "The old Temporary Escalation Spaces fields were stood down when the new fields started.",
+   "src": [
+    "letter"
+   ]
+  },
+  {
+   "text": "Each individual case meeting the definition should be reported as an incident.",
+   "src": [
+    "letter"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "October 2026: Somerset NHS FT reported 3 a day on average, submitting all 31 days.",
+   "src": [
+    "stats"
+   ],
+   "evidence": {
+    "label": "RH5 mean of daily values",
+    "raw": {
+     "file": "raw/corridor/corridor_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Org Code": "RH5",
+      "Subject": "CorridorCare_ED",
+      "Metric": "Daily"
+     },
+     "columns": [
+      "Period",
+      "Value"
+     ]
+    },
+    "check": {
+     "type": "mean",
+     "column": "Value",
+     "dp": 0,
+     "expect": 3
+    }
+   }
+  },
+  {
+   "text": "Same month: RUH Bath reported 21 a day and Bristol NHS FT 27. Is Somerset really that much lower, or counting differently? The data can't tell.",
+   "src": [
+    "stats"
+   ],
+   "evidence": {
+    "label": "RD1 mean of daily values",
+    "raw": {
+     "file": "raw/corridor/corridor_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Org Code": "RD1",
+      "Subject": "CorridorCare_ED",
+      "Metric": "Daily"
+     },
+     "columns": [
+      "Period",
+      "Value"
+     ]
+    },
+    "check": {
+     "type": "mean",
+     "column": "Value",
+     "dp": 0,
+     "expect": 21
+    }
+   }
+  },
+  {
+   "text": "England's 2,718 is the mean of the 31 England daily totals, so a missed day counts as zero there, but not in a trust's own average.",
+   "src": [
+    "stats"
+   ],
+   "evidence": {
+    "label": "England mean of daily totals",
+    "raw": {
+     "file": "raw/corridor/corridor_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Org Code": "Total",
+      "Subject": "CorridorCare_ED",
+      "Metric": "Daily"
+     },
+     "columns": [
+      "Period",
+      "Value"
+     ]
+    },
+    "check": {
+     "type": "mean",
+     "column": "Value",
+     "dp": 0,
+     "expect": 2718
+    }
+   }
+  },
+  {
+   "text": "Sheffield Teaching Hospitals submitted 8 of 31 days in October; ten specialist trusts submitted none.",
+   "src": [
+    "stats"
+   ],
+   "evidence": {
+    "label": "RHQ days with a value",
+    "raw": {
+     "file": "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
+     "format": "csv",
+     "find": {
+      "Org Code": "RHQ",
+      "Subject": "CorridorCare_ED",
+      "Metric": "Daily"
+     },
+     "columns": [
+      "Period",
+      "Value"
+     ]
+    },
+    "check": {
+     "type": "count_values",
+     "column": "Value",
+     "expect": 8
+    }
+   }
+  },
+  {
+   "text": "Guidance was refined after first issue in March and may not be applied consistently across trusts.",
+   "src": [
+    "stats"
+   ]
+  },
+  {
+   "text": "The definition and worked examples pages were updated on 27 November 2026, so later months may follow a revised text.",
+   "src": [
+    "def",
+    "examples"
+   ]
+  },
+  {
+   "text": "In May 2026, 30 trusts reported zero days of corridor care, incomplete data, or no data.",
+   "src": [
+    "rcem_data"
+   ]
+  },
+  {
+   "text": "University Hospitals Birmingham and Bedfordshire Hospitals submitted no May data.",
+   "src": [
+    "lowdown"
+   ]
+  },
+  {
+   "text": "Sherwood Forest reported zero ward cases in May and June but was not yet reporting ED corridor care, pending a new computer system.",
+   "src": [
+    "sherwood"
+   ]
+  },
+  {
+   "text": "Before the national definition, HSSIB found trusts used different definitions and terms, e.g. 'seated majors', 'flexible spaces'.",
+   "src": [
+    "hssib"
+   ]
+  },
+  {
+   "text": "HSSIB found some trusts 'stop the clock' during admission decision delays, making time spent hard to measure.",
+   "src": [
+    "hssib"
+   ]
+  },
+  {
+   "text": "Children under 16 rely on clinical judgement; before a decision to admit, fit-to-sit principles may apply.",
+   "src": [
+    "def",
+    "examples"
+   ]
+  },
+  {
+   "text": "ED counts a full day's instances; wards count one 8am moment. The two figures are not like-for-like.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "text": "RCEM said some published figures look low compared with its members' experience.",
+   "src": [
+    "rcem_data"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "HSSIB asked national bodies to agree definitions and improve data on use and impact (safety observation O/2026/080).",
+   "src": [
+    "hssib"
+   ]
+  },
+  {
+   "text": "HSSIB prompts trusts to record patient cohorts, environment, time spent, incidents and actions taken.",
+   "src": [
+    "hssib"
+   ]
+  },
+  {
+   "text": "Register corridor patients on the EPR or local IT system and track their location so staff can see them.",
+   "src": [
+    "principles"
+   ]
+  },
+  {
+   "text": "One ED HSSIB visited extended digital observations to corridor beds, showing patient location; a source for audit trails.",
+   "src": [
+    "hssib"
+   ]
+  },
+  {
+   "text": "Where the EPR allows, use duration thresholds such as 45 minutes for consistent reporting.",
+   "src": [
+    "def"
+   ]
+  },
+  {
+   "text": "Cross-check with metrics already collected, e.g. midnight versus midday ED census, which suggests overnight boarding.",
+   "src": [
+    "stemlyns"
+   ]
+  },
+  {
+   "text": "RCP wants clearly defined data published year-round, and safeguards against loopholes and attempts to circumvent the 45-minute standard.",
+   "src": [
+    "rcp_tce",
+    "rcp_def"
+   ]
+  },
+  {
+   "text": "Corridor care and incident data as a standing trust board item, with executive approval for any use.",
+   "src": [
+    "letter",
+    "principles"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "HSSIB found trusts saying they did not use temporary care environments, yet using spaces meeting the criteria under other names.",
+   "kind": "documented",
+   "src": [
+    "hssib"
+   ]
+  },
+  {
+   "text": "HSSIB found few incidents recording the environment as a factor, and suggests hospitals may be reluctant to report use.",
+   "kind": "documented",
+   "src": [
+    "hssib"
+   ]
+  },
+  {
+   "text": "RCEM warned the complex definition could encourage manipulating figures and pushing trusts to aim for zero. Is a trust's zero plausible?",
+   "kind": "possible",
+   "src": [
+    "rcem_def",
+    "rcem_data"
+   ]
+  },
+  {
+   "text": "The definition would allow a patient held with the ambulance crew to stay out of the count. Do handover delays rise as corridor counts fall?",
+   "kind": "possible",
+   "src": [
+    "def",
+    "examples"
+   ]
+  },
+  {
+   "text": "The 45-minute threshold would allow a patient moved just before 45 minutes to go uncounted. RCN warns it risks under-reporting.",
+   "kind": "possible",
+   "src": [
+    "rcn_def",
+    "examples"
+   ]
+  },
+  {
+   "text": "The definition would allow an area relabelled as rapid assessment or non-ED space to fall outside the ED count. Has a trust renamed spaces?",
+   "kind": "possible",
+   "src": [
+    "rcem_def"
+   ]
+  },
+  {
+   "text": "The 8am snapshot would allow wards cleared before 8am to report zero despite overnight corridor use. Does a trust's ward figure fit its ED figure?",
+   "kind": "possible",
+   "src": [
+    "def"
+   ]
+  }
+ ]
+}

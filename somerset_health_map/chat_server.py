@@ -38,7 +38,7 @@ MAX_ROWS_OUT = 200
 
 ROOT = HERE.parent
 STEP = {"id": "chat", "label": "chat_server.py", "does": "Load the tables for the Ask the data tab; the AI queries them with read-only tools",
-        "inputs": ["raw/rtt_full_extract_sep26.zip", "raw/ae/ae_sep26.csv", "raw/ae/ae_oct26.csv", "raw/mh/mhsds_sep26_performance.zip",
+        "inputs": ["raw/rtt_full_extract_sep26.zip", "raw/ae/ae_sep26.csv", "raw/ae/ae_oct26.csv", "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv", "raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv", "raw/mh/mhsds_sep26_performance.zip",
                    "places.json", "estate.json", "raw/complaints_gp_rows.csv", "raw/complaints_hospital_site_rows.csv", "raw/complaints_hospital_org_rows.csv"],
         "outputs": ["view:Ask the data"]}
 DATASETS = {}  # id -> {"df", "title", "file", "period", "notes", "default_columns"}
@@ -106,6 +106,26 @@ The 4-hour standard: % within 4 hours = 1 - (sum of all 'Attendances over 4hrs .
 Use the ae_performance tool, which does this calculation. NHS England reported England as 74.0% within 4 hours in October 2026 and 74.4% in September.
 'Patients who have waited 12+ hrs from DTA to admission' = trolley waits: 12+ hours from decision to admit to admission.""",
       _ae)
+
+
+def _corridor():
+    frames = [pd.read_csv(f, dtype=str) for f in sorted((HERE / "raw" / "corridor").glob("Corridor-Care-Publication-*-csv.csv"))]
+    d = pd.concat(frames, ignore_index=True)
+    d.insert(0, "Month", pd.to_datetime(d["Period"], format="%d-%b-%y").dt.strftime("%B-%Y"))
+    d["VALUE"] = pd.to_numeric(d["Value"].str.replace(",", ""), errors="coerce")
+    return d
+
+
+_load("corridor", "Corridor care, every acute trust, daily", "raw/corridor/*-csv.csv", "September and October 2026 (October provisional)",
+      """NHS England Corridor Care publication (UEC Daily SitRep), one row per organisation per subject per day, plus monthly averages.
+Source: https://www.england.nhs.uk/statistics/statistical-work-areas/corridor-care-urgent-and-emergency-care-daily-situation-reports/
+Subject: CorridorCare_ED = patients who received corridor care for more than 45 minutes in the emergency department that day (midnight to midnight; counts instances, a patient can count twice; excludes ambulance handover delays).
+CorridorCare_bed_adult / _paeds / _total = patients on a ward outside a bed space for more than 45 minutes, snapshot at 8am.
+Metric: 'Daily' rows or 'Monthly Average' rows. Never mix them. Org Code 'Total' = England, Y5x/Y6x = regions, ICB codes, then trusts (Provider Type set).
+VALUE is numeric; NaN means the trust did not submit that day ('-' in Value). 0 means it reported zero.
+A trust's monthly average is over the days it submitted. England's published average (2,718 in October 2026, 2,550 in September) is the mean of the England daily totals.
+Experimental collection: NHS England says guidance may not be applied consistently between trusts.""",
+      _corridor)
 
 
 def _mhsds():
