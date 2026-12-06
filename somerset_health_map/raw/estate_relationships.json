@@ -1,0 +1,4541 @@
+{
+ "fetched": "2026-12-06T19:11:55",
+ "note": "From each site's own ODS record: the active RE6 ('operated by') relationship target, and that body's legal status",
+ "sites": {
+  "M1E6S": {
+   "RE6_target": "NO0",
+   "target_name": "HEALTHHARMONIE LIMITED",
+   "target_legal_status": "active"
+  },
+  "M4F1L": {
+   "RE6_target": "NWV",
+   "target_name": "COHESE HEALTHCARE",
+   "target_legal_status": "active"
+  },
+  "A6X8I": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NPR01": {
+   "RE6_target": "NPR",
+   "target_name": "ABOUT HEALTH",
+   "target_legal_status": "active"
+  },
+  "B0M4O": {
+   "RE6_target": "Z0N0U",
+   "target_name": "AGE UK BATH AND NORTH EAST SOMERSET LIMITED",
+   "target_legal_status": "active"
+  },
+  "NQTR0": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NND02": {
+   "RE6_target": "NND",
+   "target_name": "ASSURA MINERVA LLP",
+   "target_legal_status": "active"
+  },
+  "NND03": {
+   "RE6_target": "NND",
+   "target_name": "ASSURA MINERVA LLP",
+   "target_legal_status": "active"
+  },
+  "NND04": {
+   "RE6_target": "NND",
+   "target_name": "ASSURA MINERVA LLP",
+   "target_legal_status": "active"
+  },
+  "NND05": {
+   "RE6_target": "NND",
+   "target_name": "ASSURA MINERVA LLP",
+   "target_legal_status": "active"
+  },
+  "NND01": {
+   "RE6_target": "NND",
+   "target_name": "ASSURA MINERVA LLP",
+   "target_legal_status": "active"
+  },
+  "NND06": {
+   "RE6_target": "NND",
+   "target_name": "ASSURA MINERVA LLP",
+   "target_legal_status": "active"
+  },
+  "NQT60": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NQT5M": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NLT09": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "W3E8A": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "D4V1Q": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT20": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "Q8B0G": {
+   "RE6_target": "AKE",
+   "target_name": "ID MEDICAL GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NEI01": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "Q3Y9N": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "V0C7Y": {
+   "RE6_target": "DY0",
+   "target_name": "BARNARDOS",
+   "target_legal_status": "active"
+  },
+  "U1I0M": {
+   "RE6_target": "J2W3G",
+   "target_name": "BATH AND NORTH EAST SOMERSET CARERS CENTRE",
+   "target_legal_status": "active"
+  },
+  "NQT6G": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "V6A2C": {
+   "RE6_target": "Y7Z0M",
+   "target_name": "NATIONAL ARTIFICIAL EYE SERVICE",
+   "target_legal_status": "active"
+  },
+  "NT402": {
+   "RE6_target": "NT4",
+   "target_name": "CIRCLE HEALTH GROUP LIMITED",
+   "target_legal_status": "active"
+  },
+  "NFQ05": {
+   "RE6_target": "NFQ",
+   "target_name": "SG RADIOLOGY AND ASSOCIATES LIMITED",
+   "target_legal_status": "active"
+  },
+  "DXC09": {
+   "RE6_target": "DXC",
+   "target_name": "CARE FERTILITY",
+   "target_legal_status": "active"
+  },
+  "NQT5W": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "W4E6S": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NQT7G": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NEI07": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "N6K8E": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "DH401": {
+   "RE6_target": "DH4",
+   "target_name": "BLUEBIRD CARE MENDIP",
+   "target_legal_status": "active"
+  },
+  "NAD13": {
+   "RE6_target": "NAD",
+   "target_name": "BOC LTD",
+   "target_legal_status": "active"
+  },
+  "NT1W3": {
+   "RE6_target": "NT1",
+   "target_name": "BRITISH PREGNANCY ADVISORY SERVICE (BPAS) HEAD OFFICE",
+   "target_legal_status": "active"
+  },
+  "P2T6J": {
+   "RE6_target": "AFW",
+   "target_name": "PRIMARY EYECARE SERVICES LTD",
+   "target_legal_status": "active"
+  },
+  "NV7D2": {
+   "RE6_target": "NV7",
+   "target_name": "BUPA GROUP",
+   "target_legal_status": "active"
+  },
+  "D7N9X": {
+   "RE6_target": "L2H5J",
+   "target_name": "SUNRISE SANCTUARY HEALTHCARE LIMITED",
+   "target_legal_status": "active"
+  },
+  "NLX53": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NQT5Y": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "T3J8J": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NV302": {
+   "RE6_target": "NV3",
+   "target_name": "CIRCLE",
+   "target_legal_status": "active"
+  },
+  "NV312": {
+   "RE6_target": "NV3",
+   "target_name": "CIRCLE",
+   "target_legal_status": "active"
+  },
+  "NV322": {
+   "RE6_target": "NV3",
+   "target_name": "CIRCLE",
+   "target_legal_status": "active"
+  },
+  "NV311": {
+   "RE6_target": "NV3",
+   "target_name": "CIRCLE",
+   "target_legal_status": "active"
+  },
+  "NV310": {
+   "RE6_target": "NV3",
+   "target_name": "CIRCLE",
+   "target_legal_status": "active"
+  },
+  "G4K6O": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT02": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "S1C0R": {
+   "RE6_target": "K4F4F",
+   "target_name": "THE HEARING PEOPLE",
+   "target_legal_status": "active"
+  },
+  "A3I7X": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT14": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "NPP10": {
+   "RE6_target": "NPP",
+   "target_name": "PRIME ENDOSCOPY (BRISTOL) LIMITED",
+   "target_legal_status": "active"
+  },
+  "NFC04": {
+   "RE6_target": "NFC",
+   "target_name": "OUTSIDECLINIC LTD",
+   "target_legal_status": "active"
+  },
+  "Y2D1T": {
+   "RE6_target": "H3R8Z",
+   "target_name": "CO-FORMATION GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6A": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NLX15": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT13": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "R6Z3W": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NQT5N": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NLO0A": {
+   "RE6_target": "NLO",
+   "target_name": "VOCARE LTD",
+   "target_legal_status": "active"
+  },
+  "F4P0J": {
+   "RE6_target": "NDA",
+   "target_name": "HCRG CARE SERVICES LTD",
+   "target_legal_status": "active"
+  },
+  "NMJ03": {
+   "RE6_target": "NMJ",
+   "target_name": "CYGNET HEALTH CARE LIMITED",
+   "target_legal_status": "active"
+  },
+  "NMJ20": {
+   "RE6_target": "NMJ",
+   "target_name": "CYGNET HEALTH CARE LIMITED",
+   "target_legal_status": "active"
+  },
+  "DEK01": {
+   "RE6_target": "DEK",
+   "target_name": "DAYCASE UK",
+   "target_legal_status": "active"
+  },
+  "NV1E2": {
+   "RE6_target": "NV1",
+   "target_name": "INHEALTH LIMITED",
+   "target_legal_status": "active"
+  },
+  "O3Q6C": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "AKN01": {
+   "RE6_target": "AKN",
+   "target_name": "EAST QUAY HEALTH LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6C": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NEI06": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "GEW01": {
+   "RE6_target": "GEW",
+   "target_name": "ENHANCED PRIMARY CARE",
+   "target_legal_status": "active"
+  },
+  "P2V1A": {
+   "RE6_target": "P8V8E",
+   "target_name": "EPS TRAINING LTD",
+   "target_legal_status": "active"
+  },
+  "NQT0S": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NXP33": {
+   "RE6_target": "NXP",
+   "target_name": "INDEPENDENT HEALTH GROUP",
+   "target_legal_status": "active"
+  },
+  "AGC01": {
+   "RE6_target": "AGC",
+   "target_name": "FESTIVAL MEDICAL SERVICES",
+   "target_legal_status": "active"
+  },
+  "B8S5X": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "J1P5O": {
+   "RE6_target": "NDA",
+   "target_name": "HCRG CARE SERVICES LTD",
+   "target_legal_status": "active"
+  },
+  "M1T1L": {
+   "RE6_target": "NDA",
+   "target_name": "HCRG CARE SERVICES LTD",
+   "target_legal_status": "active"
+  },
+  "NQT0U": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NTPH6": {
+   "RE6_target": "NTP",
+   "target_name": "PRACTICE PLUS GROUP HOLDINGS",
+   "target_legal_status": "active"
+  },
+  "NXP35": {
+   "RE6_target": "NXP",
+   "target_name": "INDEPENDENT HEALTH GROUP",
+   "target_legal_status": "active"
+  },
+  "AGC02": {
+   "RE6_target": "AGC",
+   "target_name": "FESTIVAL MEDICAL SERVICES",
+   "target_legal_status": "active"
+  },
+  "J6N4U": {
+   "RE6_target": "AGC",
+   "target_name": "FESTIVAL MEDICAL SERVICES",
+   "target_legal_status": "active"
+  },
+  "NXX3Q": {
+   "RE6_target": "NXX",
+   "target_name": "SCRIVENS LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6D": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NEJ01": {
+   "RE6_target": "NEJ",
+   "target_name": "HAND TO ELBOW CLINIC",
+   "target_legal_status": "active"
+  },
+  "NQT6E": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "I9A1M": {
+   "RE6_target": "AKE",
+   "target_name": "ID MEDICAL GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6F": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "H1S1H": {
+   "RE6_target": "NXP",
+   "target_name": "INDEPENDENT HEALTH GROUP",
+   "target_legal_status": "active"
+  },
+  "L5Q4L": {
+   "RE6_target": "NXP",
+   "target_name": "INDEPENDENT HEALTH GROUP",
+   "target_legal_status": "active"
+  },
+  "NV1W9": {
+   "RE6_target": "NV1",
+   "target_name": "INHEALTH LIMITED",
+   "target_legal_status": "active"
+  },
+  "V8B4T": {
+   "RE6_target": "NV1",
+   "target_name": "INHEALTH LIMITED",
+   "target_legal_status": "active"
+  },
+  "C1G1Z": {
+   "RE6_target": "NV1",
+   "target_name": "INHEALTH LIMITED",
+   "target_legal_status": "active"
+  },
+  "N5W1O": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NQT5R": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "AJ201": {
+   "RE6_target": "AJ2",
+   "target_name": "LENTELLS LIMITED",
+   "target_legal_status": "active"
+  },
+  "N8R0U": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT10": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "D2Y3W": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT08": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "NQT6H": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "K1Z0M": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6J": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "ACG41": {
+   "RE6_target": "ACG",
+   "target_name": "NEW MEDICAL SYSTEMS LIMITED",
+   "target_legal_status": "active"
+  },
+  "ACG38": {
+   "RE6_target": "ACG",
+   "target_name": "NEW MEDICAL SYSTEMS LIMITED",
+   "target_legal_status": "active"
+  },
+  "NCS03": {
+   "RE6_target": "NCS",
+   "target_name": "NHS PROPERTY SERVICES LIMITED",
+   "target_legal_status": "active"
+  },
+  "NLT01": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "G1Q5O": {
+   "RE6_target": "W8N1P",
+   "target_name": "NORTH SOMERSET TRAINING CIC",
+   "target_legal_status": "active"
+  },
+  "NT238": {
+   "RE6_target": "NT2",
+   "target_name": "NUFFIELD HEALTH",
+   "target_legal_status": "active"
+  },
+  "NQT6K": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "DNV02": {
+   "RE6_target": "DNV",
+   "target_name": "OASIS EAST ORTHOPAEDIC CLINIC",
+   "target_legal_status": "active"
+  },
+  "DNV01": {
+   "RE6_target": "DNV",
+   "target_name": "OASIS EAST ORTHOPAEDIC CLINIC",
+   "target_legal_status": "active"
+  },
+  "W0Y6O": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6L": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NEI10": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "AKT01": {
+   "RE6_target": "AKT",
+   "target_name": "ORCHARD PORTMAN HOUSE LTD",
+   "target_legal_status": "active"
+  },
+  "NQT5P": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "D8U3V": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT19": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "NEI02": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "NQT5H": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "C2U5O": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "W1F1H": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NJF01": {
+   "RE6_target": "NJF",
+   "target_name": "PENNY BROHN CANCER CARE",
+   "target_legal_status": "active"
+  },
+  "D9V1G": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT03": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "O6L6V": {
+   "RE6_target": "N1Y5A",
+   "target_name": "PRACTICE PLUS GROUP HOSPITALS LTD",
+   "target_legal_status": "active"
+  },
+  "O2D6C": {
+   "RE6_target": "N1Y5A",
+   "target_name": "PRACTICE PLUS GROUP HOSPITALS LTD",
+   "target_legal_status": "active"
+  },
+  "J3F7U": {
+   "RE6_target": "N1Y5A",
+   "target_name": "PRACTICE PLUS GROUP HOSPITALS LTD",
+   "target_legal_status": "active"
+  },
+  "J0J7I": {
+   "RE6_target": "N1Y5A",
+   "target_name": "PRACTICE PLUS GROUP HOSPITALS LTD",
+   "target_legal_status": "active"
+  },
+  "A8A1T": {
+   "RE6_target": "N1Y5A",
+   "target_name": "PRACTICE PLUS GROUP HOSPITALS LTD",
+   "target_legal_status": "active"
+  },
+  "NTPWW": {
+   "RE6_target": "NTP",
+   "target_name": "PRACTICE PLUS GROUP HOLDINGS",
+   "target_legal_status": "active"
+  },
+  "NTPH7": {
+   "RE6_target": "NTP",
+   "target_name": "PRACTICE PLUS GROUP HOLDINGS",
+   "target_legal_status": "active"
+  },
+  "NTPWY": {
+   "RE6_target": "NTP",
+   "target_name": "PRACTICE PLUS GROUP HOLDINGS",
+   "target_legal_status": "active"
+  },
+  "NTPH8": {
+   "RE6_target": "NTP",
+   "target_name": "PRACTICE PLUS GROUP HOLDINGS",
+   "target_legal_status": "active"
+  },
+  "NTPH1": {
+   "RE6_target": "NTP",
+   "target_name": "PRACTICE PLUS GROUP HOLDINGS",
+   "target_legal_status": "active"
+  },
+  "NQT6M": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "D5D7F": {
+   "RE6_target": "AKE",
+   "target_name": "ID MEDICAL GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NLT15": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "Z5I1U": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NQT6N": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NTN30": {
+   "RE6_target": "NTN",
+   "target_name": "PRIORY GROUP LIMITED",
+   "target_legal_status": "active"
+  },
+  "NQT6P": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NT9C3": {
+   "RE6_target": "NT9",
+   "target_name": "ALLIANCE MEDICAL",
+   "target_legal_status": "active"
+  },
+  "NEI03": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "NEI08": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6Q": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "K4X7P": {
+   "RE6_target": "DCM",
+   "target_name": "RUTHERFORD HEALTH PLC",
+   "target_legal_status": "active"
+  },
+  "NXX4Y": {
+   "RE6_target": "NXX",
+   "target_name": "SCRIVENS LTD",
+   "target_legal_status": "active"
+  },
+  "NEN04": {
+   "RE6_target": "NEN",
+   "target_name": "SERCO LTD",
+   "target_legal_status": "active"
+  },
+  "A9M3E": {
+   "RE6_target": "NDA",
+   "target_name": "HCRG CARE SERVICES LTD",
+   "target_legal_status": "active"
+  },
+  "NQT0I": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "F8P1K": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "X7U8W": {
+   "RE6_target": "Z1T7T",
+   "target_name": "MILES BRAMWELL EXECUTIVE SERVICES T/A SLIMMING WORLD",
+   "target_legal_status": "active"
+  },
+  "AEX01": {
+   "RE6_target": "AEX",
+   "target_name": "SOMERSET GPSU (GENERAL PRACTICE SUPPORT UNIT)",
+   "target_legal_status": "active"
+  },
+  "NT964": {
+   "RE6_target": "NT9",
+   "target_name": "ALLIANCE MEDICAL",
+   "target_legal_status": "active"
+  },
+  "NVA12": {
+   "RE6_target": "NVA",
+   "target_name": "LODESTONE PATIENT CARE",
+   "target_legal_status": "active"
+  },
+  "NFH01": {
+   "RE6_target": "NFH",
+   "target_name": "SOMERSET SURGICAL SERVICES HQ",
+   "target_legal_status": "active"
+  },
+  "NFH03": {
+   "RE6_target": "NFH",
+   "target_name": "SOMERSET SURGICAL SERVICES HQ",
+   "target_legal_status": "active"
+  },
+  "NFH05": {
+   "RE6_target": "NFH",
+   "target_name": "SOMERSET SURGICAL SERVICES HQ",
+   "target_legal_status": "active"
+  },
+  "NFH02": {
+   "RE6_target": "NFH",
+   "target_name": "SOMERSET SURGICAL SERVICES HQ",
+   "target_legal_status": "active"
+  },
+  "NFH04": {
+   "RE6_target": "NFH",
+   "target_name": "SOMERSET SURGICAL SERVICES HQ",
+   "target_legal_status": "active"
+  },
+  "F2P3E": {
+   "RE6_target": "J7K2U",
+   "target_name": "A J MOBILITY LTD T/A AJM HEALTHCARE",
+   "target_legal_status": "active"
+  },
+  "AP801": {
+   "RE6_target": "AP8",
+   "target_name": "SOUTH WEST ADVICE AND NEUROLOGY SERVICES (SWANS)",
+   "target_legal_status": "active"
+  },
+  "NQF01": {
+   "RE6_target": "NQF",
+   "target_name": "SOUTH WEST BARIATRIC SURGERY GROUP",
+   "target_legal_status": "active"
+  },
+  "G6S7A": {
+   "RE6_target": "NPG",
+   "target_name": "SPAMEDICA",
+   "target_legal_status": "active"
+  },
+  "NYNWQ": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "D8L6W": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NYNE9": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NYNEA": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "Q4S7G": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NYNM1": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NYNE8": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NYNE7": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "H1E9R": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NYNTA": {
+   "RE6_target": "NYN",
+   "target_name": "SPECSAVERS HEARCARE GROUP LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6R": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NEI09": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6W": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "A7O0Y": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "R8T3B": {
+   "RE6_target": "NWV",
+   "target_name": "COHESE HEALTHCARE",
+   "target_legal_status": "active"
+  },
+  "NQT6X": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "J1O3U": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "AJ301": {
+   "RE6_target": "AJ3",
+   "target_name": "ST MARGARETS HOSPICE",
+   "target_legal_status": "active"
+  },
+  "NQT5K": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NQT6Y": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "DKV02": {
+   "RE6_target": "DKV",
+   "target_name": "ST PETER'S HOSPICE",
+   "target_legal_status": "active"
+  },
+  "NLT04": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "S6M6R": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "Z6X2S": {
+   "RE6_target": "NV3",
+   "target_name": "CIRCLE",
+   "target_legal_status": "active"
+  },
+  "G3Z1Q": {
+   "RE6_target": "B3W9N",
+   "target_name": "SULIS HOSPITAL BATH",
+   "target_legal_status": "active"
+  },
+  "U9U6C": {
+   "RE6_target": "B3W9N",
+   "target_name": "SULIS HOSPITAL BATH",
+   "target_legal_status": "active"
+  },
+  "NLT12": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "Z4G9F": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "DCN01": {
+   "RE6_target": "DCN",
+   "target_name": "SYMPHONY HEALTHCARE SERVICES LIMITED",
+   "target_legal_status": "active"
+  },
+  "NV509": {
+   "RE6_target": "NV5",
+   "target_name": "MOLECULAR IMAGING SOLUTIONS LTD (MIS)",
+   "target_legal_status": "active"
+  },
+  "NT709": {
+   "RE6_target": "NT7",
+   "target_name": "NETCARE HEALTHCARE UK",
+   "target_legal_status": "active"
+  },
+  "S4K1H": {
+   "RE6_target": "NT9",
+   "target_name": "ALLIANCE MEDICAL",
+   "target_legal_status": "active"
+  },
+  "M3Q5N": {
+   "RE6_target": "DTM",
+   "target_name": "ULTRACARDIAC LTD",
+   "target_legal_status": "active"
+  },
+  "NT9A9": {
+   "RE6_target": "NT9",
+   "target_name": "ALLIANCE MEDICAL",
+   "target_legal_status": "active"
+  },
+  "NQT7A": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NQT7C": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NMV35": {
+   "RE6_target": "NMV",
+   "target_name": "PARTNERSHIPS IN CARE LTD",
+   "target_legal_status": "active"
+  },
+  "I8C6B": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NLT05": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "Z8S4A": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT18": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "O5U0C": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "P7S0E": {
+   "RE6_target": "NDA",
+   "target_name": "HCRG CARE SERVICES LTD",
+   "target_legal_status": "active"
+  },
+  "A3F6W": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NLT07": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "W6M9P": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NI343": {
+   "RE6_target": "NI3",
+   "target_name": "WE ARE WITH YOU",
+   "target_legal_status": "active"
+  },
+  "DE809": {
+   "RE6_target": "DE8",
+   "target_name": "ELYSIUM HEALTHCARE",
+   "target_legal_status": "active"
+  },
+  "NV1G9": {
+   "RE6_target": "NV1",
+   "target_name": "INHEALTH LIMITED",
+   "target_legal_status": "active"
+  },
+  "NQT7D": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NPW02": {
+   "RE6_target": "NPW",
+   "target_name": "GRYPHON HEALTH LLP",
+   "target_legal_status": "active"
+  },
+  "P1Z8W": {
+   "RE6_target": "NT9",
+   "target_name": "ALLIANCE MEDICAL",
+   "target_legal_status": "active"
+  },
+  "DLD01": {
+   "RE6_target": "DLD",
+   "target_name": "WESTON HOSPICECARE",
+   "target_legal_status": "active"
+  },
+  "NLT17": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "Y0Y1O": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "ALW03": {
+   "RE6_target": "ALW",
+   "target_name": "SECOND STEP",
+   "target_legal_status": "active"
+  },
+  "F0S2K": {
+   "RE6_target": "K4F4F",
+   "target_name": "THE HEARING PEOPLE",
+   "target_legal_status": "active"
+  },
+  "NQT7E": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NTPVY": {
+   "RE6_target": "NTP",
+   "target_name": "PRACTICE PLUS GROUP HOLDINGS",
+   "target_legal_status": "active"
+  },
+  "X3S7Q": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NEI11": {
+   "RE6_target": "NEI",
+   "target_name": "BANES ENHANCED MEDICAL SERVICES + LTD",
+   "target_legal_status": "active"
+  },
+  "NQT7F": {
+   "RE6_target": "NQT",
+   "target_name": "HCRG CARE LTD",
+   "target_legal_status": "active"
+  },
+  "NXP30": {
+   "RE6_target": "NXP",
+   "target_name": "INDEPENDENT HEALTH GROUP",
+   "target_legal_status": "active"
+  },
+  "NLT06": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "V6G5Z": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "H5C6N": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "NLT16": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "V8B6S": {
+   "RE6_target": "D6P1Y",
+   "target_name": "HAVEN MEDICAL INTEGRATED HEALTHCARE LTD",
+   "target_legal_status": "active"
+  },
+  "Q5O6V": {
+   "RE6_target": "O5O3Z",
+   "target_name": "XIEL LIMITED",
+   "target_legal_status": "active"
+  },
+  "NLT11": {
+   "RE6_target": "NLT",
+   "target_name": "NORTH SOMERSET COMMUNITY PARTNERSHIP COMMUNITY INTEREST COMPANY",
+   "target_legal_status": "active"
+  },
+  "R9I4W": {
+   "RE6_target": "NLX",
+   "target_name": "SIRONA CARE & HEALTH",
+   "target_legal_status": "active"
+  },
+  "H1A0H": {
+   "RE6_target": "A4E5D",
+   "target_name": "KIRSOP-TAYLOR HEALTHCARE LTD TRADING AS KT HEALTHCARE",
+   "target_legal_status": "active"
+  },
+  "GAJ01": {
+   "RE6_target": "GAJ",
+   "target_name": "YOUNG SOMERSET",
+   "target_legal_status": "active"
+  },
+  "DCQ01": {
+   "RE6_target": "DCQ",
+   "target_name": "YOUR HEALTH AND WELLBEING MENDIP",
+   "target_legal_status": "active"
+  },
+  "A9N2S": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "C0U5C": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "B4B4S": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N6W7D": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "N9U8C": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "R3H5P": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "I8O6Y": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "I1E2U": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "O1F4J": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "T6R4A": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "M7C7D": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5V6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A8I0L": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "Q6X5D": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RD1C3": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "K2A0K": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "G7K0X": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4AE": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "A0H6A": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5E4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "F9Z6C": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5J2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1M2": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "D1N6B": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "P6M9R": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4AN": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "N5I0M": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5V7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "X2T6I": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF5": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RVNG5": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "F7R2O": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "L7B5I": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "W5E7X": {
+   "RE6_target": "RNU",
+   "target_name": "OXFORD HEALTH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA313": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RA745": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF6": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5E5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5E6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ86": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RYFAV": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ90": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RBAH5": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5T6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJJ7": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVN2E": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJJ2": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "H8F8H": {
+   "RE6_target": "RAL",
+   "target_name": "ROYAL FREE LONDON NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ37": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RD1M4": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5C3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5G8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "G3M7R": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "K8E2Q": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "J4U4B": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "L1T4V": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "C8A7T": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "C4O3M": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A6G9T": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "P2P6K": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N6Z2S": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "J1K4F": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "L5R7K": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "P1T5C": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N8J3A": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "O9V5Z": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "B4M5F": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "G6Q1E": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "F8X8M": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "J1G7Y": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "C8Q4P": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A9H5N": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "L1X4I": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "J2J3B": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "J4L4F": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "H6P6W": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "D6X9G": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "E3N1F": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "D1A9W": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "K1R5W": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH590": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1M5": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH531": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH567": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5D6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAG8": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RBAG6": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5S6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "R0F3E": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF47": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "I1T3P": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RH5K6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5L3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH527": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF0E": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5T3C": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAC3": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5E3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "O0J8Z": {
+   "RE6_target": "RH8",
+   "target_name": "ROYAL DEVON UNIVERSITY HEALTHCARE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "P9X7H": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAE8": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5T2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5C5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "R6R8R": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5E1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5D9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "Z2H1E": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF52": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5T6J": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "C3I0B": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "K5C8I": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA322": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RBAC5": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5F4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NB": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RA4C6": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5T9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5R7N": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5N4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A0H7L": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "P8H6Q": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5N3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "Q5K0I": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5V8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "H3T3H": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5V9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NC": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RVN4L": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4CH": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RYF50": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "H0R3O": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RH595": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH587": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAC7": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5V1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5C2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5K5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF95": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5F2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "W2S9Q": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "S8B9C": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA312": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH596": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "S0Q2V": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA751": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1CH": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1CS": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5N7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYFAX": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD114": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJV7": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "T3I8U": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJH5": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVJD6": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVJ45": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RA314": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RA774": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ04": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVJC4": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVJF5": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVJG3": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RA4CD": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RVJCC": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVN4N": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ47": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RBAE5": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5Q5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4CC": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "F1B9C": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "M8C9W": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A0H3E": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5N5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5S1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5K4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N2H1L": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5P1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5U6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5G6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5U4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "O5X2K": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5P6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5J4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "C6W9M": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5O7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5V2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5M9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5H7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5J3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5J5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5J6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5U7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5R5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "M4J8M": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5G7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "X0D6P": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5J9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5U3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "M3N4R": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5S4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5K3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5H8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5J7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5S2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5S7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5U5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5P2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5S8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5L2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "K4V1X": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5P7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5R9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5R8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5R4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5H9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "C9W8Y": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5P4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5S3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5P3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5P5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "T7A7O": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5R6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5K1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5K2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "L1O3V": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NV": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "D9O8E": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A2G3Z": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5H6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4C8": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RBAD6": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5Q8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH549": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAE7": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5Q6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5Q9Q": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4C4": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5F9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "U0C0E": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "M0X5X": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N0H4W": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "Z3U3A": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAC2": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5G3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4DN": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5W1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4DE": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RD1C6": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "J8Q3H": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "T9B5Q": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "X7K9P": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF91": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN4T": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAG4": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5U8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RHM23": {
+   "RE6_target": "RHM",
+   "target_name": "UNIVERSITY HOSPITAL SOUTHAMPTON NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5A1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5H1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN4M": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN01": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5W2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1J8": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5W3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4EN": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RD1C2": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH597": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD186": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5A2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "O6D4D": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5O9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5D1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "C3L4O": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RYF55": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAG2": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RD121": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5G5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RN3C2": {
+   "RE6_target": "RN3",
+   "target_name": "GREAT WESTERN HOSPITALS NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBA1C": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RVJR4": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVJ12": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RBAH7": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RD1J5": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5W4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5W5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5W6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1J9": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5T3N": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5C8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF53": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBA67": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5H3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH556": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "G6A1C": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH504": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NG": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RA4GM": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "K1Z1J": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4GY": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RD1C9": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4HA": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5E2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ02": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVJT5": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RBAH2": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RA750": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4HC": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RA4N1": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RVN2A": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RH576": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5R7J": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5P8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "T8A3G": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "U8A5T": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "K1F1A": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA754": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "V2X8Z": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "R1V4R": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N1Z0Z": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF51": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAE1": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RA4NI": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RYFAY": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA742": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RNUAK": {
+   "RE6_target": "RNU",
+   "target_name": "OXFORD HEALTH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA705": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD116": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NL": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RBA70": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RN3D8": {
+   "RE6_target": "RN3",
+   "target_name": "GREAT WESTERN HOSPITALS NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH537": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN4B": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAD8": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5R1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "D8F9U": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH508": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH509": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N5A9N": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA763": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ33": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RA4MX": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "V3E6I": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5W7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4ME": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "X0C8Y": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAMR": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5Q9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4MR": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RA7ME": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A0H1H": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH594": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH505": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5R7H": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD188": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAD5": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5M8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF48": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5T0F": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAC6": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5F5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5K8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5T3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "L4S7S": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5U9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5W8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5E8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "H4N0W": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "Q3L5B": {
+   "RE6_target": "RH8",
+   "target_name": "ROYAL DEVON UNIVERSITY HEALTHCARE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBA11": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5A8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYFCC": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA746": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJW2": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RA316": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RVJ39": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "H8L2A": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5W9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NE": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5X1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1J4": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYH43": {
+   "RE6_target": "RYH",
+   "target_name": "NHS DIRECT NHS TRUST",
+   "target_legal_status": "legally closed 2014-03-31"
+  },
+  "RVNTD": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNT2": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAE9": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5X2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBA95": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5Q3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA7NP": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4O1": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5X3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAMH": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RD1C8": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5D3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5D7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5H4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5N6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A0H3K": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5N8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5X4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1J2": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5X5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4EY": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "V5G8M": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "Y5A4Q": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5X6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1C1": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1C5": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJJ5": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "F3O8G": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4TR": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RD1C4": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5X7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1M6": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA7QQ": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1J1": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5X8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1J3": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA7PT": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5X9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4PA": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "U6J8D": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4PC": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5T1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5Y1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "B1S8H": {
+   "RE6_target": "RH8",
+   "target_name": "ROYAL DEVON UNIVERSITY HEALTHCARE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH523": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5Y2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5Y3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYFCD": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD129": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RN3C3": {
+   "RE6_target": "RN3",
+   "target_name": "GREAT WESTERN HOSPITALS NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5N2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH575": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5O8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ36": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RH5C9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "I4C3F": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "Q6T7M": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "P5Y9R": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA315": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RVJ41": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "O4M2H": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNLD": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN0Q": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN0W": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNJ5": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNJ6": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNJ7": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN0A": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNK5": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNK7": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNK6": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNKC": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNKW": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNKY": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNML": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNN3": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNN4": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNT3": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNT4": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNNH": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNPA": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNPP": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNT6": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNT8": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNTH": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNT9": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNTA": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNTC": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "Q8E1R": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "Y6N5K": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "G1B4A": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "I5U7A": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "U5C3U": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "M2L4Y": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "X9A6V": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "M8R7Z": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "A4G1J": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "V3D2O": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "W6M7F": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "W7R0K": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "O5F1E": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "E5B2G": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "Q1G3J": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "C6P1K": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "U4O4A": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "O0A0N": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "G7F5E": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "S6A4H": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RN3C1": {
+   "RE6_target": "RN3",
+   "target_name": "GREAT WESTERN HOSPITALS NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5G4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAC9": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH563": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH565": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1J7": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5Y4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1C7": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5Y5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH589": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1RH": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNG3": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "A0G9X": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD1M1": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAD7": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RBAG1": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RVN2M": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RH572": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A0H9E": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD115": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD130": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVNG4": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "G6X1L": {
+   "RE6_target": "RH8",
+   "target_name": "ROYAL DEVON UNIVERSITY HEALTHCARE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD183": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBA1A": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH536": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N6Z0X": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "P0M0F": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF1": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RYF49": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4C5": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RBAD2": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RD167": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5F7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RN3C4": {
+   "RE6_target": "RN3",
+   "target_name": "GREAT WESTERN HOSPITALS NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4SM": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RBA1E": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5Q2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NS": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH539": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "I4V8X": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "E3B6N": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5AA": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF2": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5R7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "H4U7O": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "S7V7K": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF7": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "J7Q2V": {
+   "RE6_target": "RH8",
+   "target_name": "ROYAL DEVON UNIVERSITY HEALTHCARE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4C2": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5G1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RK961": {
+   "RE6_target": "RK9",
+   "target_name": "UNIVERSITY HOSPITALS PLYMOUTH NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RH533": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH554": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA305": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5H5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "T7I8V": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RD132": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN2B": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF8": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5O6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5O5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH522": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBA69": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5Q4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH558": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "N0G1S": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5E9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "F6P2R": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "I9L1N": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAG7": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "R1Q5V": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4RG": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RA7TT": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4YH": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5D2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYF46": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAE4": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5A3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5L4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "X6D5K": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH875": {
+   "RE6_target": "RH8",
+   "target_name": "ROYAL DEVON UNIVERSITY HEALTHCARE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ08": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RH5V5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "S4Z0Z": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5A5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAG3": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RBAE3": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5R3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "E2L8H": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "A0J7N": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH581": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "K6U3E": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "M3Q7S": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAG9": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5S9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NF": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5A9": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5C1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN2P": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NK": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH541": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5H2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NO": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RVJ34": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RVN2K": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RH526": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH551": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA729": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5T8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF4": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5N1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5O3": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5Y6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4RL": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RD1J6": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4ED": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "Q9R7A": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF3": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RA752": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAH6": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RBAH4": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5T5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAC1": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5F1": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBA1D": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RYFDT": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "J2Z1J": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "E3T4H": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYFAE": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A8N8Q": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH599": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4N2": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RH5D8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4NW": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "I3G3P": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4C7": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RBAC8": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5F8": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A0J8A": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "O0P8P": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYFCF": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "U4O9B": {
+   "RE6_target": "RH8",
+   "target_name": "ROYAL DEVON UNIVERSITY HEALTHCARE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA301": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RA7C2": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJJ8": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "N6D1A": {
+   "RE6_target": "RA7",
+   "target_name": "BRISTOL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ38": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RD185": {
+   "RE6_target": "RD1",
+   "target_name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "A5T0V": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAC4": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5F6": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5C4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAF9": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "A0J9R": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4C3": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RBAE6": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5G2": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RYFAD": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVN4Q": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  },
+  "RA318": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5K7": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAG5": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RH5S5": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA317": {
+   "RE6_target": "RA3",
+   "target_name": "WESTON AREA HEALTH NHS TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "V1K3I": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "T3L6Y": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RYF54": {
+   "RE6_target": "RYF",
+   "target_name": "SOUTH WESTERN AMBULANCE SERVICE NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RVJ07": {
+   "RE6_target": "RVJ",
+   "target_name": "NORTH BRISTOL NHS TRUST",
+   "target_legal_status": "legally closed 2026-06-30"
+  },
+  "RA430": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "RBD46": {
+   "RE6_target": "RBD",
+   "target_name": "DORSET COUNTY HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RH5O4": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RA4OS": {
+   "RE6_target": "RA4",
+   "target_name": "YEOVIL DISTRICT HOSPITAL NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2023-03-31"
+  },
+  "K8D7P": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAD3": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "U2K0F": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "O9P2W": {
+   "RE6_target": "RH5",
+   "target_name": "SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "active"
+  },
+  "RBAH1": {
+   "RE6_target": "RBA",
+   "target_name": "TAUNTON AND SOMERSET NHS FOUNDATION TRUST",
+   "target_legal_status": "legally closed 2020-03-31"
+  },
+  "RVNN9": {
+   "RE6_target": "RVN",
+   "target_name": "AVON AND WILTSHIRE MENTAL HEALTH PARTNERSHIP NHS TRUST",
+   "target_legal_status": "active"
+  }
+ }
+}

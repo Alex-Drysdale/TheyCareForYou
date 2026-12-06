@@ -1,0 +1,1242 @@
+{
+ "fetched": "2026-12-06T18:25:32",
+ "source": "https://directory.spineservices.nhs.uk/ORD/2-0-0/organisations",
+ "roles": [
+  {
+   "id": "RO198",
+   "name": "NHS TRUST SITE",
+   "primary": true,
+   "active": 37843
+  },
+  {
+   "id": "RO101",
+   "name": "SOCIAL CARE SITE",
+   "primary": true,
+   "active": 31737
+  },
+  {
+   "id": "RO221",
+   "name": "SCHOOL",
+   "primary": true,
+   "active": 25139
+  },
+  {
+   "id": "RO104",
+   "name": "SOCIAL CARE PROVIDER",
+   "primary": true,
+   "active": 18681
+  },
+  {
+   "id": "RO157",
+   "name": "NON-NHS ORGANISATION",
+   "primary": true,
+   "active": 17364
+  },
+  {
+   "id": "RO176",
+   "name": "INDEPENDENT SECTOR H/C PROVIDER SITE",
+   "primary": true,
+   "active": 17102
+  },
+  {
+   "id": "RO270",
+   "name": "DOMICILIARY CARE",
+   "primary": false,
+   "active": 16184
+  },
+  {
+   "id": "RO269",
+   "name": "CARE HOME",
+   "primary": false,
+   "active": 16105
+  },
+  {
+   "id": "RO177",
+   "name": "PRESCRIBING COST CENTRE",
+   "primary": true,
+   "active": 12965
+  },
+  {
+   "id": "RO31",
+   "name": "PPA EPACT SYSTEM",
+   "primary": false,
+   "active": 12059
+  },
+  {
+   "id": "RO182",
+   "name": "PHARMACY",
+   "primary": true,
+   "active": 11149
+  },
+  {
+   "id": "RO110",
+   "name": "GENERAL DENTAL PRACTICE",
+   "primary": true,
+   "active": 9819
+  },
+  {
+   "id": "RO302",
+   "name": "ACADEMY CONVERTER",
+   "primary": false,
+   "active": 7964
+  },
+  {
+   "id": "RO76",
+   "name": "GP PRACTICE",
+   "primary": false,
+   "active": 7595
+  },
+  {
+   "id": "RO172",
+   "name": "INDEPENDENT SECTOR HEALTHCARE PROVIDER",
+   "primary": true,
+   "active": 7073
+  },
+  {
+   "id": "RO167",
+   "name": "OPTICAL SITE",
+   "primary": true,
+   "active": 6844
+  },
+  {
+   "id": "RO15",
+   "name": "REG'D UNDER PART 2 CARE STDS ACT 2000",
+   "primary": false,
+   "active": 5579
+  },
+  {
+   "id": "RO281",
+   "name": "COMMUNITY SCHOOL",
+   "primary": false,
+   "active": 4927
+  },
+  {
+   "id": "RO181",
+   "name": "PHARMACY HEADQUARTER",
+   "primary": true,
+   "active": 4922
+  },
+  {
+   "id": "RO72",
+   "name": "OTHER PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 4108
+  },
+  {
+   "id": "RO166",
+   "name": "OPTICAL HEADQUARTERS",
+   "primary": true,
+   "active": 3373
+  },
+  {
+   "id": "RO297",
+   "name": "ACADEMY SPONSOR LED",
+   "primary": false,
+   "active": 2695
+  },
+  {
+   "id": "RO96",
+   "name": "BRANCH SURGERY",
+   "primary": true,
+   "active": 2553
+  },
+  {
+   "id": "RO282",
+   "name": "VOLUNTARY AIDED SCHOOL",
+   "primary": false,
+   "active": 1985
+  },
+  {
+   "id": "RO247",
+   "name": "COMMUNITY HEALTH SERVICE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 1742
+  },
+  {
+   "id": "RO65",
+   "name": "PRIVATE DENTAL PRACTICE",
+   "primary": false,
+   "active": 1732
+  },
+  {
+   "id": "RO289",
+   "name": "OTHER INDEPENDENT SCHOOL",
+   "primary": false,
+   "active": 1590
+  },
+  {
+   "id": "RO180",
+   "name": "PRIMARY CARE TRUST SITE",
+   "primary": true,
+   "active": 1373
+  },
+  {
+   "id": "RO283",
+   "name": "VOLUNTARY CONTROLLED SCHOOL",
+   "primary": false,
+   "active": 1344
+  },
+  {
+   "id": "RO99",
+   "name": "CLINICAL COMMISSIONING GROUP SITE",
+   "primary": true,
+   "active": 1327
+  },
+  {
+   "id": "RO272",
+   "name": "PRIMARY CARE NETWORK",
+   "primary": true,
+   "active": 1299
+  },
+  {
+   "id": "RO227",
+   "name": "SCOTTISH GP PRACTICE",
+   "primary": true,
+   "active": 1009
+  },
+  {
+   "id": "RO288",
+   "name": "OTHER INDEPENDENT SPECIAL SCHOOL",
+   "primary": false,
+   "active": 981
+  },
+  {
+   "id": "RO148",
+   "name": "LOCAL HEALTH BOARD SITE",
+   "primary": true,
+   "active": 861
+  },
+  {
+   "id": "RO250",
+   "name": "HOSPITAL SERVICE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 784
+  },
+  {
+   "id": "RO108",
+   "name": "CARE TRUST SITE",
+   "primary": true,
+   "active": 641
+  },
+  {
+   "id": "RO321",
+   "name": "PRIMARY CARE NETWORK PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 610
+  },
+  {
+   "id": "RO284",
+   "name": "FOUNDATION SCHOOL",
+   "primary": false,
+   "active": 571
+  },
+  {
+   "id": "RO222",
+   "name": "LOCAL AUTHORITY SITE",
+   "primary": true,
+   "active": 562
+  },
+  {
+   "id": "RO303",
+   "name": "FREE SCHOOLS",
+   "primary": false,
+   "active": 552
+  },
+  {
+   "id": "RO229",
+   "name": "NON RESIDENTIAL INSTITUTION",
+   "primary": false,
+   "active": 453
+  },
+  {
+   "id": "RO286",
+   "name": "COMMUNITY SPECIAL SCHOOL",
+   "primary": false,
+   "active": 411
+  },
+  {
+   "id": "RO92",
+   "name": "APPLICATION SERVICE PROVIDER",
+   "primary": true,
+   "active": 390
+  },
+  {
+   "id": "RO292",
+   "name": "LOCAL AUTHORITY NURSERY SCHOOL",
+   "primary": false,
+   "active": 373
+  },
+  {
+   "id": "RO234",
+   "name": "POLICE CUSTODY SUITE",
+   "primary": true,
+   "active": 357
+  },
+  {
+   "id": "RO311",
+   "name": "ACADEMY SPECIAL CONVERTER",
+   "primary": false,
+   "active": 348
+  },
+  {
+   "id": "RO141",
+   "name": "LOCAL AUTHORITY",
+   "primary": true,
+   "active": 343
+  },
+  {
+   "id": "RO268",
+   "name": "MEDICINE SUPPLIER",
+   "primary": false,
+   "active": 317
+  },
+  {
+   "id": "RO7",
+   "name": "HOSPICE",
+   "primary": false,
+   "active": 316
+  },
+  {
+   "id": "RO315",
+   "name": "NORTHERN IRELAND GP PRACTICE",
+   "primary": true,
+   "active": 305
+  },
+  {
+   "id": "RO267",
+   "name": "EXTENDED ACCESS HUB",
+   "primary": false,
+   "active": 305
+  },
+  {
+   "id": "RO80",
+   "name": "OUT OF HOURS COST CENTRE",
+   "primary": false,
+   "active": 282
+  },
+  {
+   "id": "RO173",
+   "name": "PATHOLOGY LAB",
+   "primary": true,
+   "active": 269
+  },
+  {
+   "id": "RO197",
+   "name": "NHS TRUST",
+   "primary": true,
+   "active": 247
+  },
+  {
+   "id": "RO29",
+   "name": "TREATMENT CENTRE",
+   "primary": false,
+   "active": 221
+  },
+  {
+   "id": "RO252",
+   "name": "OPTOMETRY SERVICE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 216
+  },
+  {
+   "id": "RO323",
+   "name": "INDEPENDENT PHARMACY PRESCRIBER PATHFINDER",
+   "primary": false,
+   "active": 213
+  },
+  {
+   "id": "RO293",
+   "name": "FURTHER EDUCATION",
+   "primary": false,
+   "active": 208
+  },
+  {
+   "id": "RO255",
+   "name": "PUBLIC HEALTH SERVICE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 207
+  },
+  {
+   "id": "RO317",
+   "name": "COMMUNITY DIAGNOSTIC CENTRE",
+   "primary": false,
+   "active": 179
+  },
+  {
+   "id": "RO98",
+   "name": "CLINICAL COMMISSIONING GROUP",
+   "primary": true,
+   "active": 165
+  },
+  {
+   "id": "RO300",
+   "name": "SPECIAL POST 16 INSTITUTION",
+   "primary": false,
+   "active": 163
+  },
+  {
+   "id": "RO57",
+   "name": "FOUNDATION TRUST",
+   "primary": false,
+   "active": 158
+  },
+  {
+   "id": "RO320",
+   "name": "ELECTIVE SURGICAL HUB",
+   "primary": false,
+   "active": 153
+  },
+  {
+   "id": "RO249",
+   "name": "HOSPICE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 152
+  },
+  {
+   "id": "RO259",
+   "name": "URGENT & EMERGENCY CARE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 151
+  },
+  {
+   "id": "RO161",
+   "name": "NHS SUPPORT AGENCY",
+   "primary": true,
+   "active": 151
+  },
+  {
+   "id": "RO291",
+   "name": "PUPIL REFERRAL UNIT",
+   "primary": false,
+   "active": 144
+  },
+  {
+   "id": "RO266",
+   "name": "EXTENDED ACCESS PROVIDER",
+   "primary": false,
+   "active": 138
+  },
+  {
+   "id": "RO82",
+   "name": "PRISON PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 137
+  },
+  {
+   "id": "RO304",
+   "name": "FREE SCHOOLS SPECIAL",
+   "primary": false,
+   "active": 135
+  },
+  {
+   "id": "RO298",
+   "name": "HIGHER EDUCATION INSTITUTIONS",
+   "primary": false,
+   "active": 130
+  },
+  {
+   "id": "RO90",
+   "name": "EXECUTIVE AGENCY SITE",
+   "primary": true,
+   "active": 120
+  },
+  {
+   "id": "RO261",
+   "name": "STRATEGIC PARTNERSHIP",
+   "primary": true,
+   "active": 120
+  },
+  {
+   "id": "RO94",
+   "name": "APPLIANCE CONTRACTOR",
+   "primary": true,
+   "active": 116
+  },
+  {
+   "id": "RO319",
+   "name": "SUB ICB LOCATION",
+   "primary": false,
+   "active": 107
+  },
+  {
+   "id": "RO87",
+   "name": "WALK IN CENTRE",
+   "primary": false,
+   "active": 106
+  },
+  {
+   "id": "RO301",
+   "name": "ACADEMY SPECIAL SPONSOR LED",
+   "primary": false,
+   "active": 100
+  },
+  {
+   "id": "RO214",
+   "name": "COMMISSIONING SUPPORT UNIT SITE",
+   "primary": true,
+   "active": 98
+  },
+  {
+   "id": "RO330",
+   "name": "LUNG CANCER SCREENING PROVIDER",
+   "primary": false,
+   "active": 97
+  },
+  {
+   "id": "RO235",
+   "name": "COURT",
+   "primary": true,
+   "active": 96
+  },
+  {
+   "id": "RO309",
+   "name": "ACADEMY ALTERNATIVE PROVISION CONVERTER",
+   "primary": false,
+   "active": 96
+  },
+  {
+   "id": "RO175",
+   "name": "PRISON",
+   "primary": true,
+   "active": 96
+  },
+  {
+   "id": "RO40",
+   "name": "UNITARY AUTHORITY",
+   "primary": false,
+   "active": 86
+  },
+  {
+   "id": "RO36",
+   "name": "DISTRICT COUNCIL",
+   "primary": false,
+   "active": 85
+  },
+  {
+   "id": "RO296",
+   "name": "MISCELLANEOUS",
+   "primary": false,
+   "active": 83
+  },
+  {
+   "id": "RO290",
+   "name": "FOUNDATION SPECIAL SCHOOL",
+   "primary": false,
+   "active": 76
+  },
+  {
+   "id": "RO34",
+   "name": "BOROUGH COUNCIL",
+   "primary": false,
+   "active": 75
+  },
+  {
+   "id": "RO279",
+   "name": "COVID VACCINATION CENTRE",
+   "primary": false,
+   "active": 73
+  },
+  {
+   "id": "RO331",
+   "name": "PCC PHARMACY",
+   "primary": false,
+   "active": 72
+  },
+  {
+   "id": "RO191",
+   "name": "SPECIAL HEALTH AUTHORITY SITE",
+   "primary": true,
+   "active": 59
+  },
+  {
+   "id": "RO246",
+   "name": "CARE HOME/NURSING HOME PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 57
+  },
+  {
+   "id": "RO305",
+   "name": "FREE SCHOOLS ALTERNATIVE PROVISION",
+   "primary": false,
+   "active": 55
+  },
+  {
+   "id": "RO83",
+   "name": "RESIDENTIAL INSTITUTION",
+   "primary": false,
+   "active": 52
+  },
+  {
+   "id": "RO287",
+   "name": "NON-MAINTAINED SPECIAL SCHOOL",
+   "primary": false,
+   "active": 52
+  },
+  {
+   "id": "RO236",
+   "name": "SEXUAL ASSAULT REFERRAL CENTRE",
+   "primary": true,
+   "active": 49
+  },
+  {
+   "id": "RO316",
+   "name": "SPECIAL SCHOOLS EYE CARE SERVICE PROVIDER",
+   "primary": false,
+   "active": 48
+  },
+  {
+   "id": "RO318",
+   "name": "INTEGRATED CARE BOARD",
+   "primary": false,
+   "active": 48
+  },
+  {
+   "id": "RO168",
+   "name": "OTHER STATUTORY AUTHORITY SITE",
+   "primary": true,
+   "active": 48
+  },
+  {
+   "id": "RO233",
+   "name": "CONSTABULARY",
+   "primary": true,
+   "active": 46
+  },
+  {
+   "id": "RO307",
+   "name": "UNIVERSITY TECHNICAL COLLEGE",
+   "primary": false,
+   "active": 44
+  },
+  {
+   "id": "RO312",
+   "name": "ACADEMY 16-19 CONVERTER",
+   "primary": false,
+   "active": 42
+  },
+  {
+   "id": "RO262",
+   "name": "SUSTAINABILITY TRANSFORMATION PARTNERSHIP",
+   "primary": false,
+   "active": 42
+  },
+  {
+   "id": "RO103",
+   "name": "CANCER NETWORK",
+   "primary": true,
+   "active": 37
+  },
+  {
+   "id": "RO310",
+   "name": "ACADEMY ALTERNATIVE PROVISION SPONSOR LED",
+   "primary": false,
+   "active": 37
+  },
+  {
+   "id": "RO306",
+   "name": "FREE SCHOOLS 16 TO 19",
+   "primary": false,
+   "active": 36
+  },
+  {
+   "id": "RO11",
+   "name": "LA - METROPOLITAN DISTRICT",
+   "primary": false,
+   "active": 36
+  },
+  {
+   "id": "RO37",
+   "name": "METROPOLITAN DISTRICT",
+   "primary": false,
+   "active": 36
+  },
+  {
+   "id": "RO131",
+   "name": "GOVERNMENT DEPARTMENT SITE",
+   "primary": true,
+   "active": 35
+  },
+  {
+   "id": "RO223",
+   "name": "LONDON BOROUGH",
+   "primary": false,
+   "active": 34
+  },
+  {
+   "id": "RO102",
+   "name": "CLINICAL NETWORK",
+   "primary": true,
+   "active": 34
+  },
+  {
+   "id": "RO327",
+   "name": "SUB ICB REPORTING ENTITY",
+   "primary": false,
+   "active": 32
+  },
+  {
+   "id": "RO88",
+   "name": "GP ABEYANCE AND DISPERSAL",
+   "primary": true,
+   "active": 32
+  },
+  {
+   "id": "RO59",
+   "name": "ABEYANCE",
+   "primary": false,
+   "active": 31
+  },
+  {
+   "id": "RO228",
+   "name": "YOUNG OFFENDER INSTITUTION",
+   "primary": true,
+   "active": 29
+  },
+  {
+   "id": "RO91",
+   "name": "EXECUTIVE AGENCY PROGRAMME",
+   "primary": true,
+   "active": 24
+  },
+  {
+   "id": "RO33",
+   "name": "COUNTY COUNCIL",
+   "primary": false,
+   "active": 24
+  },
+  {
+   "id": "RO117",
+   "name": "EDUCATION",
+   "primary": true,
+   "active": 23
+  },
+  {
+   "id": "RO218",
+   "name": "COMMISSIONING HUB",
+   "primary": false,
+   "active": 23
+  },
+  {
+   "id": "RO147",
+   "name": "LSP SITE",
+   "primary": true,
+   "active": 20
+  },
+  {
+   "id": "RO308",
+   "name": "STUDIO SCHOOLS",
+   "primary": false,
+   "active": 19
+  },
+  {
+   "id": "RO126",
+   "name": "GOVERNMENT DEPARTMENT",
+   "primary": true,
+   "active": 18
+  },
+  {
+   "id": "RO89",
+   "name": "EXECUTIVE AGENCY PROGRAMME - DEPARTMENT",
+   "primary": true,
+   "active": 18
+  },
+  {
+   "id": "RO256",
+   "name": "SECURE CHILDREN'S HOME PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 17
+  },
+  {
+   "id": "RO189",
+   "name": "SPECIAL HEALTH AUTHORITY (SPHA)",
+   "primary": true,
+   "active": 17
+  },
+  {
+   "id": "RO67",
+   "name": "SPECIALISED COMMISSIONING GROUP",
+   "primary": false,
+   "active": 17
+  },
+  {
+   "id": "RO294",
+   "name": "SECURE UNITS",
+   "primary": false,
+   "active": 17
+  },
+  {
+   "id": "RO275",
+   "name": "SMHPC - CYPMHS TIER 4",
+   "primary": false,
+   "active": 16
+  },
+  {
+   "id": "RO116",
+   "name": "EXECUTIVE AGENCY",
+   "primary": true,
+   "active": 15
+  },
+  {
+   "id": "RO231",
+   "name": "SECURE CHILDREN'S HOME",
+   "primary": true,
+   "active": 15
+  },
+  {
+   "id": "RO22",
+   "name": "LEVEL 04 PCT",
+   "primary": false,
+   "active": 15
+  },
+  {
+   "id": "RO277",
+   "name": "SMHPC - ADULT SECURE SERVICES",
+   "primary": false,
+   "active": 15
+  },
+  {
+   "id": "RO179",
+   "name": "PRIMARY CARE TRUST",
+   "primary": true,
+   "active": 15
+  },
+  {
+   "id": "RO71",
+   "name": "PRIVATELY OWNED ENTITY",
+   "primary": false,
+   "active": 15
+  },
+  {
+   "id": "RO190",
+   "name": "SCOTTISH HEALTH BOARD",
+   "primary": true,
+   "active": 14
+  },
+  {
+   "id": "RO276",
+   "name": "SMHPC - ADULT EATING DISORDERS",
+   "primary": false,
+   "active": 14
+  },
+  {
+   "id": "RO324",
+   "name": "SMHPC - PERINATAL MH",
+   "primary": false,
+   "active": 13
+  },
+  {
+   "id": "RO12",
+   "name": "LA - INNER LONDON",
+   "primary": false,
+   "active": 13
+  },
+  {
+   "id": "RO162",
+   "name": "OTHER STATUTORY AUTHORITY (OSA)",
+   "primary": true,
+   "active": 13
+  },
+  {
+   "id": "RO216",
+   "name": "DATA SERVICES FOR COMMISSIONERS REGIONAL OFFICE (DSCRO)",
+   "primary": true,
+   "active": 12
+  },
+  {
+   "id": "RO35",
+   "name": "CITY COUNCIL",
+   "primary": false,
+   "active": 11
+  },
+  {
+   "id": "RO159",
+   "name": "NATIONAL APPLICATION SERVICE PROVIDER",
+   "primary": true,
+   "active": 11
+  },
+  {
+   "id": "RO128",
+   "name": "GOVERNMENT OFFICE REGION",
+   "primary": true,
+   "active": 10
+  },
+  {
+   "id": "RO105",
+   "name": "CANCER REGISTRY",
+   "primary": true,
+   "active": 9
+  },
+  {
+   "id": "RO93",
+   "name": "APPLICATION SERVICE PROVIDER - LEGACY",
+   "primary": true,
+   "active": 9
+  },
+  {
+   "id": "RO251",
+   "name": "IMMIGRATION REMOVAL CENTRE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 9
+  },
+  {
+   "id": "RO140",
+   "name": "ISLE OF MAN GOVERNMENT DIRECTORATE SITE",
+   "primary": true,
+   "active": 9
+  },
+  {
+   "id": "RO299",
+   "name": "SIXTH FORM CENTRES",
+   "primary": false,
+   "active": 9
+  },
+  {
+   "id": "RO213",
+   "name": "COMMISSIONING SUPPORT UNIT",
+   "primary": true,
+   "active": 8
+  },
+  {
+   "id": "RO329",
+   "name": "ADMIN ONLY SITE",
+   "primary": false,
+   "active": 8
+  },
+  {
+   "id": "RO232",
+   "name": "IMMIGRATION REMOVAL CENTRE",
+   "primary": true,
+   "active": 7
+  },
+  {
+   "id": "RO134",
+   "name": "HEALTH OBSERVATORY",
+   "primary": true,
+   "active": 7
+  },
+  {
+   "id": "RO328",
+   "name": "WELSH REGION",
+   "primary": true,
+   "active": 7
+  },
+  {
+   "id": "RO209",
+   "name": "NHS ENGLAND (REGION)",
+   "primary": true,
+   "active": 7
+  },
+  {
+   "id": "RO142",
+   "name": "LOCAL HEALTH BOARD",
+   "primary": true,
+   "active": 7
+  },
+  {
+   "id": "RO326",
+   "name": "ICB COMMISSIONING PROXY",
+   "primary": false,
+   "active": 6
+  },
+  {
+   "id": "RO154",
+   "name": "NORTHERN IRELAND HEALTH AND SOCIAL CARE TRUST",
+   "primary": true,
+   "active": 6
+  },
+  {
+   "id": "RO158",
+   "name": "NON STATUTORY NHS ORGANISATION",
+   "primary": true,
+   "active": 6
+  },
+  {
+   "id": "RO137",
+   "name": "ISLE OF MAN GOVERNMENT DIRECTORATE",
+   "primary": true,
+   "active": 5
+  },
+  {
+   "id": "RO258",
+   "name": "SEXUAL ASSAULT REFERRAL CENTRE PRESCRIBING COST CE",
+   "primary": false,
+   "active": 5
+  },
+  {
+   "id": "RO155",
+   "name": "NORTHERN IRELAND LOCAL COMMISSIONING GROUP",
+   "primary": true,
+   "active": 5
+  },
+  {
+   "id": "RO146",
+   "name": "LOCAL SERVICE PROVIDER (LSP)",
+   "primary": true,
+   "active": 5
+  },
+  {
+   "id": "RO107",
+   "name": "CARE TRUST",
+   "primary": true,
+   "active": 4
+  },
+  {
+   "id": "RO322",
+   "name": "NORTHERN IRELAND NON-HPSS PROVIDER/ORGANISATION",
+   "primary": true,
+   "active": 4
+  },
+  {
+   "id": "RO24",
+   "name": "NHS TRUST DERIVED",
+   "primary": false,
+   "active": 4
+  },
+  {
+   "id": "RO150",
+   "name": "MILITARY HOSPITAL",
+   "primary": true,
+   "active": 4
+  },
+  {
+   "id": "RO274",
+   "name": "LOCAL HEALTH AND CARE RECORD EXEMPLAR",
+   "primary": false,
+   "active": 4
+  },
+  {
+   "id": "RO260",
+   "name": "YOUNG OFFENDER INSTITUTION PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 4
+  },
+  {
+   "id": "RO30",
+   "name": "RESEARCH AND DEVELOPMENT",
+   "primary": false,
+   "active": 3
+  },
+  {
+   "id": "RO285",
+   "name": "CITY TECHNOLOGY COLLEGE",
+   "primary": false,
+   "active": 3
+  },
+  {
+   "id": "RO169",
+   "name": "OTHER UNIT (IN SUPPORT OF NHS BUSINESS)",
+   "primary": true,
+   "active": 3
+  },
+  {
+   "id": "RO257",
+   "name": "SECURE TRAINING CENTRE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 2
+  },
+  {
+   "id": "RO248",
+   "name": "COURT PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 2
+  },
+  {
+   "id": "RO313",
+   "name": "ACADEMY 16 TO 19 SPONSOR LED",
+   "primary": false,
+   "active": 2
+  },
+  {
+   "id": "RO217",
+   "name": "DSCRO SITE",
+   "primary": true,
+   "active": 2
+  },
+  {
+   "id": "RO273",
+   "name": "COMBINED AUTHORITY",
+   "primary": false,
+   "active": 2
+  },
+  {
+   "id": "RO230",
+   "name": "SECURE TRAINING CENTRE",
+   "primary": true,
+   "active": 1
+  },
+  {
+   "id": "RO138",
+   "name": "ISLE OF MAN GOVERNMENT DEPARTMENT",
+   "primary": true,
+   "active": 1
+  },
+  {
+   "id": "RO253",
+   "name": "OTHER - JUSTICE ESTATE PRESCRIBING COST CENTRE",
+   "primary": false,
+   "active": 1
+  },
+  {
+   "id": "RO325",
+   "name": "ACADEMY SECURE 16 TO 19",
+   "primary": false,
+   "active": 1
+  },
+  {
+   "id": "RO200",
+   "name": "WELSH ASSEMBLY",
+   "primary": true,
+   "active": 1
+  },
+  {
+   "id": "RO185",
+   "name": "REGIONAL OFFICE (RO)",
+   "primary": true,
+   "active": 1
+  },
+  {
+   "id": "RO60",
+   "name": "DISPERSAL",
+   "primary": false,
+   "active": 1
+  },
+  {
+   "id": "RO153",
+   "name": "NORTHERN IRELAND HEALTH & SOCIAL CARE BOARD",
+   "primary": true,
+   "active": 1
+  },
+  {
+   "id": "RO119",
+   "name": "LOCAL AUTHORITY - LEGACY",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO111",
+   "name": "DIRECTLY MANAGED UNIT (DMU)",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO114",
+   "name": "DMU SITE",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO106",
+   "name": "COMMON SERVICE AGENCY (CSA)",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO109",
+   "name": "DISTRICT HEALTH AUTHORITY (DHA)",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO132",
+   "name": "HEALTH AUTHORITY (HA)",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO136",
+   "name": "STRATEGIC HEALTH AUTHORITY SITE",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO122",
+   "name": "LOCAL AUTHORITY SITE - LEGACY",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO123",
+   "name": "LOCAL AUTHORITY DEPARTMENT",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO314",
+   "name": "INSTITUTION FUNDED BY OTHER GOVERNMENT DEPARTMENT",
+   "primary": false,
+   "active": 0
+  },
+  {
+   "id": "RO215",
+   "name": "HOSTS DATA MANAGMENT INTEGRATION CENTRE (DMIC)",
+   "primary": false,
+   "active": 0
+  },
+  {
+   "id": "RO210",
+   "name": "NHS ENGLAND (REGION, LOCAL OFFICE)",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO211",
+   "name": "SPECIALISED COMMISSIONING HUB",
+   "primary": false,
+   "active": 0
+  },
+  {
+   "id": "RO212",
+   "name": "NHS ENGLAND (REGION, LOCAL OFFICE) SITE",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO21",
+   "name": "LEVEL 03 PCT",
+   "primary": false,
+   "active": 0
+  },
+  {
+   "id": "RO38",
+   "name": "COUNCIL",
+   "primary": false,
+   "active": 0
+  },
+  {
+   "id": "RO39",
+   "name": "METROPOLITAN DISTRICT COUNCIL",
+   "primary": false,
+   "active": 0
+  },
+  {
+   "id": "RO25",
+   "name": "PCT DERIVED",
+   "primary": false,
+   "active": 0
+  },
+  {
+   "id": "RO149",
+   "name": "WELSH LOCAL HEALTH BOARD SITE",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO144",
+   "name": "WELSH LOCAL HEALTH BOARD",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO171",
+   "name": "PRIMARY CARE GROUP",
+   "primary": true,
+   "active": 0
+  },
+  {
+   "id": "RO280",
+   "name": "PHARMACY SITE",
+   "primary": true,
+   "active": 0
+  }
+ ]
+}

@@ -37,36 +37,42 @@ TRUSTS = {"RH5", "RD1", "RA7"}
 # hospitals with their own row in the KO41a complaints site file; others use their trust's figure
 COMPLAINT_SITES = {"Weston General Hospital": "RA7C2"}
 
+STEP = {"id": "build", "label": "build.py", "does": "Join everything onto hospitals and GP practices; write the map page",
+        "inputs": ["src:ods-api", "src:postcodes", "estate.json", "rtt.json", "ae.json", "complaints.json", "provenance.json"],
+        "rules": ["build.py:HOSPITALS", "build.py:AREAS", "build.py:COMPLAINT_SITES", "build.py:TRUSTS"],
+        "outputs": ["raw/postcodes.json", "raw/hospitals_curated.json", "raw/ods_gp_records.json", "obj:Hospital", "obj:GP practice",
+                    "obj:NHS site", "places.json", "index.html"]}
+
 HOSPITALS = [
-    # name, postcode, kind, operator, note, RTT provider code (rtt.json)
-    ("Musgrove Park Hospital", "TA1 5DA", "Acute", "Somerset NHS FT", "Major hospital with A&E", "RH5"),
-    ("Yeovil District Hospital", "BA21 4AT", "Acute", "Somerset NHS FT", "Major hospital with A&E", "RH5"),
-    ("Bridgwater Community Hospital", "TA6 4GU", "Community", "Somerset NHS FT", "Urgent Treatment Centre", "RH5"),
-    ("Burnham-on-Sea War Memorial Hospital", "TA8 1ED", "Community", "Somerset NHS FT", "", "RH5"),
-    ("Chard Hospital", "TA20 1NF", "Community", "Somerset NHS FT", "", "RH5"),
-    ("Crewkerne Hospital", "TA18 8BG", "Community", "Somerset NHS FT", "", "RH5"),
-    ("Frome Community Hospital", "BA11 2FH", "Community", "Somerset NHS FT", "", "RH5"),
-    ("Minehead Community Hospital", "TA24 6DF", "Community", "Somerset NHS FT", "", "RH5"),
-    ("Shepton Mallet Community Hospital", "BA4 4PG", "Community", "Somerset NHS FT", "", "RH5"),
-    ("South Petherton Hospital", "TA13 5AR", "Community", "Somerset NHS FT", "", "RH5"),
-    ("Wellington & District Cottage Hospital", "TA21 8QQ", "Community", "Somerset NHS FT", "", "RH5"),
-    ("West Mendip Community Hospital", "BA6 8JD", "Community", "Somerset NHS FT", "Community urgent care", "RH5"),
-    ("Williton Hospital", "TA4 4RA", "Community", "Somerset NHS FT", "", "RH5"),
-    ("Wincanton Community Hospital", "BA9 9DQ", "Community", "Somerset NHS FT", "", "RH5"),
-    ("Shepton Mallet Treatment Centre", "BA4 4LP", "Treatment centre", "Independent (NHS-funded)", "Planned surgery", "NTPH1"),
-    ("Nuffield Health Taunton Hospital", "TA2 6AN", "Independent", "Nuffield Health", "", "NT238"),
-    ("Trinity Hospital, Taunton", "TA1 3JG", "Independent", "Independent", "", ""),
-    ("Wellesley Hospital, Wellington", "TA21 9FF", "Independent", "Independent", "", ""),
-    ("Butleigh Hospital", "BA6 8TF", "Independent", "Independent", "", ""),
+    # name, postcode, kind, operator, note, trust/provider code (for RTT, A&E, complaints), register site code (picked by hand from estate.json)
+    ("Musgrove Park Hospital", "TA1 5DA", "Acute", "Somerset NHS FT", "Major hospital with A&E", "RH5", "RH5A8"),
+    ("Yeovil District Hospital", "BA21 4AT", "Acute", "Somerset NHS FT", "Major hospital with A&E", "RH5", "RH5O4"),
+    ("Bridgwater Community Hospital", "TA6 4GU", "Community", "Somerset NHS FT", "Urgent Treatment Centre", "RH5", "RH5K6"),
+    ("Burnham-on-Sea War Memorial Hospital", "TA8 1ED", "Community", "Somerset NHS FT", "", "RH5", "RH5F4"),
+    ("Chard Hospital", "TA20 1NF", "Community", "Somerset NHS FT", "", "RH5", "RH5F2"),
+    ("Crewkerne Hospital", "TA18 8BG", "Community", "Somerset NHS FT", "", "RH5", "RH5F9"),
+    ("Frome Community Hospital", "BA11 2FH", "Community", "Somerset NHS FT", "", "RH5", "RH5G5"),
+    ("Minehead Community Hospital", "TA24 6DF", "Community", "Somerset NHS FT", "", "RH5", "RH5F5"),
+    ("Shepton Mallet Community Hospital", "BA4 4PG", "Community", "Somerset NHS FT", "", "RH5", "RH5F7"),
+    ("South Petherton Hospital", "TA13 5AR", "Community", "Somerset NHS FT", "", "RH5", "RH5G1"),
+    ("Wellington & District Cottage Hospital", "TA21 8QQ", "Community", "Somerset NHS FT", "", "RH5", "RH5F1"),
+    ("West Mendip Community Hospital", "BA6 8JD", "Community", "Somerset NHS FT", "Community urgent care", "RH5", "RH5F8"),
+    ("Williton Hospital", "TA4 4RA", "Community", "Somerset NHS FT", "", "RH5", "RH5F6"),
+    ("Wincanton Community Hospital", "BA9 9DQ", "Community", "Somerset NHS FT", "", "RH5", "RH5G2"),
+    ("Shepton Mallet Treatment Centre", "BA4 4LP", "Treatment centre", "Independent (NHS-funded)", "Planned surgery", "NTPH1", "NTPH1"),
+    ("Nuffield Health Taunton Hospital", "TA2 6AN", "Independent", "Nuffield Health", "", "NT238", "NT238"),
+    ("Trinity Hospital, Taunton", "TA1 3JG", "Independent", "Independent", "", "", "RH5T8"),
+    ("Wellesley Hospital, Wellington", "TA21 9FF", "Independent", "Independent", "", "", "RH5T5"),
+    ("Butleigh Hospital", "BA6 8TF", "Independent", "Independent", "", "", "RH5T9"),
     # Bath and North East Somerset
-    ("Royal United Hospital Bath", "BA1 3NG", "Acute", "Royal United Hospitals Bath NHS FT", "Major hospital with A&E; includes the Royal National Hospital for Rheumatic Diseases", "RD1"),
-    ("Paulton Hospital", "BS39 7SB", "Community", "NHS", "", "RD1"),
-    ("St Martin's Hospital, Bath", "BA2 5RP", "Community", "NHS", "", "RD1"),
-    ("Sulis Hospital Bath", "BA2 8SF", "Independent", "Owned by RUH Bath NHS FT", "Private and NHS planned care", "G3Z1Q"),
-    ("The Bath Clinic", "BA2 7BR", "Independent", "Circle Health Group", "", "NT402"),
+    ("Royal United Hospital Bath", "BA1 3NG", "Acute", "Royal United Hospitals Bath NHS FT", "Major hospital with A&E; includes the Royal National Hospital for Rheumatic Diseases", "RD1", "RD130"),
+    ("Paulton Hospital", "BS39 7SB", "Community", "NHS", "", "RD1", "RD129"),
+    ("St Martin's Hospital, Bath", "BA2 5RP", "Community", "NHS", "", "RD1", "RD132"),
+    ("Sulis Hospital Bath", "BA2 8SF", "Independent", "Owned by RUH Bath NHS FT", "Private and NHS planned care", "G3Z1Q", "G3Z1Q"),
+    ("The Bath Clinic", "BA2 7BR", "Independent", "Circle Health Group", "", "NT402", "NT402"),
     # North Somerset
-    ("Weston General Hospital", "BS23 4TQ", "Acute", "Bristol NHS FT", "A&E (check opening hours)", "RA7"),
-    ("Clevedon Hospital", "BS21 6BS", "Community", "Bristol NHS FT", "Outpatient clinics", "RA7"),
+    ("Weston General Hospital", "BS23 4TQ", "Acute", "Bristol NHS FT", "A&E (check opening hours)", "RA7", "RA7C2"),
+    ("Clevedon Hospital", "BS21 6BS", "Community", "Bristol NHS FT", "Outpatient clinics", "RA7", "L5R7K"),
 ]
 
 
@@ -128,11 +134,11 @@ def gp_practices():
 
 def hospital_raw():
     files = []
-    for code in sorted({c for *_, c in HOSPITALS} & TRUSTS):
+    for code in sorted({h[5] for h in HOSPITALS} & TRUSTS):
         resp = get(f"{ODS}?RelTypeId=RE6&TargetOrgId={code}&RelStatus=active&Limit=1000")
         files.append({"file": save_raw(f"ods_sites_{code}.json", resp),
                       "label": f"ODS: all active sites of trust {code} (hospitals hand-picked from these)"})
-    cols = ["name", "postcode", "kind", "operator", "note", "rtt_provider_code"]
+    cols = ["name", "postcode", "kind", "operator", "note", "trust_or_provider_code", "register_site_code"]
     files.insert(0, {"file": save_raw("hospitals_curated.json", [dict(zip(cols, h)) for h in HOSPITALS]),
                      "label": "Curated hospital list as used on the map (HOSPITALS in build.py)"})
     RAW_FILES["hospitals"] = files
@@ -146,6 +152,10 @@ def month_end(year, month):
 def coverage(src, today):
     """The time span each source's data describes, for the provenance timeline."""
     sid = src["id"]
+    if sid == "estate":
+        day = (src.get("retrieved") or today)[:10]
+        return {"type": "snapshot", "start": day, "end": day, "label": "Register as it stood when fetched",
+                "frequency": "Live register, updated continuously", "evidence": "Retrieval time of the API calls (estate.py)"}
     if sid in ("ods-gp", "postcodes", "hospitals"):
         day = (src.get("retrieved") or today)[:10]
         what = {"ods-gp": "Register as it stood when fetched", "postcodes": "Postcode directory as served when fetched",
@@ -171,17 +181,132 @@ def coverage(src, today):
                 "frequency": "Annual (financial year), published about 6 months after year end",
                 "evidence": "Year column of all four CSVs reads 2025-26; metadata workbook says 'Reporting period - Financial year (2025-26)'; "
                             "publication page says complaints received between 1 April 2025 and 31 March 2026, published 15 Oct 2026"}
+    if sid == "ae" and src.get("period"):
+        d = datetime.datetime.strptime(src["period"], "%B %Y")
+        return {"type": "month", "start": d.date().isoformat(), "end": month_end(d.year, d.month),
+                "label": f"A&E attendances during {src['period']}",
+                "frequency": "Monthly, published on the second Thursday of the following month",
+                "evidence": "Period column of the CSV reads MSitAE-OCTOBER-2026 on every provider row (plus one TOTAL row); "
+                            "file Last-Modified 12 Nov 2026; England 74.0% within 4 hours matches the NHS England board report (Nov 2026)"}
+    if sid == "mhsds":
+        return {"type": "period", "start": "2025-10-01", "end": "2026-09-30",
+                "label": "Mostly September 2026; some measures are rolling 3 months (Jul-Sep 2026) or 12 months (Oct 2025-Sep 2026)",
+                "frequency": "Monthly; 'Performance' (provisional) file about 6 weeks after month end, revised in the next month's 'Final' file",
+                "evidence": "REPORTING_PERIOD_START/END columns: 567,583 rows 01/09/2026-30/09/2026, 159,280 rows 01/07/2026-30/09/2026, "
+                            "88,291 rows 01/10/2025-30/09/2026; STATUS column reads Performance; England MHS107b 9.52% matches the board report"}
     if sid == "ask-rtt":
-        return {"type": "month", "start": "2026-09-01", "end": "2026-09-30",
-                "label": "Same September 2026 RTT extract as the waiting-times source, queried live",
-                "frequency": "Live queries; data changes only when the extract file is replaced",
-                "evidence": "Period column of raw/rtt_full_extract_sep26.zip (every row RTT-September-2026)"}
+        return {"type": "period", "start": "2025-04-01", "end": "2026-10-31",
+                "label": "Whatever the loaded files cover: RTT Sep 2026, A&E Sep and Oct 2026, mental health Oct 2025-Sep 2026 (mostly Sep), complaints FY 2025-26, registers as fetched",
+                "frequency": "Live queries; data changes only when the files are replaced",
+                "evidence": "Period columns of each loaded file (see each source card)"}
     if sid == "basemap":
         return {"type": "live", "label": "Loaded live each time the page opens", "frequency": "Live"}
     return None
 
 
-def update_provenance(places, rtt, comp):
+# ---- field-level provenance for hospitals ---------------------------------------------------------------
+# Every field shown on a hospital card says: which lineage nodes it passed through (path), where its raw value
+# lives (file + how to find the row), and a check the page and the tests re-run against that raw value.
+BINS_18 = [f"Gt {i:02d} To {i + 1:02d} Weeks SUM 1" for i in range(18)]
+BINS_ALL = BINS_18 + [f"Gt {i} To {i + 1} Weeks SUM 1" for i in range(18, 104)] + ["Gt 104 Weeks SUM 1"]
+BINS_52 = BINS_ALL[52:]
+RTT_MATCH = lambda code: {"Provider Org Code": code, "RTT Part Type": "Part_2", "Treatment Function Code": "C_999"}
+AE_ATT = ["A&E attendances Type 1", "A&E attendances Type 2", "A&E attendances Other A&E Department",
+          "A&E attendances Booked Appointments Type 1", "A&E attendances Booked Appointments Type 2", "A&E attendances Booked Appointments Other Department"]
+AE_OVER = ["Attendances over 4hrs Type 1", "Attendances over 4hrs Type 2", "Attendances over 4hrs Other Department",
+           "Attendances over 4hrs Booked Appointments Type 1", "Attendances over 4hrs Booked Appointments Type 2", "Attendances over 4hrs Booked Appointments Other Department"]
+
+
+def hospital_fields(p, estate):
+    code, site = p["trust_code"], p["site_code"]
+    reg = next((x for x in estate.get("sites", []) if x["code"] == site), None)
+    here = [x for x in estate.get("sites", []) if x["postcode"] == p["postcode"] and x["code"] != site]
+    curated = {"file": "raw/hospitals_curated.json", "format": "json", "find": {"name": p["name"]}}
+    F = []
+
+    def f(key, label, value, path, raw=None, check=None, scope="site", via=None):
+        F.append({"key": key, "label": label, "value": value, "path": path, "raw": raw, "check": check, "scope": scope, "via": via})
+
+    hosp = ["rule:build.py:HOSPITALS", "step:build", "obj:Hospital"]
+    f("name", "Name", p["name"], hosp, {**curated, "columns": ["name"]}, {"type": "equals", "column": "name"})
+    f("kind", "Type", p["kind"], hosp, {**curated, "columns": ["kind"]}, {"type": "equals", "column": "kind"})
+    reg_path = ["src:ods-api", "step:estate", "file:raw/estate_ods_records.json", "step:estate", "file:estate.json", "step:build", "obj:Hospital"]
+    if reg:
+        f("register", "Register record", f"{reg['code']} · {reg['name'].title()}", reg_path,
+          {"file": "raw/estate_ods_records.json", "format": "json", "list": "records", "find": {"OrgId": site},
+           "columns": ["OrgId", "Name", "PrimaryRoleDescription", "PostCode", "LastChangeDate"]},
+          {"type": "equals", "column": "OrgId", "expect": site}, via="register site code picked by hand in build.py:HOSPITALS")
+        if reg.get("run_by_code"):
+            closed = (reg.get("run_by_status") or "").startswith("legally")
+            f("run_by", "Run by", f"{(reg['run_by'] or '').title()}" + (f" ({reg['run_by_status']})" if closed else ""),
+              ["src:ods-api", "step:estate", "file:raw/estate_relationships.json", "step:estate", "file:estate.json", "step:build", "obj:Hospital"],
+              {"file": "raw/estate_relationships.json", "format": "json", "list": "sites", "key": site,
+               "columns": ["RE6_target", "target_name", "target_legal_status"]},
+              {"type": "equals", "column": "RE6_target", "expect": reg["run_by_code"]})
+    else:
+        f("register", "Register record", None, reg_path, None, None)
+    geo_raw = {"file": "raw/postcodes.json", "format": "json", "key": p["postcode"]}
+    geo_path = ["src:postcodes", "step:build", "file:raw/postcodes.json", "step:build", "obj:Hospital"]
+    f("postcode", "Postcode", p["postcode"], hosp, {**curated, "columns": ["postcode"]}, {"type": "equals", "column": "postcode"})
+    f("place", "Ward, council", f"{p['town']}, {p['area']}", geo_path, {**geo_raw, "columns": ["admin_ward", "admin_district"]},
+      {"type": "equals", "column": "admin_district", "expect": p["area"]}, via="joined on postcode")
+    f("position", "Map position", f"{p['lat']:.5f}, {p['lon']:.5f}", geo_path, {**geo_raw, "columns": ["latitude", "longitude"]},
+      {"type": "equals", "column": "latitude", "expect": p["lat"]}, via="postcode centre, not the building")
+    f("at_address", "Other register records at this postcode", len(here),
+      ["src:ods-api", "step:estate", "file:estate.json", "step:build", "obj:Hospital"],
+      {"file": "estate.json", "format": "json", "list": "sites", "find": {"postcode": p["postcode"]}, "columns": ["code", "name", "category", "run_by"]},
+      {"type": "count", "expect": len(here) + (1 if reg and reg["postcode"] == p["postcode"] else 0)}, scope="address")
+    trust = f"whole trust {code}" if code in TRUSTS else None
+    via_trust = "trust code from build.py:HOSPITALS" if code else None
+    r = p.get("rtt")
+    rtt_path = ["src:rtt", "file:raw/rtt_full_extract_sep26.zip", "step:rtt", "file:raw/rtt_rows.csv", "step:rtt", "file:rtt.json", "step:build", "obj:Hospital"]
+    if r:
+        raw = {"file": "raw/rtt_rows.csv", "format": "csv", "find": RTT_MATCH(code)}
+        f("rtt_total", f"Waiting list ({r['period']})", r["total"], rtt_path, {**raw, "columns": BINS_ALL}, {"type": "sum", "columns": BINS_ALL, "expect": r["total"]},
+          scope="trust" if trust else "provider", via=via_trust)
+        f("rtt_pct18", "Waiting under 18 weeks", f"{r['pct18']}%", rtt_path, {**raw, "columns": BINS_18},
+          {"type": "ratio_pct", "num": BINS_18, "den": BINS_ALL, "dp": 1, "expect": r["pct18"]}, scope="trust" if trust else "provider", via=via_trust)
+        f("rtt_over52", "Waiting over 52 weeks", r["over52"], rtt_path, {**raw, "columns": BINS_52}, {"type": "sum", "columns": BINS_52, "expect": r["over52"]},
+          scope="trust" if trust else "provider", via=via_trust)
+    a = p.get("ae")
+    if a:
+        f("ae_pct4h", f"A&E within 4 hours ({a['period']})", f"{a['pct4h']}%",
+          ["src:ae", "file:raw/ae/ae_oct26.csv", "step:ae", "file:raw/ae/ae_local_rows.csv", "step:ae", "file:ae.json", "step:build", "obj:Hospital"],
+          {"file": "raw/ae/ae_local_rows.csv", "format": "csv", "find": {"Org Code": code}, "columns": AE_ATT + AE_OVER},
+          {"type": "one_minus_ratio_pct", "num": AE_OVER, "den": AE_ATT, "dp": 1, "expect": a["pct4h"]}, scope="trust", via=via_trust)
+    c = p.get("complaints")
+    if c:
+        site_level = c.get("scope") == "site"
+        file = "raw/complaints_hospital_site_rows.csv" if site_level else "raw/complaints_hospital_org_rows.csv"
+        f("complaints", "Written complaints (2025-26)", c["new"],
+          ["src:complaints", "file:raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip", "step:complaints", "file:" + file,
+           "step:complaints", "file:complaints.json", "step:build", "obj:Hospital"],
+          {"file": file, "format": "csv", "find": {"Site_Code": COMPLAINT_SITES[p["name"]]} if site_level else {"Organisation_Code": code},
+           "columns": ["Complaints_Total_New", "Complaints_Number_Upheld", "Complaints_Number_Partially_Upheld", "Complaints_Number_Not_Upheld"]},
+          {"type": "sum", "columns": ["Complaints_Total_New"], "expect": c["new"]}, scope="site" if site_level else "trust",
+          via="site row picked in build.py:COMPLAINT_SITES" if site_level else via_trust)
+    at = [{"code": x["code"], "name": x["name"], "category": x["category"], "run_by": x.get("run_by"),
+           "closed": (x.get("run_by_status") or "").startswith("legally")} for x in here]
+    return F, reg, at
+
+
+def save_places_table(places):
+    """One flat row per map dot, for the chat server's 'map_places' dataset."""
+    rows = []
+    for p in places:
+        r, c, a = p.get("rtt") or {}, p.get("complaints") or {}, p.get("ae") or {}
+        rows.append({"type": p["type"], "name": p["name"], "code": p.get("code") or p.get("trust_code") or "",
+                     "kind": p.get("kind", "GP practice"), "operator": p.get("operator", ""), "address": p.get("address", ""),
+                     "postcode": p["postcode"], "ward": p["town"], "council_area": p["area"], "lat": p["lat"], "lon": p["lon"],
+                     "rtt_figures_are_trustwide": bool(p.get("trustwide")), "rtt_waiting": r.get("total"), "rtt_pct_within_18w": r.get("pct18"),
+                     "rtt_median_weeks": r.get("median"), "rtt_over_52w": r.get("over52"),
+                     "ae_pct_within_4h_trust": a.get("pct4h"), "ae_attendances_trust": a.get("attendances"),
+                     "complaints_new": c.get("new"), "complaints_upheld": c.get("upheld"), "complaints_partly_upheld": c.get("partly"),
+                     "complaints_not_upheld": c.get("not_upheld"), "complaints_scope": c.get("scope", "practice" if c else None)})
+    (HERE / "places.json").write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
+
+
+def update_provenance(places, rtt, comp, ae=None, estate=None):
     """Refresh the automated fields in provenance.json and log this build."""
     path = HERE / "provenance.json"
     prov = json.loads(path.read_text(encoding="utf-8"))
@@ -208,6 +333,17 @@ def update_provenance(places, rtt, comp):
         elif src["id"] == "rtt":
             src.update(period=meta.get("period"), records=len(meta.get("providers", [])),
                        processed=meta.get("processed"))
+        elif src["id"] == "estate" and estate:
+            em = estate["_meta"]
+            src.update(retrieved=em["fetched"], records=f"{sum(x['tier'] == 'NHS-run' for x in estate['sites']):,} NHS-run sites on the map; {sum(x['tier'] != 'NHS-run' for x in estate['sites']):,} independent records used only inside hospital cards",
+                       raw=[{"file": "raw/estate_ods_records.json", "label": "ODS: search results in the 66 postcode districts with a listed role, before filtering to the three councils"},
+                            {"file": "raw/estate_relationships.json", "label": "ODS: which body runs each site, and whether it still legally exists"},
+                            {"file": "raw/estate_postcodes.json", "label": "postcodes.io: location and council for every postcode found"},
+                            {"file": "raw/estate_outcodes.json", "label": "postcodes.io: the postcode districts searched and the councils each overlaps"}])
+        elif src["id"] == "ae" and ae:
+            am = ae["_meta"]
+            src.update(raw=am["raw"], period=am["period"], processed=am["processed"],
+                       records=f"{sum(p['type'] == 'hospital' and p.get('ae') is not None for p in places)} of {hosp} hospitals (trust-wide figures)")
     for src in prov["sources"]:
         src["coverage"] = coverage(src, now)
     prov["builds"].append({"built": now, "gp_practices": gps, "hospitals": hosp,
@@ -221,7 +357,7 @@ def main():
     places = gp_practices()
     hospital_raw()
     load = lambda f: json.loads((HERE / f).read_text(encoding="utf-8")) if (HERE / f).exists() else {}
-    rtt, comp = load("rtt.json"), load("complaints.json")
+    rtt, comp, ae = load("rtt.json"), load("complaints.json"), load("ae.json")
     for p in places:
         p["complaints"] = comp.get("gp", {}).get(p["code"])
     def hospital_complaints(name, code):
@@ -232,9 +368,9 @@ def main():
             return {**comp["org"][code], "scope": "trust"}
         return None
     places += [{"type": "hospital", "name": n, "postcode": pc, "kind": k, "operator": op, "note": note,
-                "rtt": rtt.get(code), "trustwide": code in TRUSTS,
+                "rtt": rtt.get(code), "trustwide": code in TRUSTS, "ae": ae.get(code), "trust_code": code, "site_code": site,
                 "complaints": hospital_complaints(n, code)}
-               for n, pc, k, op, note, code in HOSPITALS]
+               for n, pc, k, op, note, code, site in HOSPITALS]
     geo = geocode(p["postcode"] for p in places)
     for p in places:
         g = geo.get(p["postcode"])
@@ -247,9 +383,18 @@ def main():
     places = [p for p in places if p["lat"] is not None]
     RAW_FILES["postcodes"] = [{"file": save_raw("postcodes.json", RAW_GEO),
                                "label": "postcodes.io: full lookup result for every postcode used"}]
-    prov = update_provenance(places, rtt, comp)
+    estate = load("estate.json")
+    for p in places:
+        if p["type"] == "hospital":
+            p["fields"], p["register"], p["at_address"] = hospital_fields(p, estate)
+    prov = update_provenance(places, rtt, comp, ae, estate)
+    save_places_table(places)
     html = (HERE / "template.html").read_text(encoding="utf-8")
-    html = html.replace("__DATA__", json.dumps(places)).replace("__PROVENANCE__", json.dumps(prov))
+    import lineage
+    lin = lineage.build()
+    estate_nhs = {**estate, "sites": [x for x in estate.get("sites", []) if x["tier"] == "NHS-run"]}
+    html = (html.replace("__DATA__", json.dumps(places)).replace("__PROVENANCE__", json.dumps(prov))
+            .replace("__ESTATE__", json.dumps(estate_nhs)).replace("__LINEAGE__", json.dumps(lin)))
     (HERE / "index.html").write_text(html, encoding="utf-8")
     for area in sorted({p["area"] for p in places}):
         n = lambda t: sum(p["type"] == t and p["area"] == area for p in places)

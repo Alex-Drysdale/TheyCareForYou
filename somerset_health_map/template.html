@@ -2,10 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Somerset GP practices and hospitals</title>
+<title>Somerset hospitals</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/cytoscape@3.30.2/dist/cytoscape.min.js"></script>
+<script src="https://unpkg.com/dagre@0.8.5/dist/dagre.min.js"></script>
+<script src="https://unpkg.com/cytoscape-dagre@2.5.0/cytoscape-dagre.js"></script>
 <style>
   html, body { height: 100%; margin: 0; }
   body { font-family: system-ui, sans-serif; display: flex; flex-direction: column; }
@@ -63,6 +66,11 @@
   .tl-axis { display: grid; grid-template-columns: 200px 1fr; font-size: 11px; color: #777; height: 18px; }
   .tl-axis .tl-track { border: none; }
   .tl-axis span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+  .panel { max-height: calc(100vh - 90px); overflow: auto; }
+  .estate h2 { font-size: 13px; margin: 10px 0 2px; border-top: 1px solid #ddd; padding-top: 8px; }
+  .estate h3 { font-size: 12px; margin: 6px 0 1px; color: #333; display: flex; align-items: center; gap: 4px; }
+  .estate label { font-size: 12px; margin-left: 14px; }
+  .estate .tierall { font-size: 11px; font-weight: normal; margin-left: auto; color: #1f4e8c; cursor: pointer; }
   .tl-legend { font-size: 12px; color: #555; margin-top: 6px; display: flex; gap: 16px; flex-wrap: wrap; }
   .tl-legend i { display: inline-block; vertical-align: -1px; margin-right: 5px; }
   .src .tl-row { grid-template-columns: 130px 1fr; margin-top: 6px; }
@@ -125,22 +133,61 @@
   .rtt th, .rtt td { padding: 1px 6px 1px 0; text-align: right; }
   .rtt th:first-child, .rtt td:first-child { text-align: left; }
   .muted { color: #777; font-weight: normal; }
+  #card { position: absolute; top: 12px; left: 56px; z-index: 1001; width: 440px; max-height: calc(100% - 24px); overflow: auto;
+          background: #fff; border-radius: 8px; box-shadow: 0 1px 8px rgba(0,0,0,.3); font-size: 13px; }
+  #card[hidden] { display: none; }
+  #card header { display: flex; align-items: start; gap: 8px; padding: 12px 14px 4px; position: sticky; top: 0; background: #fff; }
+  #card h2 { font-size: 16px; margin: 0; flex: 1; }
+  #card header button { border: none; background: none; font-size: 18px; cursor: pointer; line-height: 1; }
+  #card .sub { padding: 0 14px 8px; color: #666; }
+  table.fields { border-collapse: collapse; width: 100%; table-layout: fixed; }
+  table.fields td.v { word-break: break-word; }
+  table.fields td:last-child { width: 62px; text-align: right; padding-right: 10px; }
+  table.fields td { padding: 5px 6px; border-top: 1px solid #eee; vertical-align: top; }
+  table.fields td:first-child { padding-left: 14px; color: #555; width: 38%; }
+  table.fields td.v { font-weight: 600; }
+  table.fields button.from { font: inherit; font-size: 11px; border: 1px solid #c9d3e3; background: #f5f8fc; color: #1f4e8c; border-radius: 4px; cursor: pointer; white-space: nowrap; }
+  .scope { font-size: 10px; font-weight: 600; background: #fff1db; color: #8a5300; border-radius: 8px; padding: 1px 6px; margin-left: 4px; white-space: nowrap; }
+  tr.trace td { background: #fafbfd; padding: 8px 14px 10px; }
+  .chain { display: flex; flex-wrap: wrap; gap: 3px; align-items: center; margin-bottom: 6px; }
+  .chip { font-size: 11px; padding: 1px 6px; border-radius: 4px; color: #fff; white-space: nowrap; }
+  .chip.source { background: #1f4e8c; } .chip.raw { background: #6d6d6d; } .chip.rule { background: #b26a00; }
+  .chip.step { background: #333; } .chip.table { background: #2e7d32; } .chip.object { background: #6a1b9a; } .chip.view { background: #00838f; }
+  .rawrec { overflow-x: auto; max-width: 100%; }
+  .rawrec tr.sum td { font-weight: 700; border-top: 2px solid #999; }
+  .rawrec table { border-collapse: collapse; font-size: 11px; }
+  .rawrec th, .rawrec td { border: 1px solid #e3e3e3; padding: 2px 5px; white-space: nowrap; text-align: left; }
+  .rawrec th { background: #f0f0f0; font-weight: 600; }
+  .ok { color: #2e7d32; font-weight: 600; } .bad { color: #c62828; font-weight: 600; }
+  .linkbtn { font: inherit; font-size: 12px; border: none; background: none; color: #1f4e8c; cursor: pointer; padding: 0; text-decoration: underline; }
+  #card details { padding: 8px 14px 12px; border-top: 1px solid #eee; }
+  #card details li { margin: 2px 0; }
+  .lin { display: flex; height: 62vh; min-height: 420px; border: 1px solid #ddd; border-radius: 8px; margin: 0 0 18px; max-width: 1400px; }
+  #cy { flex: 1; min-width: 0; }
+  #lin-detail { width: 360px; flex: none; border-left: 1px solid #ddd; padding: 12px 14px; overflow: auto; font-size: 13px; }
+  #lin-detail h3 { margin: 0 0 4px; font-size: 15px; }
+  #lin-detail dl { display: grid; grid-template-columns: 90px 1fr; gap: 3px 8px; margin: 8px 0; }
+  #lin-detail dt { color: #666; } #lin-detail dd { margin: 0; word-break: break-word; }
+  #lin-detail pre { white-space: pre-wrap; word-break: break-all; background: #f6f6f6; padding: 6px; font-size: 11px; max-height: 220px; overflow: auto; }
+  .lin-legend { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 6px; }
+  .problems { background: #fdecea; color: #8a1c1c; padding: 6px 10px; border-radius: 6px; margin-bottom: 8px; }
 </style>
 </head>
 <body>
 <nav class="tabs">
   <button data-view="mapview" class="active">Map</button>
   <button data-view="provenance">Data provenance</button>
-  <button data-view="askdata">Ask the RTT data</button>
+  <button data-view="askdata">Ask the data</button>
 </nav>
 <div id="mapview" class="view">
 <div id="map"></div>
 <div class="panel">
-  <h1>Somerset health services</h1>
-  <label><input type="checkbox" id="t-gp" checked> <span class="dot" style="background:#1f77b4"></span>GP practices (<span id="n-gp"></span>)</label>
+  <h1>Somerset hospitals</h1>
   <label><input type="checkbox" id="t-hospital" checked> <span class="dot" style="background:#d62728"></span>Hospitals (<span id="n-hospital"></span>)</label>
-  <small>Somerset, Bath &amp; North East Somerset, and North Somerset. GPs from the NHS organisation register (main sites only); positions are postcode centres. Hospital waits: NHS England RTT statistics, incomplete pathways, published per trust. Complaints: NHS written complaints (KO41a/b). See the Data provenance tab.</small>
+  <label><input type="checkbox" id="t-gp"> <span class="dot" style="background:#1f77b4"></span>GP practices (<span id="n-gp"></span>)</label>
+  <div class="estate" id="estate"></div>
 </div>
+<aside id="card" hidden></aside>
 </div>
 <div id="provenance" class="view" hidden></div>
 <div id="askdata" class="view" hidden>
@@ -149,7 +196,8 @@
       <h3>Dataset</h3>
       <div id="ask-status" class="muted">Connecting…</div>
       <h3>Quick look <span class="muted">(no AI)</span></h3>
-      <label>Column<select id="ask-col"></select></label>
+      <label>Dataset<select id="ask-ds"></select></label>
+      <label style="margin-top:6px">Column<select id="ask-col"></select></label>
       <div class="ask-btns">
         <button data-q="unique_values">Unique values</button>
         <button data-q="value_counts">Most common</button>
@@ -158,17 +206,18 @@
       </div>
       <h3>Try asking</h3>
       <ul id="ask-examples">
-        <li>What columns does this dataset have?</li>
+        <li>Which datasets can you see, and what period does each cover?</li>
         <li>What unique values are in RTT Part Description, and what does each mean?</li>
-        <li>What does the distribution of Total All look like? Is it skewed?</li>
-        <li>Which treatment function has the most people waiting?</li>
         <li>What % of the national waiting list is within 18 weeks, and what's the median wait?</li>
         <li>Compare Royal United Hospitals Bath and Somerset NHS FT waits by specialty.</li>
-        <li>Which providers have the most patients waiting over 52 weeks?</li>
+        <li>Which 10 trusts had the worst A&amp;E 4-hour performance in October 2026? Where do RUH Bath and Somerset FT rank?</li>
+        <li>How many people were in contact with mental health services in Somerset, BSW and BNSSG ICBs in September 2026?</li>
+        <li>Which GP practices on the map had the most written complaints, and how many were upheld?</li>
+        <li>How many active GP practices, pharmacies, dental practices and NHS trusts are on the NHS organisation register?</li>
       </ul>
     </aside>
     <section class="ask-main">
-      <div id="ask-log"><div class="msg bot"><div class="bubble">Ask me anything about the September 2026 RTT extract: columns, unique values, distributions, most common values, or real questions about waits. I answer by running queries on the full file, and each answer shows which queries I ran.</div></div></div>
+      <div id="ask-log"><div class="msg bot"><div class="bubble">Ask me anything about the project's NHS data: the full national waiting-times (RTT) extract, A&amp;E for every provider, the national mental health statistics (MHSDS), the map's GP practices and hospitals, local complaints, and the NHS organisation register's role counts. I answer by running queries on the files, and each answer shows which queries I ran.</div></div></div>
       <form id="ask-form"><textarea id="ask-input" rows="2" placeholder="Ask a question about the data… (Enter to send, Shift+Enter for a new line)"></textarea><button type="submit" id="ask-send">Send</button><button type="button" id="ask-clear" title="Start a new conversation">Clear</button></form>
     </section>
   </div>
@@ -187,13 +236,15 @@
 <script>
 const DATA = __DATA__;
 const PROVENANCE = __PROVENANCE__;
-const map = L.map('map').setView([51.1, -2.95], 9);
+const ESTATE = __ESTATE__;
+const LINEAGE = __LINEAGE__;
+const map = L.map('map', { preferCanvas: true }).setView([51.1, -2.95], 9);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 19, attribution: '&copy; OpenStreetMap contributors'
 }).addTo(map);
 
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const layers = { gp: L.layerGroup().addTo(map), hospital: L.layerGroup().addTo(map) };
+const layers = { gp: L.layerGroup(), hospital: L.layerGroup().addTo(map) };
 const style = {
   gp: { radius: 6, color: '#fff', weight: 1, fillColor: '#1f77b4', fillOpacity: 0.9 },
   hospital: { radius: 9, color: '#fff', weight: 1.5, fillColor: '#d62728', fillOpacity: 0.95 },
@@ -204,9 +255,7 @@ function tip(p) {
     return `<b>${esc(p.name)}</b><br>GP practice &middot; ${esc(p.code)}<br>${esc(p.address)}<br>${esc(p.postcode)}`
       + (p.phone ? `<br>Tel ${esc(p.phone)}` : '') + `<br><i>${esc(p.area)}</i>` + complaintsHtml(p);
   }
-  return `<b>${esc(p.name)}</b><br>${esc(p.kind)} hospital &middot; ${esc(p.operator)}`
-    + (p.note ? `<br>${esc(p.note)}` : '') + `<br>${esc(p.town)}, ${esc(p.postcode)}<br><i>${esc(p.area)}</i>`
-    + rttHtml(p) + complaintsHtml(p);
+  return `<b>${esc(p.name)}</b><br>${esc(p.kind)} &middot; ${esc(p.operator)}`;
 }
 
 function complaintsHtml(p) {
@@ -237,11 +286,22 @@ function rttHtml(p) {
     <table><tr><th>Largest specialties</th><th>Waiting</th><th>&lt;18 wk</th><th>Median wk</th></tr>${rows}</table>
   </div>`;
 }
+function aeHtml(p) {
+  const a = p.ae;
+  if (!a) return '';
+  return `<div class="rtt">
+    <div class="rtt-h">A&amp;E &middot; ${esc(a.period)} &middot; <span class="muted">whole trust: ${esc(a.name)}</span></div>
+    <div class="rtt-big"><span style="color:${colour4(a.pct4h)}">${a.pct4h}%</span> seen within 4 hours <span class="muted">(all A&amp;E types; target 78%)</span></div>
+    Major emergency departments (type 1) only: ${a.pct4h_type1 ?? '–'}% &middot; ${fmt(a.attendances)} attendances &middot; ${fmt(a.waits_12h_dta)} waited 12+ hrs after decision to admit
+  </div>`;
+}
+const colour4 = pct => pct >= 78 ? '#2e7d32' : pct >= 70 ? '#e08a00' : '#c62828';
 const colour = pct => pct >= 75 ? '#2e7d32' : pct >= 65 ? '#e08a00' : '#c62828';
 
 const bounds = [];
 for (const p of DATA) {
-  L.circleMarker([p.lat, p.lon], style[p.type]).bindTooltip(tip(p), { direction: 'top', offset: [0, -6] }).addTo(layers[p.type]);
+  const mk = L.circleMarker([p.lat, p.lon], style[p.type]).bindTooltip(tip(p), { direction: 'top', offset: [0, -6] }).addTo(layers[p.type]);
+  if (p.type === 'hospital') mk.on('click', () => openCard(p));
   bounds.push([p.lat, p.lon]);
 }
 layers.hospital.eachLayer(l => l.bringToFront());
@@ -252,12 +312,122 @@ for (const t of ['gp', 'hospital']) {
   document.getElementById('t-' + t).onchange = e => e.target.checked ? layers[t].addTo(map) : layers[t].remove();
 }
 
+// ---- NHS-run register sites in the area ----
+(function estate() {
+  const COL = '#6a1b9a', groups = {};
+  for (const x of ESTATE.sites || []) {
+    const g = (groups[x.category] ||= { layer: L.layerGroup(), n: 0 });
+    const closed = (x.run_by_status || '').startsWith('legally');
+    L.circleMarker([x.lat, x.lon], { radius: 4, color: '#fff', weight: 0.8, fillColor: COL, fillOpacity: closed ? 0.4 : 0.85 })
+      .bindTooltip(`<b>${esc(x.name)}</b><br>${esc(x.category)} &middot; ${esc(x.code)}`
+        + (x.run_by ? `<br>${esc(x.run_by)}` + (closed ? ` <b style="color:#c62828">(${esc(x.run_by_status)})</b>` : '') : ''), { direction: 'top', offset: [0, -4] })
+      .addTo(g.layer);
+    g.n++;
+  }
+  const cats = Object.entries(groups).sort((a, b) => b[1].n - a[1].n);
+  if (!cats.length) return;
+  const box = document.getElementById('estate');
+  box.innerHTML = `<h2><span class="dot" style="background:${COL}"></span>NHS register sites</h2>`
+    + cats.map(([c, g]) => `<label><input type="checkbox" data-k="${esc(c)}"> ${esc(c)} (${g.n})</label>`).join('');
+  box.querySelectorAll('input[data-k]').forEach(cb => cb.onchange = () => {
+    const g = groups[cb.dataset.k]; cb.checked ? g.layer.addTo(map) : g.layer.remove();
+    layers.hospital.eachLayer(l => l.bringToFront());
+  });
+})();
+
+// ---- hospital card: every field with where it came from ----
+const NODE = Object.fromEntries(LINEAGE.nodes.map(n => [n.id, n]));
+const rawCache = {};
+function loadRaw(file) {
+  return rawCache[file] ||= fetch(file).then(r => { if (!r.ok) throw new Error(r.status + ' ' + file); return file.endsWith('.csv') ? r.text().then(parseCSV) : r.json(); });
+}
+// rows of a raw file that a field points at, as objects
+async function rawRows(raw) {
+  const d = await loadRaw(raw.file);
+  if (raw.format === 'csv') {
+    const objs = d.rows.map(r => Object.fromEntries(d.cols.map((c, i) => [c, r[i]])));
+    return objs.filter(o => Object.entries(raw.find).every(([k, v]) => o[k] === String(v)));
+  }
+  let x = raw.list ? d[raw.list] : d;
+  if (raw.key !== undefined) { const r = x[raw.key]; return r ? [r] : []; }
+  return (Array.isArray(x) ? x : []).filter(o => Object.entries(raw.find || {}).every(([k, v]) => String(o[k]) === String(v)));
+}
+const num = v => Number(String(v ?? '').replace(/,/g, '')) || 0;
+function runCheck(c, rows) {
+  if (!c) return null;
+  const sum = cols => rows.reduce((a, r) => a + cols.reduce((b, k) => b + num(r[k]), 0), 0);
+  const round = (v, dp) => Math.round(v * 10 ** dp) / 10 ** dp;
+  let got;
+  if (c.type === 'equals') got = rows[0] ? rows[0][c.column] : undefined;
+  else if (c.type === 'count') got = rows.length;
+  else if (c.type === 'sum') got = sum(c.columns);
+  else if (c.type === 'ratio_pct') got = round(100 * sum(c.num) / sum(c.den), c.dp);
+  else if (c.type === 'one_minus_ratio_pct') got = round(100 * (1 - sum(c.num) / sum(c.den)), c.dp);
+  const expect = c.expect;
+  const ok = expect === undefined ? got !== undefined : String(got) === String(expect) || Number(got) === Number(expect);
+  return { got, ok };
+}
+function chain(path) {
+  const seen = new Set();
+  return `<div class="chain">${path.filter(id => !seen.has(id) && seen.add(id)).map(id => {
+    const n = NODE[id] || { type: 'raw', label: id };
+    return `<span class="chip ${n.type}" title="${esc(n.type)}">${esc(n.label)}</span>`;
+  }).join('<span class="muted">→</span>')}</div>`;
+}
+async function showTrace(row, f) {
+  const tr = document.createElement('tr'); tr.className = 'trace';
+  tr.innerHTML = `<td colspan="3">${chain(f.path)}${f.via ? `<div class="muted">${esc(f.via)}</div>` : ''}<div class="rawrec">Loading…</div></td>`;
+  row.after(tr);
+  const box = tr.querySelector('.rawrec');
+  if (!f.raw) { box.textContent = 'No raw record.'; return; }
+  try {
+    const rows = await rawRows(f.raw), c = runCheck(f.check, rows);
+    const cols = f.raw.columns || Object.keys(rows[0] || {});
+    const all = Object.keys(rows[0] || {});
+    const idCol = all.find(k => /name/i.test(k) && !cols.includes(k) && !(k in (f.raw.find || {})));
+    const used = cols.length > 6 ? cols.slice(0, 3).concat(['…'], cols.slice(-2)) : cols;
+    const shown = (idCol && rows.length > 1 ? [idCol] : []).concat(used);
+    const summed = f.check && /sum|ratio/.test(f.check.type) && rows.length > 1;
+    const cell = (r, k) => k === '…' ? '…' : esc(typeof r[k] === 'object' ? JSON.stringify(r[k]) : r[k]);
+    const total = k => k === idCol ? 'Total' : k === '…' ? '…' : rows.reduce((a, r) => a + num(r[k]), 0).toLocaleString('en-GB');
+    box.innerHTML = `<div class="muted">${esc(f.raw.file)} · ${rows.length} matching row${rows.length === 1 ? '' : 's'}${cols.length > 6 ? ` · ${cols.length} columns used` : ''}</div>`
+      + `<table><tr>${shown.map(k => `<th>${esc(k)}</th>`).join('')}</tr>${rows.slice(0, 5).map(r => `<tr>${shown.map(k => `<td>${cell(r, k)}</td>`).join('')}</tr>`).join('')}`
+      + (rows.length > 5 ? `<tr><td colspan="${shown.length}" class="muted">+ ${rows.length - 5} more rows</td></tr>` : '')
+      + (summed ? `<tr class="sum">${shown.map(k => `<td>${total(k)}</td>`).join('')}</tr>` : '') + `</table>`
+      + (c ? `<div class="${c.ok ? 'ok' : 'bad'}">${c.ok ? '✓' : '✗'} recomputed from raw: ${esc(c.got)}</div>` : '')
+      + `<button class="linkbtn" data-graph>Show in pipeline graph</button>`
+      + (/\.(csv|json)$/.test(f.raw.file) ? ` · <button class="linkbtn" data-open>Open file</button>` : '');
+    box.querySelector('[data-graph]').onclick = () => showInGraph(f.path);
+    box.querySelector('[data-open]')?.addEventListener('click', () => openRaw(f.raw.file, f.raw.file));
+  } catch (e) { box.innerHTML = `<span class="bad">${esc(e.message)}</span>`; }
+}
+function openCard(p) {
+  const card = document.getElementById('card');
+  const rows = (p.fields || []).map((f, i) => `<tr data-i="${i}"><td>${esc(f.label)}${f.scope === 'trust' ? `<span class="scope" title="${esc(f.via || '')}">trust-wide</span>` : ''}</td>`
+    + `<td class="v">${f.value === null || f.value === undefined ? '<span class="muted">none</span>' : esc(typeof f.value === 'number' ? f.value.toLocaleString('en-GB') : f.value)}</td>`
+    + `<td>${f.path ? '<button class="from">from ▸</button>' : ''}</td></tr>`).join('');
+  const others = (p.at_address || []).map(x => `<li>${esc(x.name)} <span class="muted">${esc(x.category)}${x.run_by ? ' · ' + esc(x.run_by) : ''}${x.closed ? ' · closed body' : ''}</span></li>`).join('');
+  card.innerHTML = `<header><h2>${esc(p.name)}</h2><button title="Close">×</button></header>
+    <div class="sub">${esc(p.kind)} · ${esc(p.operator)}</div>
+    <table class="fields">${rows}</table>
+    ${others ? `<details><summary>${p.at_address.length} other register records at this postcode</summary><ul>${others}</ul></details>` : ''}`;
+  card.hidden = false;
+  card.querySelector('header button').onclick = () => card.hidden = true;
+  card.querySelectorAll('button.from').forEach(b => b.onclick = () => {
+    const tr = b.closest('tr'), next = tr.nextElementSibling;
+    if (next && next.classList.contains('trace')) { next.remove(); b.textContent = 'from ▸'; return; }
+    b.textContent = 'from ▾'; showTrace(tr, p.fields[+tr.dataset.i]);
+  });
+}
+
 // ---- tabs ----
-document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
-  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('active', x === b));
-  document.querySelectorAll('.view').forEach(v => v.hidden = v.id !== b.dataset.view);
-  if (b.dataset.view === 'mapview') map.invalidateSize();
-});
+function showView(id) {
+  document.querySelectorAll('.tabs button').forEach(x => x.classList.toggle('active', x.dataset.view === id));
+  document.querySelectorAll('.view').forEach(v => v.hidden = v.id !== id);
+  if (id === 'mapview') map.invalidateSize();
+  if (id === 'provenance') drawGraph();
+}
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showView(b.dataset.view));
 
 // ---- data provenance ----
 (function renderProvenance() {
@@ -269,21 +439,25 @@ document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
     ['published', 'Published'], ['retrieved', 'Retrieved', when], ['processed', 'Processed', when],
     ['records', 'Records'], ['caveats', 'Caveats', null, 'warn'],
   ];
-  const cards = PROVENANCE.sources.map(s => {
+  window.sourceCard = s => {
     const rows = fields.filter(([k]) => s[k] !== null && s[k] !== undefined && s[k] !== '')
       .map(([k, label, f, cls]) => `<dt>${label}</dt><dd class="${cls || ''}">${f ? f(s[k]) : esc(s[k])}</dd>`).join('');
     const manual = /manual/.test(s.access);
     const cov = s.coverage ? `<dt>Covers</dt><dd><b>${esc(coverageText(s.coverage))}</b>. ${esc(s.coverage.label)}.<br><span class="muted">${esc(s.coverage.frequency)}</span>${s.coverage.evidence ? `<br><span class="muted">Checked against: ${esc(s.coverage.evidence)}</span>` : ''}</dd>` : '';
     const raw = (s.raw || []).length
-      ? `<ul class="rawlist">${s.raw.map(r => `<li><button data-file="${esc(r.file)}" data-label="${esc(r.label)}">View raw data</button>${esc(r.label)} <span class="muted">(${esc(r.file)})</span></li>`).join('')}</ul>`
+      ? `<ul class="rawlist">${s.raw.map(r => /\.(zip|xlsx?)$/i.test(r.file)
+        ? `<li><a href="${esc(r.file)}" download>Download</a> ${esc(r.label)} <span class="muted">(${esc(r.file)}, not viewable in the browser)</span></li>`
+        : `<li><button data-file="${esc(r.file)}" data-label="${esc(r.label)}">View raw data</button>${esc(r.label)} <span class="muted">(${esc(r.file)})</span></li>`).join('')}</ul>`
       : `<p class="muted" style="margin:10px 0 0;font-size:14px">No raw data stored: ${s.access === 'live' ? 'loaded live in the browser' : 'not captured yet'}.</p>`;
     return `<section class="src"><h3>${esc(s.name)}<span class="badge ${manual ? 'manual' : ''}">${esc(s.access)}</span></h3><dl>${cov}${rows}</dl>${s.coverage ? timelineRows([s], true) : ''}${raw}</section>`;
-  }).join('');
+  };
   const builds = PROVENANCE.builds.slice(-10).reverse().map(b =>
     `<tr><td>${when(b.built)}</td><td>${b.gp_practices}</td><td>${b.hospitals}</td><td>${esc(b.rtt_period || '')}</td><td>${esc(b.complaints_year || '')}</td></tr>`).join('');
+  const types = ['source', 'raw', 'rule', 'step', 'table', 'object', 'view'];
+  const names = { source: 'website', raw: 'raw file', rule: 'hand-written rule', step: 'script', table: 'processed table', object: 'map object', view: 'view' };
   document.getElementById('provenance').innerHTML = `
-    <h2>Data provenance</h2>
-    <p class="intro">${esc(PROVENANCE.about)}</p>
+    <div class="lin-legend">${types.map(t => `<span class="chip ${t}">${names[t]}</span>`).join('')}</div>
+    <div class="lin"><div id="cy"></div><aside id="lin-detail"><span class="muted">Click a box.</span></aside></div>
     <div class="timeline"><h3>What period each source covers</h3>${timelineRows(PROVENANCE.sources, false)}
       <div class="tl-legend">
         <span><i style="width:16px;height:10px;background:#1f77b4;border-radius:2px"></i>Period of activity counted</span>
@@ -293,11 +467,84 @@ document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => {
         <span><i style="height:12px;border-left:2px solid #c62828"></i>Today</span>
         <span><i style="width:16px;border-top:3px dotted #aaa"></i>Live</span>
       </div></div>
-    ${cards}
-    <h3>Build history</h3>
-    <table class="builds"><tr><th>Built</th><th>GP practices</th><th>Hospitals</th><th>RTT period</th><th>Complaints year</th></tr>${builds}</table>`;
-  document.querySelectorAll('.rawlist button').forEach(b => b.onclick = () => openRaw(b.dataset.file, b.dataset.label));
+    <details><summary>Build history</summary>
+    <table class="builds"><tr><th>Built</th><th>GP practices</th><th>Hospitals</th><th>RTT period</th><th>Complaints year</th></tr>${builds}</table></details>`;
 })();
+
+// ---- lineage graph ----
+let cy = null;
+const TYPE_STYLE = { source: ['#1f4e8c', 'round-rectangle'], raw: ['#6d6d6d', 'rectangle'], rule: ['#b26a00', 'cut-rectangle'],
+  step: ['#333', 'ellipse'], table: ['#2e7d32', 'rectangle'], object: ['#6a1b9a', 'round-diamond'], view: ['#00838f', 'round-tag'] };
+function drawGraph() {
+  if (cy || typeof cytoscape === 'undefined') return;
+  if (window.cytoscapeDagre) cytoscape.use(window.cytoscapeDagre);
+  cy = cytoscape({
+    container: document.getElementById('cy'),
+    elements: [
+      ...LINEAGE.nodes.map(n => ({ data: { id: n.id, label: n.label, type: n.type } })),
+      ...LINEAGE.edges.map((e, i) => ({ data: { id: 'e' + i, source: e.from, target: e.to, how: e.how } })),
+    ],
+    style: [
+      { selector: 'node', style: { label: 'data(label)', 'font-size': 11, color: '#fff', 'text-valign': 'center', 'text-halign': 'center',
+          'text-wrap': 'wrap', 'text-max-width': 150, padding: 0,
+          width: n => Math.min(160, Math.max(46, 7 * n.data('label').length + 14)), height: n => n.data('label').length * 7 + 14 > 160 ? 40 : 26,
+          'background-color': n => TYPE_STYLE[n.data('type')][0], shape: n => TYPE_STYLE[n.data('type')][1] } },
+      { selector: 'edge', style: { width: 1.2, 'line-color': '#bbb', 'target-arrow-color': '#bbb', 'target-arrow-shape': 'triangle', 'curve-style': 'bezier' } },
+      { selector: 'edge[how = "rule"]', style: { 'line-style': 'dashed', 'line-color': '#d8a656', 'target-arrow-color': '#d8a656' } },
+      { selector: '.faded', style: { opacity: 0.15 } },
+      { selector: 'node.hl', style: { 'border-width': 3, 'border-color': '#ffcc00', opacity: 1 } },
+      { selector: 'edge.hl', style: { 'line-color': '#ffb300', 'target-arrow-color': '#ffb300', width: 2.5, opacity: 1 } },
+      { selector: ':selected', style: { 'border-width': 3, 'border-color': '#ffcc00' } },
+    ],
+    layout: { name: window.cytoscapeDagre ? 'dagre' : 'breadthfirst', rankDir: 'LR', nodeSep: 6, rankSep: 40, directed: true },
+    minZoom: 0.2, maxZoom: 2.5,
+    wheelSensitivity: 0.3,
+  });
+  cy.on('tap', 'node', e => { highlight([e.target.id()]); nodeDetail(e.target.id()); });
+  cy.on('tap', e => { if (e.target === cy) { cy.elements().removeClass('faded hl'); } });
+  if (LINEAGE.problems.length) document.getElementById('lin-detail').innerHTML = `<div class="problems">${LINEAGE.problems.map(esc).join('<br>')}</div>`;
+}
+function highlight(ids) {
+  cy.elements().removeClass('hl').addClass('faded');
+  let nodes = cy.collection();
+  ids.forEach(id => { const n = cy.getElementById(id); if (n.length) nodes = nodes.union(n); });
+  const path = ids.length > 1
+    ? nodes.union(nodes.edgesWith(nodes))
+    : nodes.union(nodes.predecessors()).union(nodes.successors());
+  path.removeClass('faded').addClass('hl');
+}
+function showInGraph(path) {
+  showView('provenance');
+  setTimeout(() => { highlight(path); nodeDetail(path[0]); cy.fit(cy.$('.hl'), 60); }, 50);
+}
+function nodeDetail(id) {
+  const n = NODE[id], el = document.getElementById('lin-detail');
+  if (!n) return;
+  const kb = b => b === undefined ? '' : b > 1e6 ? (b / 1e6).toFixed(1) + ' MB' : (b / 1e3).toFixed(0) + ' KB';
+  const ins = LINEAGE.edges.filter(e => e.to === id).map(e => NODE[e.from]?.label), outs = LINEAGE.edges.filter(e => e.from === id).map(e => NODE[e.to]?.label);
+  const dl = rows => `<dl>${rows.filter(r => r[1] !== undefined && r[1] !== null && r[1] !== '').map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`;
+  let h = `<h3>${esc(n.label)}</h3><span class="chip ${n.type}">${esc(n.type)}</span>`;
+  if (n.type === 'source') {
+    const card = PROVENANCE.sources.find(s => s.id === n.card);
+    h += dl([['URL', `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.url)}</a>`]]) + (card ? sourceCard(card) : '');
+  } else if (n.type === 'raw' || n.type === 'table') {
+    h += dl([['Path', esc(n.path)], ['Size', kb(n.bytes)], ['Rows', n.rows?.toLocaleString('en-GB')], ['Columns', n.columns], ['Modified', esc(n.modified)],
+             ['Hash', `<code>${esc(n.sha256)}</code>`], ['Made by', esc(ins.join(', '))], ['Read by', esc(outs.join(', '))]]);
+    if (n.contains) h += dl([['Contains', n.contains.map(c => `${esc(c.name)} (${kb(c.bytes)})`).join('<br>')]]);
+    h += /\.(csv|json)$/.test(n.path) ? `<button class="linkbtn" id="ln-open">Open file</button>` : `<a href="${esc(n.path)}" download>Download</a>`;
+  } else if (n.type === 'rule') {
+    h += dl([['Where', `${esc(n.script)} line ${n.line}`], ['Entries', n.entries], ['Used by', esc(outs.join(', '))]]) + (n.preview ? `<pre>${esc(n.preview)}</pre>` : '');
+  } else if (n.type === 'step') {
+    h += `<p>${esc(n.does)}</p>` + dl([['Code', `${esc(n.script)} line ${n.line}`], ['Reads', esc(ins.join(', '))], ['Writes', esc(outs.join(', '))]]);
+  } else {
+    const count = n.label === 'Hospital' ? DATA.filter(p => p.type === 'hospital').length : n.label === 'GP practice' ? DATA.filter(p => p.type === 'gp').length
+      : n.label === 'NHS site' ? (ESTATE.sites || []).length : undefined;
+    h += dl([['Count', count], ['Made by', esc(ins.join(', '))]]);
+  }
+  el.innerHTML = (LINEAGE.problems.length ? `<div class="problems">${LINEAGE.problems.map(esc).join('<br>')}</div>` : '') + h;
+  el.querySelector('#ln-open')?.addEventListener('click', () => openRaw(n.path, n.path));
+  el.querySelectorAll('.rawlist button').forEach(b => b.onclick = () => openRaw(b.dataset.file, b.dataset.label));
+}
 
 // ---- coverage timeline ----
 function coverageText(c) {
@@ -340,7 +587,7 @@ function timelineRows(sources, compact) {
   return rows + axis;
 }
 
-// ---- ask the RTT data ----
+// ---- ask the data ----
 (function askData() {
   const $ = id => document.getElementById(id);
   const log = $('ask-log'), input = $('ask-input'), send = $('ask-send');
@@ -395,13 +642,21 @@ function timelineRows(sources, compact) {
     if (loaded) return; loaded = true;
     try {
       const st = await fetch('/api/status').then(r => { if (!r.ok) throw new Error(); return r.json(); });
-      $('ask-status').innerHTML = `${esc(st.file)}<br>${fmt(st.rows)} rows × ${st.columns} columns · ${esc(st.period)}<br>AI: <b>${esc(st.model)}</b> via OpenRouter · `
+      $('ask-status').innerHTML = `${st.datasets.length} datasets loaded:<br>` + st.datasets.map(d =>
+        `<span title="${esc(d.title)} · ${esc(d.file)}"><b>${esc(d.dataset)}</b> <span class="muted">${fmt(d.rows)} rows · ${esc(d.period)}</span></span>`).join('<br>')
+        + `<br>AI: <b>${esc(st.model)}</b> via OpenRouter · `
         + (st.key_present ? '<span style="color:#2e7d32">key found</span>' : '<span style="color:#c62828">no key yet: the chat won\'t work, but Quick look does</span>');
-      const cols = await post('/api/tool', { name: 'list_columns', args: {} });
-      $('ask-col').innerHTML = cols.columns.map(c => `<option>${esc(c.column)}</option>`).join('');
+      $('ask-ds').innerHTML = st.datasets.map(d => `<option value="${esc(d.dataset)}"${d.dataset === st.default ? ' selected' : ''}>${esc(d.dataset)}: ${esc(d.title)}</option>`).join('');
+      $('ask-ds').onchange = loadCols;
+      await loadCols();
     } catch (e) {
       $('ask-status').innerHTML = '<span style="color:#c62828">Chat server not running. Start it with <code>python chat_server.py</code> and open http://127.0.0.1:8765/</span>';
     }
+  }
+
+  async function loadCols() {
+    const cols = await post('/api/tool', { name: 'list_columns', args: { dataset: $('ask-ds').value } });
+    $('ask-col').innerHTML = cols.columns.map(c => `<option>${esc(c.column)}</option>`).join('');
   }
 
   async function ask(q) {
@@ -422,9 +677,9 @@ function timelineRows(sources, compact) {
   }
 
   async function quick(tool) {
-    const col = $('ask-col').value, args = tool === 'list_columns' ? {} : { column: col };
+    const col = $('ask-col').value, ds = $('ask-ds').value, args = tool === 'list_columns' ? { dataset: ds } : { column: col, dataset: ds };
     const label = { unique_values: 'Unique values of', value_counts: 'Most common values of', describe_column: 'Distribution of', list_columns: 'All columns' }[tool];
-    add('user', esc(tool === 'list_columns' ? label : `${label} “${col}”`));
+    add('user', esc(tool === 'list_columns' ? `${label} of ${ds}` : `${label} “${col}” in ${ds}`));
     try {
       const r = await post('/api/tool', { name: tool, args });
       let h = '';

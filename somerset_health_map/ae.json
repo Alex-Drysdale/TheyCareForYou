@@ -1,0 +1,57 @@
+{
+ "RA7": {
+  "name": "BRISTOL NHS FOUNDATION TRUST",
+  "attendances": 30811,
+  "pct4h": 68.9,
+  "type1": 28068,
+  "pct4h_type1": 67.2,
+  "waits_12h_dta": 561,
+  "emergency_admissions": 13269,
+  "period": "October 2026"
+ },
+ "RD1": {
+  "name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+  "attendances": 9980,
+  "pct4h": 57.7,
+  "type1": 9980,
+  "pct4h_type1": 57.7,
+  "waits_12h_dta": 245,
+  "emergency_admissions": 5090,
+  "period": "October 2026"
+ },
+ "RH5": {
+  "name": "SOMERSET NHS FOUNDATION TRUST",
+  "attendances": 21948,
+  "pct4h": 71.8,
+  "type1": 12530,
+  "pct4h_type1": 52.5,
+  "waits_12h_dta": 74,
+  "emergency_admissions": 5008,
+  "period": "October 2026"
+ },
+ "_meta": {
+  "period": "October 2026",
+  "period_code": "MSitAE-OCTOBER-2026",
+  "source_file": "ae_oct26.csv",
+  "england": {
+   "name": "TOTAL",
+   "attendances": 2500999,
+   "pct4h": 74.0,
+   "type1": 1548280,
+   "pct4h_type1": 60.1,
+   "waits_12h_dta": 57840,
+   "emergency_admissions": 556247
+  },
+  "processed": "2026-12-06T18:28:12",
+  "raw": [
+   {
+    "file": "raw/ae/ae_local_rows.csv",
+    "label": "A&E October 2026: rows for RA7, RD1, RH5 plus the England TOTAL row, unchanged"
+   },
+   {
+    "file": "raw/ae/ae_oct26.csv",
+    "label": "A&E October 2026: full national CSV as downloaded"
+   }
+  ]
+ }
+}

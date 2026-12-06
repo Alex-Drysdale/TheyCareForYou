@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 .env
+somerset_health_map/tests/e2e/screenshots/
+.pytest_cache/

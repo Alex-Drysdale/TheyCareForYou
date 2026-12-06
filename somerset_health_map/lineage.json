@@ -1,0 +1,906 @@
+{
+ "generated": "2026-12-06T19:23:25",
+ "nodes": [
+  {
+   "id": "src:ods-api",
+   "type": "source",
+   "label": "NHS organisation register (ODS)",
+   "url": "https://directory.spineservices.nhs.uk/ORD/2-0-0/organisations",
+   "card": "estate"
+  },
+  {
+   "id": "src:postcodes",
+   "type": "source",
+   "label": "postcodes.io",
+   "url": "https://api.postcodes.io/",
+   "card": "postcodes"
+  },
+  {
+   "id": "src:rtt",
+   "type": "source",
+   "label": "NHS England RTT waiting times",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/",
+   "card": "rtt"
+  },
+  {
+   "id": "src:ae",
+   "type": "source",
+   "label": "NHS England A&E attendances",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2026-27/",
+   "card": "ae"
+  },
+  {
+   "id": "src:complaints",
+   "type": "source",
+   "label": "NHS written complaints (KO41a/b)",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/data-on-written-complaints-in-the-nhs/2025-26",
+   "card": "complaints"
+  },
+  {
+   "id": "src:mhsds",
+   "type": "source",
+   "label": "NHS mental health statistics (MHSDS)",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics",
+   "card": "mhsds"
+  },
+  {
+   "id": "file:raw/rtt_full_extract_sep26.zip",
+   "type": "raw",
+   "label": "rtt_full_extract_sep26.zip",
+   "path": "raw/rtt_full_extract_sep26.zip",
+   "exists": true,
+   "bytes": 3541796,
+   "modified": "2026-12-05T19:43:01",
+   "sha256": "17f4acc729bd",
+   "contains": [
+    {
+     "name": "20260930-RTT-September-2026-full-extract.csv",
+     "bytes": 83437874
+    }
+   ]
+  },
+  {
+   "id": "file:raw/ae/ae_oct26.csv",
+   "type": "raw",
+   "label": "ae_oct26.csv",
+   "path": "raw/ae/ae_oct26.csv",
+   "exists": true,
+   "bytes": 28245,
+   "modified": "2026-12-06T18:25:58",
+   "sha256": "9ca5df7770c8",
+   "rows": 192,
+   "columns": 22
+  },
+  {
+   "id": "file:raw/ae/ae_sep26.csv",
+   "type": "raw",
+   "label": "ae_sep26.csv",
+   "path": "raw/ae/ae_sep26.csv",
+   "exists": true,
+   "bytes": 28797,
+   "modified": "2026-12-06T18:27:16",
+   "sha256": "05c1863cba42",
+   "rows": 192,
+   "columns": 22
+  },
+  {
+   "id": "file:raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip",
+   "type": "raw",
+   "label": "Data on Written Complaints in the NHS 2025-26 CSV.zip",
+   "path": "raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip",
+   "exists": true,
+   "bytes": 510289,
+   "modified": "2026-12-06T19:09:38",
+   "sha256": "2bace98d6cfd",
+   "contains": [
+    {
+     "name": "Data on Written Complaints in the NHS 2025-26 - Meta data.xlsx",
+     "bytes": 41206
+    },
+    {
+     "name": "Data on Written Complaints in the NHS 2025-26 Primary Care KO41b - Practice Level.csv",
+     "bytes": 2486518
+    },
+    {
+     "name": "Data on Written Complaints in the NHS 2025-26 Primary Care KO41b - Sub ICB Level.csv",
+     "bytes": 75717
+    },
+    {
+     "name": "Data on Written Complaints in the NHS 2025-26 Secondary Care KO41a - Org Level.csv",
+     "bytes": 90953
+    },
+    {
+     "name": "Data on Written Complaints in the NHS 2025-26 Secondary Care KO41a - Site Level.csv",
+     "bytes": 890130
+    }
+   ]
+  },
+  {
+   "id": "file:raw/mh/mhsds_sep26_performance.zip",
+   "type": "raw",
+   "label": "mhsds_sep26_performance.zip",
+   "path": "raw/mh/mhsds_sep26_performance.zip",
+   "exists": true,
+   "bytes": 4404324,
+   "modified": "2026-12-06T18:28:12",
+   "sha256": "c474e302f6d6",
+   "contains": [
+    {
+     "name": "MHSDS Data_SepPerf_2026/MHSDS Data_SepPerf_2026.csv",
+     "bytes": 177134711
+    }
+   ]
+  },
+  {
+   "id": "file:raw/mh/mhsds-combined-metadata-11112026.xlsx",
+   "type": "raw",
+   "label": "mhsds-combined-metadata-11112026.xlsx",
+   "path": "raw/mh/mhsds-combined-metadata-11112026.xlsx",
+   "exists": true,
+   "bytes": 258892,
+   "modified": "2026-12-06T18:28:12",
+   "sha256": "2c28da30f040"
+  },
+  {
+   "id": "step:estate",
+   "type": "step",
+   "label": "estate.py",
+   "does": "Search the register by postcode district, locate, keep the three councils, categorise",
+   "script": "estate.py",
+   "line": 39
+  },
+  {
+   "id": "file:raw/estate_outcodes.json",
+   "type": "raw",
+   "label": "estate_outcodes.json",
+   "path": "raw/estate_outcodes.json",
+   "exists": true,
+   "bytes": 2956,
+   "modified": "2026-12-06T19:11:24",
+   "sha256": "4162f679ff12",
+   "rows": 66
+  },
+  {
+   "id": "rule:estate.py:CATEGORIES",
+   "type": "rule",
+   "label": "estate.py:CATEGORIES",
+   "script": "estate.py",
+   "variable": "CATEGORIES",
+   "line": 26,
+   "entries": 8,
+   "preview": "[[\"RO197\", \"NHS-run\", \"NHS trust (headquarters)\"], [\"RO317\", \"NHS-run\", \"Community diagnostic centre\"], [\"RO320\", \"NHS-run\", \"Elective surgical hub\"], [\"RO198\", \"NHS-run\", \"NHS trust site\"], [\"RO261\", \"NHS-run\", \"ICB / NHS strategic body\"], [\"RO176\", \"Independent\", \"Independent healthcare site\"], [\"RO172\", \"Independent\", \"Independent healthcare provider\"], [\"RO29\", \"Independent\", \"Treatment centre\"]]"
+  },
+  {
+   "id": "rule:estate.py:COUNCILS",
+   "type": "rule",
+   "label": "estate.py:COUNCILS",
+   "script": "estate.py",
+   "variable": "COUNCILS",
+   "line": 23,
+   "entries": 3,
+   "preview": "[\"Bath and North East Somerset\", \"North Somerset\", \"Somerset\"]"
+  },
+  {
+   "id": "file:raw/estate_ods_records.json",
+   "type": "raw",
+   "label": "estate_ods_records.json",
+   "path": "raw/estate_ods_records.json",
+   "exists": true,
+   "bytes": 587225,
+   "modified": "2026-12-06T19:11:55",
+   "sha256": "8d4184ff4039",
+   "rows": 1477
+  },
+  {
+   "id": "file:raw/estate_relationships.json",
+   "type": "raw",
+   "label": "estate_relationships.json",
+   "path": "raw/estate_relationships.json",
+   "exists": true,
+   "bytes": 127459,
+   "modified": "2026-12-06T19:11:55",
+   "sha256": "5d9a2ef2e852",
+   "rows": 907
+  },
+  {
+   "id": "file:raw/estate_postcodes.json",
+   "type": "raw",
+   "label": "estate_postcodes.json",
+   "path": "raw/estate_postcodes.json",
+   "exists": true,
+   "bytes": 1445575,
+   "modified": "2026-12-06T19:11:55",
+   "sha256": "41a4ce696031",
+   "rows": 585
+  },
+  {
+   "id": "file:estate.json",
+   "type": "table",
+   "label": "estate.json",
+   "path": "estate.json",
+   "exists": true,
+   "bytes": 494001,
+   "modified": "2026-12-06T19:11:55",
+   "sha256": "a43cccdeada9",
+   "rows": 1009
+  },
+  {
+   "id": "step:outcodes",
+   "type": "step",
+   "label": "estate.py --outcodes",
+   "does": "Find the postcode districts that overlap the three councils",
+   "script": "estate.py",
+   "line": 42
+  },
+  {
+   "id": "rule:estate.py:OUTCODE_CANDIDATES",
+   "type": "rule",
+   "label": "estate.py:OUTCODE_CANDIDATES",
+   "script": "estate.py",
+   "variable": "OUTCODE_CANDIDATES",
+   "line": 44,
+   "preview": "[f'TA{i}' for i in range(1, 25)] + [f'BA{i}' for i in range(1, 23)] + [f'BS{i}' for i in range(1, 50)] + ['DT9', 'DT10', 'EX13', 'EX14', 'EX15', 'EX16', 'SP8', 'GL12']"
+  },
+  {
+   "id": "step:rtt",
+   "type": "step",
+   "label": "rtt.py",
+   "does": "Keep the local providers' rows; sum waiting-list week bins per provider and specialty",
+   "script": "rtt.py",
+   "line": 19
+  },
+  {
+   "id": "rule:rtt.py:PROVIDERS",
+   "type": "rule",
+   "label": "rtt.py:PROVIDERS",
+   "script": "rtt.py",
+   "variable": "PROVIDERS",
+   "line": 21,
+   "entries": 8,
+   "preview": "[\"G3Z1Q\", \"NFH\", \"NT238\", \"NT402\", \"NTPH1\", \"RA7\", \"RD1\", \"RH5\"]"
+  },
+  {
+   "id": "file:raw/rtt_rows.csv",
+   "type": "raw",
+   "label": "rtt_rows.csv",
+   "path": "raw/rtt_rows.csv",
+   "exists": true,
+   "bytes": 2098245,
+   "modified": "2026-12-05T19:10:10",
+   "sha256": "c7ce13ee5a1d",
+   "rows": 4369,
+   "columns": 121
+  },
+  {
+   "id": "file:rtt.json",
+   "type": "table",
+   "label": "rtt.json",
+   "path": "rtt.json",
+   "exists": true,
+   "bytes": 13154,
+   "modified": "2026-12-05T19:10:10",
+   "sha256": "2884a84f8340",
+   "rows": 9
+  },
+  {
+   "id": "step:ae",
+   "type": "step",
+   "label": "ae.py",
+   "does": "Keep the local trusts' rows; % within 4 hours across all A&E types",
+   "script": "ae.py",
+   "line": 20
+  },
+  {
+   "id": "rule:ae.py:TRUSTS",
+   "type": "rule",
+   "label": "ae.py:TRUSTS",
+   "script": "ae.py",
+   "variable": "TRUSTS",
+   "line": 22,
+   "entries": 3,
+   "preview": "[\"RA7\", \"RD1\", \"RH5\"]"
+  },
+  {
+   "id": "file:raw/ae/ae_local_rows.csv",
+   "type": "raw",
+   "label": "ae_local_rows.csv",
+   "path": "raw/ae/ae_local_rows.csv",
+   "exists": true,
+   "bytes": 1328,
+   "modified": "2026-12-06T18:28:12",
+   "sha256": "65ef91af2b08",
+   "rows": 4,
+   "columns": 22
+  },
+  {
+   "id": "file:ae.json",
+   "type": "table",
+   "label": "ae.json",
+   "path": "ae.json",
+   "exists": true,
+   "bytes": 1356,
+   "modified": "2026-12-06T18:28:12",
+   "sha256": "7cad256d942f",
+   "rows": 4
+  },
+  {
+   "id": "step:complaints",
+   "type": "step",
+   "label": "complaints.py",
+   "does": "Keep local GP, hospital-site and trust rows; count outcomes",
+   "script": "complaints.py",
+   "line": 20
+  },
+  {
+   "id": "rule:complaints.py:SUB_ICBS",
+   "type": "rule",
+   "label": "complaints.py:SUB_ICBS",
+   "script": "complaints.py",
+   "variable": "SUB_ICBS",
+   "line": 23,
+   "entries": 3,
+   "preview": "[\"11X\", \"15C\", \"92G\"]"
+  },
+  {
+   "id": "rule:complaints.py:TRUSTS",
+   "type": "rule",
+   "label": "complaints.py:TRUSTS",
+   "script": "complaints.py",
+   "variable": "TRUSTS",
+   "line": 24,
+   "entries": 3,
+   "preview": "[\"RA7\", \"RD1\", \"RH5\"]"
+  },
+  {
+   "id": "file:raw/complaints_gp_rows.csv",
+   "type": "raw",
+   "label": "complaints_gp_rows.csv",
+   "path": "raw/complaints_gp_rows.csv",
+   "exists": true,
+   "bytes": 38749,
+   "modified": "2026-12-06T19:12:07",
+   "sha256": "040658cc5881",
+   "rows": 204,
+   "columns": 18
+  },
+  {
+   "id": "file:raw/complaints_hospital_site_rows.csv",
+   "type": "raw",
+   "label": "complaints_hospital_site_rows.csv",
+   "path": "raw/complaints_hospital_site_rows.csv",
+   "exists": true,
+   "bytes": 5888,
+   "modified": "2026-12-06T19:12:07",
+   "sha256": "f96bad3a020b",
+   "rows": 10,
+   "columns": 88
+  },
+  {
+   "id": "file:raw/complaints_hospital_org_rows.csv",
+   "type": "raw",
+   "label": "complaints_hospital_org_rows.csv",
+   "path": "raw/complaints_hospital_org_rows.csv",
+   "exists": true,
+   "bytes": 3211,
+   "modified": "2026-12-06T19:12:07",
+   "sha256": "fd671e1a120a",
+   "rows": 3,
+   "columns": 86
+  },
+  {
+   "id": "file:complaints.json",
+   "type": "table",
+   "label": "complaints.json",
+   "path": "complaints.json",
+   "exists": true,
+   "bytes": 28948,
+   "modified": "2026-12-06T19:12:07",
+   "sha256": "b5e695a84f22",
+   "rows": 4
+  },
+  {
+   "id": "step:mh",
+   "type": "step",
+   "label": "mh.py",
+   "does": "Keep the local-area rows of the national mental health file",
+   "script": "mh.py",
+   "line": 18
+  },
+  {
+   "id": "rule:mh.py:LOCAL",
+   "type": "rule",
+   "label": "mh.py:LOCAL",
+   "script": "mh.py",
+   "variable": "LOCAL",
+   "line": 20,
+   "entries": 18,
+   "preview": "{\"England\": \"England\", \"QSL\": \"NHS Somerset ICB\", \"QOX\": \"NHS BSW ICB\", \"QUY\": \"NHS BNSSG ICB\", \"11X\": \"Somerset sub-ICB\", \"92G\": \"BSW sub-ICB (BaNES, Swindon, Wiltshire)\", \"15C\": \"BNSSG sub-ICB\", \"E06000066\": \"Somerset council\", \"E06000022\": \"Bath and North East Somerset council\", \"E06000024\": \"North Somerset council\", \"RH5\": \"Somerset NHS FT\", \"RVN\": \"Avon and Wiltshire Mental Health Partnership NHS Trust\", \"8K009\": \"Mind in Somerset\", \"8K232\": \"2BU Somerset\", \"8K659\": \"Off the Record BaNES\", \"GAJ01\": \"Young Somerset\", \"O9P1R\": \"Bath Mind\", \"V0C7Y\": \"Barnardo's Somerset Phoenix Project\"}"
+  },
+  {
+   "id": "file:raw/mh/mhsds_local_rows.csv",
+   "type": "raw",
+   "label": "mhsds_local_rows.csv",
+   "path": "raw/mh/mhsds_local_rows.csv",
+   "exists": true,
+   "bytes": 4826351,
+   "modified": "2026-12-06T18:28:44",
+   "sha256": "8632f6f7a1c2",
+   "rows": 20691,
+   "columns": 11
+  },
+  {
+   "id": "step:build",
+   "type": "step",
+   "label": "build.py",
+   "does": "Join everything onto hospitals and GP practices; write the map page",
+   "script": "build.py",
+   "line": 40
+  },
+  {
+   "id": "file:provenance.json",
+   "type": "table",
+   "label": "provenance.json",
+   "path": "provenance.json",
+   "exists": true,
+   "bytes": 22069,
+   "modified": "2026-12-06T19:23:24",
+   "sha256": "ce24ea431dd9",
+   "rows": 3
+  },
+  {
+   "id": "rule:build.py:HOSPITALS",
+   "type": "rule",
+   "label": "build.py:HOSPITALS",
+   "script": "build.py",
+   "variable": "HOSPITALS",
+   "line": 46,
+   "entries": 26,
+   "preview": "[[\"Musgrove Park Hospital\", \"TA1 5DA\", \"Acute\", \"Somerset NHS FT\", \"Major hospital with A&E\", \"RH5\", \"RH5A8\"], [\"Yeovil District Hospital\", \"BA21 4AT\", \"Acute\", \"Somerset NHS FT\", \"Major hospital with A&E\", \"RH5\", \"RH5O4\"], [\"Bridgwater Community Hospital\", \"TA6 4GU\", \"Community\", \"Somerset NHS FT\", \"Urgent Treatment Centre\", \"RH5\", \"RH5K6\"], [\"Burnham-on-Sea War Memorial Hospital\", \"TA8 1ED\", \"Community\", \"Somerset NHS FT\", \"\", \"RH5\", \"RH5F4\"], [\"Chard Hospital\", \"TA20 1NF\", \"Community\", \"Somerset NHS FT\", \"\", \"RH5\", \"RH5F2\"], [\"Crewkerne Hospital\", \"TA18 8BG\", \"Community\", \"Somerset NHS FT\","
+  },
+  {
+   "id": "rule:build.py:AREAS",
+   "type": "rule",
+   "label": "build.py:AREAS",
+   "script": "build.py",
+   "variable": "AREAS",
+   "line": 28,
+   "entries": 3,
+   "preview": "{\"11X\": [\"Somerset\"], \"92G\": [\"Bath and North East Somerset\"], \"15C\": [\"North Somerset\"]}"
+  },
+  {
+   "id": "rule:build.py:COMPLAINT_SITES",
+   "type": "rule",
+   "label": "build.py:COMPLAINT_SITES",
+   "script": "build.py",
+   "variable": "COMPLAINT_SITES",
+   "line": 38,
+   "entries": 1,
+   "preview": "{\"Weston General Hospital\": \"RA7C2\"}"
+  },
+  {
+   "id": "rule:build.py:TRUSTS",
+   "type": "rule",
+   "label": "build.py:TRUSTS",
+   "script": "build.py",
+   "variable": "TRUSTS",
+   "line": 35,
+   "entries": 3,
+   "preview": "[\"RA7\", \"RD1\", \"RH5\"]"
+  },
+  {
+   "id": "file:raw/postcodes.json",
+   "type": "raw",
+   "label": "postcodes.json",
+   "path": "raw/postcodes.json",
+   "exists": true,
+   "bytes": 782154,
+   "modified": "2026-12-06T19:23:24",
+   "sha256": "f83217aa3e6f",
+   "rows": 326
+  },
+  {
+   "id": "file:raw/hospitals_curated.json",
+   "type": "raw",
+   "label": "hospitals_curated.json",
+   "path": "raw/hospitals_curated.json",
+   "exists": true,
+   "bytes": 5912,
+   "modified": "2026-12-06T19:23:24",
+   "sha256": "9fff92334893",
+   "rows": 26
+  },
+  {
+   "id": "file:raw/ods_gp_records.json",
+   "type": "raw",
+   "label": "ods_gp_records.json",
+   "path": "raw/ods_gp_records.json",
+   "exists": true,
+   "bytes": 614887,
+   "modified": "2026-12-06T19:23:23",
+   "sha256": "df2f81942eaf",
+   "rows": 164
+  },
+  {
+   "id": "obj:Hospital",
+   "type": "object",
+   "label": "Hospital"
+  },
+  {
+   "id": "obj:GP practice",
+   "type": "object",
+   "label": "GP practice"
+  },
+  {
+   "id": "obj:NHS site",
+   "type": "object",
+   "label": "NHS site"
+  },
+  {
+   "id": "file:places.json",
+   "type": "table",
+   "label": "places.json",
+   "path": "places.json",
+   "exists": true,
+   "bytes": 81479,
+   "modified": "2026-12-06T19:23:24",
+   "sha256": "10b046983f34",
+   "rows": 120
+  },
+  {
+   "id": "file:index.html",
+   "type": "table",
+   "label": "index.html",
+   "path": "index.html",
+   "exists": true,
+   "bytes": 965154,
+   "modified": "2026-12-06T19:21:53",
+   "sha256": "2785cac5dcdb"
+  },
+  {
+   "id": "step:chat",
+   "type": "step",
+   "label": "chat_server.py",
+   "does": "Load the tables for the Ask the data tab; the AI queries them with read-only tools",
+   "script": "chat_server.py",
+   "line": 40
+  },
+  {
+   "id": "view:Ask the data",
+   "type": "view",
+   "label": "Ask the data"
+  }
+ ],
+ "edges": [
+  {
+   "from": "src:rtt",
+   "to": "file:raw/rtt_full_extract_sep26.zip",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:ae",
+   "to": "file:raw/ae/ae_oct26.csv",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:ae",
+   "to": "file:raw/ae/ae_sep26.csv",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:complaints",
+   "to": "file:raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:mhsds",
+   "to": "file:raw/mh/mhsds_sep26_performance.zip",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:mhsds",
+   "to": "file:raw/mh/mhsds-combined-metadata-11112026.xlsx",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:ods-api",
+   "to": "step:estate",
+   "how": "read"
+  },
+  {
+   "from": "src:postcodes",
+   "to": "step:estate",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/estate_outcodes.json",
+   "to": "step:estate",
+   "how": "read"
+  },
+  {
+   "from": "rule:estate.py:CATEGORIES",
+   "to": "step:estate",
+   "how": "rule"
+  },
+  {
+   "from": "rule:estate.py:COUNCILS",
+   "to": "step:estate",
+   "how": "rule"
+  },
+  {
+   "from": "step:estate",
+   "to": "file:raw/estate_ods_records.json",
+   "how": "wrote"
+  },
+  {
+   "from": "step:estate",
+   "to": "file:raw/estate_relationships.json",
+   "how": "wrote"
+  },
+  {
+   "from": "step:estate",
+   "to": "file:raw/estate_postcodes.json",
+   "how": "wrote"
+  },
+  {
+   "from": "step:estate",
+   "to": "file:estate.json",
+   "how": "wrote"
+  },
+  {
+   "from": "src:postcodes",
+   "to": "step:outcodes",
+   "how": "read"
+  },
+  {
+   "from": "rule:estate.py:COUNCILS",
+   "to": "step:outcodes",
+   "how": "rule"
+  },
+  {
+   "from": "rule:estate.py:OUTCODE_CANDIDATES",
+   "to": "step:outcodes",
+   "how": "rule"
+  },
+  {
+   "from": "step:outcodes",
+   "to": "file:raw/estate_outcodes.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/rtt_full_extract_sep26.zip",
+   "to": "step:rtt",
+   "how": "read"
+  },
+  {
+   "from": "rule:rtt.py:PROVIDERS",
+   "to": "step:rtt",
+   "how": "rule"
+  },
+  {
+   "from": "step:rtt",
+   "to": "file:raw/rtt_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:rtt",
+   "to": "file:rtt.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/ae/ae_oct26.csv",
+   "to": "step:ae",
+   "how": "read"
+  },
+  {
+   "from": "rule:ae.py:TRUSTS",
+   "to": "step:ae",
+   "how": "rule"
+  },
+  {
+   "from": "step:ae",
+   "to": "file:raw/ae/ae_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:ae",
+   "to": "file:ae.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip",
+   "to": "step:complaints",
+   "how": "read"
+  },
+  {
+   "from": "rule:complaints.py:SUB_ICBS",
+   "to": "step:complaints",
+   "how": "rule"
+  },
+  {
+   "from": "rule:complaints.py:TRUSTS",
+   "to": "step:complaints",
+   "how": "rule"
+  },
+  {
+   "from": "step:complaints",
+   "to": "file:raw/complaints_gp_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:complaints",
+   "to": "file:raw/complaints_hospital_site_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:complaints",
+   "to": "file:raw/complaints_hospital_org_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:complaints",
+   "to": "file:complaints.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/mh/mhsds_sep26_performance.zip",
+   "to": "step:mh",
+   "how": "read"
+  },
+  {
+   "from": "rule:mh.py:LOCAL",
+   "to": "step:mh",
+   "how": "rule"
+  },
+  {
+   "from": "step:mh",
+   "to": "file:raw/mh/mhsds_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "src:ods-api",
+   "to": "step:build",
+   "how": "read"
+  },
+  {
+   "from": "src:postcodes",
+   "to": "step:build",
+   "how": "read"
+  },
+  {
+   "from": "file:estate.json",
+   "to": "step:build",
+   "how": "read"
+  },
+  {
+   "from": "file:rtt.json",
+   "to": "step:build",
+   "how": "read"
+  },
+  {
+   "from": "file:ae.json",
+   "to": "step:build",
+   "how": "read"
+  },
+  {
+   "from": "file:complaints.json",
+   "to": "step:build",
+   "how": "read"
+  },
+  {
+   "from": "file:provenance.json",
+   "to": "step:build",
+   "how": "read"
+  },
+  {
+   "from": "rule:build.py:HOSPITALS",
+   "to": "step:build",
+   "how": "rule"
+  },
+  {
+   "from": "rule:build.py:AREAS",
+   "to": "step:build",
+   "how": "rule"
+  },
+  {
+   "from": "rule:build.py:COMPLAINT_SITES",
+   "to": "step:build",
+   "how": "rule"
+  },
+  {
+   "from": "rule:build.py:TRUSTS",
+   "to": "step:build",
+   "how": "rule"
+  },
+  {
+   "from": "step:build",
+   "to": "file:raw/postcodes.json",
+   "how": "wrote"
+  },
+  {
+   "from": "step:build",
+   "to": "file:raw/hospitals_curated.json",
+   "how": "wrote"
+  },
+  {
+   "from": "step:build",
+   "to": "file:raw/ods_gp_records.json",
+   "how": "wrote"
+  },
+  {
+   "from": "step:build",
+   "to": "obj:Hospital",
+   "how": "wrote"
+  },
+  {
+   "from": "step:build",
+   "to": "obj:GP practice",
+   "how": "wrote"
+  },
+  {
+   "from": "step:build",
+   "to": "obj:NHS site",
+   "how": "wrote"
+  },
+  {
+   "from": "step:build",
+   "to": "file:places.json",
+   "how": "wrote"
+  },
+  {
+   "from": "step:build",
+   "to": "file:index.html",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/rtt_full_extract_sep26.zip",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/ae/ae_sep26.csv",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/ae/ae_oct26.csv",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/mh/mhsds_sep26_performance.zip",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:places.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:estate.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/complaints_gp_rows.csv",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/complaints_hospital_site_rows.csv",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/complaints_hospital_org_rows.csv",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "step:chat",
+   "to": "view:Ask the data",
+   "how": "wrote"
+  }
+ ],
+ "problems": []
+}

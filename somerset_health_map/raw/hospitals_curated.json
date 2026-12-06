@@ -5,7 +5,8 @@
   "kind": "Acute",
   "operator": "Somerset NHS FT",
   "note": "Major hospital with A&E",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5A8"
  },
  {
   "name": "Yeovil District Hospital",
@@ -13,7 +14,8 @@
   "kind": "Acute",
   "operator": "Somerset NHS FT",
   "note": "Major hospital with A&E",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5O4"
  },
  {
   "name": "Bridgwater Community Hospital",
@@ -21,7 +23,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "Urgent Treatment Centre",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5K6"
  },
  {
   "name": "Burnham-on-Sea War Memorial Hospital",
@@ -29,7 +32,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5F4"
  },
  {
   "name": "Chard Hospital",
@@ -37,7 +41,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5F2"
  },
  {
   "name": "Crewkerne Hospital",
@@ -45,7 +50,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5F9"
  },
  {
   "name": "Frome Community Hospital",
@@ -53,7 +59,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5G5"
  },
  {
   "name": "Minehead Community Hospital",
@@ -61,7 +68,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5F5"
  },
  {
   "name": "Shepton Mallet Community Hospital",
@@ -69,7 +77,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5F7"
  },
  {
   "name": "South Petherton Hospital",
@@ -77,7 +86,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5G1"
  },
  {
   "name": "Wellington & District Cottage Hospital",
@@ -85,7 +95,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5F1"
  },
  {
   "name": "West Mendip Community Hospital",
@@ -93,7 +104,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "Community urgent care",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5F8"
  },
  {
   "name": "Williton Hospital",
@@ -101,7 +113,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5F6"
  },
  {
   "name": "Wincanton Community Hospital",
@@ -109,7 +122,8 @@
   "kind": "Community",
   "operator": "Somerset NHS FT",
   "note": "",
-  "rtt_provider_code": "RH5"
+  "trust_or_provider_code": "RH5",
+  "register_site_code": "RH5G2"
  },
  {
   "name": "Shepton Mallet Treatment Centre",
@@ -117,7 +131,8 @@
   "kind": "Treatment centre",
   "operator": "Independent (NHS-funded)",
   "note": "Planned surgery",
-  "rtt_provider_code": "NTPH1"
+  "trust_or_provider_code": "NTPH1",
+  "register_site_code": "NTPH1"
  },
  {
   "name": "Nuffield Health Taunton Hospital",
@@ -125,7 +140,8 @@
   "kind": "Independent",
   "operator": "Nuffield Health",
   "note": "",
-  "rtt_provider_code": "NT238"
+  "trust_or_provider_code": "NT238",
+  "register_site_code": "NT238"
  },
  {
   "name": "Trinity Hospital, Taunton",
@@ -133,7 +149,8 @@
   "kind": "Independent",
   "operator": "Independent",
   "note": "",
-  "rtt_provider_code": ""
+  "trust_or_provider_code": "",
+  "register_site_code": "RH5T8"
  },
  {
   "name": "Wellesley Hospital, Wellington",
@@ -141,7 +158,8 @@
   "kind": "Independent",
   "operator": "Independent",
   "note": "",
-  "rtt_provider_code": ""
+  "trust_or_provider_code": "",
+  "register_site_code": "RH5T5"
  },
  {
   "name": "Butleigh Hospital",
@@ -149,7 +167,8 @@
   "kind": "Independent",
   "operator": "Independent",
   "note": "",
-  "rtt_provider_code": ""
+  "trust_or_provider_code": "",
+  "register_site_code": "RH5T9"
  },
  {
   "name": "Royal United Hospital Bath",
@@ -157,7 +176,8 @@
   "kind": "Acute",
   "operator": "Royal United Hospitals Bath NHS FT",
   "note": "Major hospital with A&E; includes the Royal National Hospital for Rheumatic Diseases",
-  "rtt_provider_code": "RD1"
+  "trust_or_provider_code": "RD1",
+  "register_site_code": "RD130"
  },
  {
   "name": "Paulton Hospital",
@@ -165,7 +185,8 @@
   "kind": "Community",
   "operator": "NHS",
   "note": "",
-  "rtt_provider_code": "RD1"
+  "trust_or_provider_code": "RD1",
+  "register_site_code": "RD129"
  },
  {
   "name": "St Martin's Hospital, Bath",
@@ -173,7 +194,8 @@
   "kind": "Community",
   "operator": "NHS",
   "note": "",
-  "rtt_provider_code": "RD1"
+  "trust_or_provider_code": "RD1",
+  "register_site_code": "RD132"
  },
  {
   "name": "Sulis Hospital Bath",
@@ -181,7 +203,8 @@
   "kind": "Independent",
   "operator": "Owned by RUH Bath NHS FT",
   "note": "Private and NHS planned care",
-  "rtt_provider_code": "G3Z1Q"
+  "trust_or_provider_code": "G3Z1Q",
+  "register_site_code": "G3Z1Q"
  },
  {
   "name": "The Bath Clinic",
@@ -189,7 +212,8 @@
   "kind": "Independent",
   "operator": "Circle Health Group",
   "note": "",
-  "rtt_provider_code": "NT402"
+  "trust_or_provider_code": "NT402",
+  "register_site_code": "NT402"
  },
  {
   "name": "Weston General Hospital",
@@ -197,7 +221,8 @@
   "kind": "Acute",
   "operator": "Bristol NHS FT",
   "note": "A&E (check opening hours)",
-  "rtt_provider_code": "RA7"
+  "trust_or_provider_code": "RA7",
+  "register_site_code": "RA7C2"
  },
  {
   "name": "Clevedon Hospital",
@@ -205,6 +230,7 @@
   "kind": "Community",
   "operator": "Bristol NHS FT",
   "note": "Outpatient clinics",
-  "rtt_provider_code": "RA7"
+  "trust_or_provider_code": "RA7",
+  "register_site_code": "L5R7K"
  }
 ]

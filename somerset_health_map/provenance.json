@@ -11,7 +11,7 @@
    "method": "Organisations commissioned (relationship RE4) by sub-ICB locations 11X (Somerset), 92G (Bath, Swindon & Wiltshire) and 15C (Bristol, North Somerset & South Gloucestershire), kept if they hold an active GP Practice role (RO76) and their postcode is in Somerset, Bath and North East Somerset or North Somerset councils.",
    "caveats": "Main site per practice only; branch surgeries are not listed separately.",
    "access": "automated",
-   "retrieved": "2026-12-05T19:46:33",
+   "retrieved": "2026-12-06T19:23:24",
    "records": 94,
    "raw": [
     {
@@ -33,8 +33,8 @@
    ],
    "coverage": {
     "type": "snapshot",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
+    "start": "2026-12-06",
+    "end": "2026-12-06",
     "label": "Register as it stood when fetched",
     "frequency": "Live register, updated continuously",
     "evidence": "Retrieval time of the API calls in this build"
@@ -77,6 +77,45 @@
     "label": "List curated by hand on this date",
     "frequency": "Manual",
     "evidence": "Date the list was put together in this project"
+   }
+  },
+  {
+   "id": "estate",
+   "name": "NHS register sites in the area",
+   "publisher": "NHS England, Organisation Data Service (ODS), ORD API",
+   "url": "https://directory.spineservices.nhs.uk/ORD/2-0-0/organisations?PostCode=TA1&Status=Active",
+   "licence": "Open Government Licence v3.0",
+   "used_for": "Purple 'NHS register sites' layers; each hospital's register record, who runs it, and the other records at its postcode",
+   "method": "estate.py: every active ODS record in the 66 postcode districts overlapping the three councils, plus searches for community diagnostic centres, elective surgical hubs and treatment centres (non-primary roles). Located with postcodes.io and kept inside the three councils. Categorised by role (estate.py CATEGORIES). Who runs a site comes from its active RE6 relationship; that body's legal end date shows whether it still exists.",
+   "caveats": "The register lists organisations and sites, not services: an NHS trust site can be a hospital, a clinic or an office. One hospital building has many records (Musgrove Park has 44 at its postcode). 157 sites are still attached to trusts that have legally closed. Positions are postcode centres.",
+   "access": "automated",
+   "retrieved": "2026-12-06T19:11:55",
+   "records": "673 NHS-run sites on the map; 336 independent records used only inside hospital cards",
+   "raw": [
+    {
+     "file": "raw/estate_ods_records.json",
+     "label": "ODS: search results in the 66 postcode districts with a listed role, before filtering to the three councils"
+    },
+    {
+     "file": "raw/estate_relationships.json",
+     "label": "ODS: which body runs each site, and whether it still legally exists"
+    },
+    {
+     "file": "raw/estate_postcodes.json",
+     "label": "postcodes.io: location and council for every postcode found"
+    },
+    {
+     "file": "raw/estate_outcodes.json",
+     "label": "postcodes.io: the postcode districts searched and the councils each overlaps"
+    }
+   ],
+   "coverage": {
+    "type": "snapshot",
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "label": "Register as it stood when fetched",
+    "frequency": "Live register, updated continuously",
+    "evidence": "Retrieval time of the API calls (estate.py)"
    }
   },
   {
@@ -139,7 +178,7 @@
      "label": "KO41a 2025-26: trust rows for RA7, RD1, RH5, unchanged"
     }
    ],
-   "processed": "2026-12-05T19:17:22",
+   "processed": "2026-12-06T19:12:07",
    "coverage": {
     "type": "period",
     "start": "2025-04-01",
@@ -147,6 +186,79 @@
     "label": "Complaints received in financial year 2025-26",
     "frequency": "Annual (financial year), published about 6 months after year end",
     "evidence": "Year column of all four CSVs reads 2025-26; metadata workbook says 'Reporting period - Financial year (2025-26)'; publication page says complaints received between 1 April 2025 and 31 March 2026, published 15 Oct 2026"
+   }
+  },
+  {
+   "id": "ae",
+   "name": "A&E attendances and 4-hour waits",
+   "publisher": "NHS England, A&E Attendances and Emergency Admissions (monthly situation reports)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/October-2026-CSV-WD35qg.csv",
+   "landing_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2026-27/",
+   "licence": "Open Government Licence v3.0",
+   "used_for": "A&E section of hospital hover boxes; the 'ae' dataset in the Ask the data tab (September and October 2026)",
+   "method": "ae.py: % within 4 hours = 1 - attendances over 4 hours / all attendances, all department types including booked appointments (NHS England's headline definition). Also shown: type 1 (major emergency department) only, and patients waiting 12+ hours from decision to admit.",
+   "caveats": "Published per trust, not per hospital, so every site of a trust shows the same figure, including community hospitals with no A&E. Somerset NHS FT's all-types figure includes its minor injury units and urgent treatment centres, which is why it is much higher than its type 1 figure. Independent hospitals do not report. Map shows October 2026 while RTT is September 2026.",
+   "access": "manual download, automated processing",
+   "published": "2026-11-12",
+   "retrieved": "2026-12-06",
+   "raw": [
+    {
+     "file": "raw/ae/ae_local_rows.csv",
+     "label": "A&E October 2026: rows for RA7, RD1, RH5 plus the England TOTAL row, unchanged"
+    },
+    {
+     "file": "raw/ae/ae_oct26.csv",
+     "label": "A&E October 2026: full national CSV as downloaded"
+    }
+   ],
+   "period": "October 2026",
+   "processed": "2026-12-06T18:28:12",
+   "records": "19 of 26 hospitals (trust-wide figures)",
+   "coverage": {
+    "type": "month",
+    "start": "2026-10-01",
+    "end": "2026-10-31",
+    "label": "A&E attendances during October 2026",
+    "frequency": "Monthly, published on the second Thursday of the following month",
+    "evidence": "Period column of the CSV reads MSitAE-OCTOBER-2026 on every provider row (plus one TOTAL row); file Last-Modified 12 Nov 2026; England 74.0% within 4 hours matches the NHS England board report (Nov 2026)"
+   }
+  },
+  {
+   "id": "mhsds",
+   "name": "Mental health services (MHSDS)",
+   "publisher": "NHS England (formerly NHS Digital), Mental Health Services Monthly Statistics, Performance September 2026",
+   "url": "https://files.digital.nhs.uk/6B/328D2A/MHSDS%20Data_SepPerf_2026.zip",
+   "landing_page": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics",
+   "licence": "Open Government Licence v3.0",
+   "used_for": "The 'mhsds' dataset in the Ask the data tab (whole national file). Not drawn on the map: the main local mental health trust, Avon and Wiltshire MH Partnership (RVN), has no sites on the map yet.",
+   "method": "Whole file loaded unchanged (815,154 rows, 405 measures, 110 breakdowns). Long format: one row per breakdown x organisation x measure. mh.py saves the local rows (England, the three ICBs, sub-ICBs and councils, Somerset NHS FT, AWP and local voluntary providers) for the raw viewer.",
+   "caveats": "Provisional ('Performance') figures, revised a month later. Small counts are suppressed ('*') and counts are rounded to the nearest 5. Values for different measures or breakdowns must never be added together. Some measures cover 3 or 12 months, not one. Definitions in raw/mh/mhsds-combined-metadata-11112026.xlsx.",
+   "access": "manual download, automated processing",
+   "published": "2026-11-12",
+   "retrieved": "2026-12-05",
+   "period": "September 2026",
+   "records": "815,154 rows nationally; 20,691 local",
+   "raw": [
+    {
+     "file": "raw/mh/mhsds_local_rows.csv",
+     "label": "MHSDS Sep 2026: local-area rows, unchanged"
+    },
+    {
+     "file": "raw/mh/mhsds_sep26_performance.zip",
+     "label": "MHSDS Sep 2026 performance file as downloaded (177 MB CSV inside)"
+    },
+    {
+     "file": "raw/mh/mhsds-combined-metadata-11112026.xlsx",
+     "label": "MHSDS measure definitions (metadata workbook)"
+    }
+   ],
+   "coverage": {
+    "type": "period",
+    "start": "2025-10-01",
+    "end": "2026-09-30",
+    "label": "Mostly September 2026; some measures are rolling 3 months (Jul-Sep 2026) or 12 months (Oct 2025-Sep 2026)",
+    "frequency": "Monthly; 'Performance' (provisional) file about 6 weeks after month end, revised in the next month's 'Final' file",
+    "evidence": "REPORTING_PERIOD_START/END columns: 567,583 rows 01/09/2026-30/09/2026, 159,280 rows 01/07/2026-30/09/2026, 88,291 rows 01/10/2025-30/09/2026; STATUS column reads Performance; England MHS107b 9.52% matches the board report"
    }
   },
   {
@@ -159,7 +271,7 @@
    "method": "Bulk postcode lookup, 100 per request.",
    "caveats": "Dots sit at the postcode centre, not the exact building.",
    "access": "automated",
-   "retrieved": "2026-12-05T19:46:33",
+   "retrieved": "2026-12-06T19:23:24",
    "records": 117,
    "raw": [
     {
@@ -169,8 +281,8 @@
    ],
    "coverage": {
     "type": "snapshot",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
+    "start": "2026-12-06",
+    "end": "2026-12-06",
     "label": "Postcode directory as served when fetched",
     "frequency": "Follows the ONS Postcode Directory, released quarterly",
     "evidence": "Retrieval time only: postcodes.io does not say which ONS Postcode Directory release it serves (not verified)"
@@ -196,23 +308,23 @@
   },
   {
    "id": "ask-rtt",
-   "name": "Ask the RTT data (AI chat)",
-   "publisher": "Answers generated by an AI model (default deepseek/deepseek-v4-pro) through OpenRouter, using read-only queries on the NHS England RTT full extract",
+   "name": "Ask the data (AI chat)",
+   "publisher": "Answers generated by an AI model (default deepseek/deepseek-v4-pro) through OpenRouter, using read-only queries on the datasets below",
    "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
    "licence": "Underlying data: Open Government Licence v3.0. AI answers are not an official statistic.",
-   "used_for": "The 'Ask the RTT data' tab",
-   "method": "chat_server.py loads raw/rtt_full_extract_sep26.zip (the whole national September 2026 extract, 183,346 rows x 121 columns) with pandas. The AI can only call fixed read-only tools (list columns, unique values, value counts, describe, preview rows, group and aggregate, wait distribution); every answer lists the queries it ran. Quick look buttons run the same tools directly with no AI.",
-   "caveats": "AI answers can be wrong: check the listed queries, or use Quick look. Your questions and the small query results (public data) are sent to OpenRouter and the model provider; the raw file is not. Needs the OpenRouter key and the local chat server.",
+   "used_for": "The 'Ask the data' tab",
+   "method": "chat_server.py loads, with pandas: the full national RTT extract (Sep 2026, 183,346 rows); A&E for every provider (Sep and Oct 2026); the full national MHSDS mental health file (Sep 2026, 815,154 rows); the map's places table (every GP practice and hospital with its figures); the three local complaints tables; and the count of active organisations for every ODS role (from nhs_estate/). The AI can only call fixed read-only tools (list datasets, list columns, unique values, value counts, describe, preview rows, group and aggregate, RTT wait distribution, A&E 4-hour performance); every answer lists the queries it ran. Quick look buttons run the same tools directly with no AI.",
+   "caveats": "AI answers can be wrong: check the listed queries, or use Quick look. Your questions and the small query results (public data) are sent to OpenRouter and the model provider; the raw files are not. Needs the OpenRouter key and the local chat server.",
    "access": "live (local server + OpenRouter)",
    "retrieved": null,
    "records": null,
    "coverage": {
-    "type": "month",
-    "start": "2026-09-01",
-    "end": "2026-09-30",
-    "label": "Same September 2026 RTT extract as the waiting-times source, queried live",
-    "frequency": "Live queries; data changes only when the extract file is replaced",
-    "evidence": "Period column of raw/rtt_full_extract_sep26.zip (every row RTT-September-2026)"
+    "type": "period",
+    "start": "2025-04-01",
+    "end": "2026-10-31",
+    "label": "Whatever the loaded files cover: RTT Sep 2026, A&E Sep and Oct 2026, mental health Oct 2025-Sep 2026 (mostly Sep), complaints FY 2025-26, registers as fetched",
+    "frequency": "Live queries; data changes only when the files are replaced",
+    "evidence": "Period columns of each loaded file (see each source card)"
    }
   }
  ],
@@ -266,6 +378,62 @@
   },
   {
    "built": "2026-12-05T19:46:33",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-06T18:31:35",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-06T18:32:05",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-06T18:33:14",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-06T18:33:34",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-06T18:47:25",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-06T19:16:09",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-06T19:21:52",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-06T19:23:24",
    "gp_practices": 94,
    "hospitals": 26,
    "rtt_period": "September 2026",

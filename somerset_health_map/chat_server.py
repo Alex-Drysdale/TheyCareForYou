@@ -1,11 +1,11 @@
-"""Local web server for the map, plus an "Ask the data" chatbot over the full RTT extract.
+"""Local web server for the map, plus an "Ask the data" chatbot over the project's NHS datasets (RTT, A&E, MHSDS, places, complaints, ODS roles).
 
 Serves this folder (index.html, raw/, ...) and two JSON endpoints:
   POST /api/tool  {"name": ..., "args": {...}}           run one data tool directly (no LLM)
   POST /api/chat  {"messages": [{"role", "content"}...]} chat with an LLM that calls the data tools
 
 The LLM is reached through OpenRouter (OpenAI-compatible chat completions API). The model never sees
-the raw file; it calls the read-only tools below, which run pandas on the local copy and return
+the raw files; it calls the read-only tools below, which run pandas on the local copy and return
 small JSON results. Only those results and your questions are sent to OpenRouter.
 
 Key: OPENROUTER_API_KEY environment variable, or the file .secrets/openrouter_key (git-ignored).
@@ -31,22 +31,45 @@ DATA_ZIP = HERE / "raw" / "rtt_full_extract_sep26.zip"
 PORT = int(os.environ.get("PORT", "8765"))
 MODEL = os.environ.get("CHAT_MODEL", "deepseek/deepseek-v4-pro")
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
-MAX_TOOL_ROUNDS = 10
+MAX_TOOL_ROUNDS = 16
 MAX_ROWS_OUT = 200
 
 # ---------------------------------------------------------------- data
 
-print("Loading RTT extract...", flush=True)
-_t = time.time()
-with zipfile.ZipFile(DATA_ZIP) as _z:
-    CSV_NAME = next(n for n in _z.namelist() if n.endswith(".csv"))
-    DF = pd.read_csv(_z.open(CSV_NAME), low_memory=False)
-WEEK_COLS = [c for c in DF.columns if c.startswith("Gt ") and c.endswith("SUM 1")]
-print(f"Loaded {len(DF):,} rows x {len(DF.columns)} columns in {time.time() - _t:.1f}s", flush=True)
+ROOT = HERE.parent
+STEP = {"id": "chat", "label": "chat_server.py", "does": "Load the tables for the Ask the data tab; the AI queries them with read-only tools",
+        "inputs": ["raw/rtt_full_extract_sep26.zip", "raw/ae/ae_sep26.csv", "raw/ae/ae_oct26.csv", "raw/mh/mhsds_sep26_performance.zip",
+                   "places.json", "estate.json", "raw/complaints_gp_rows.csv", "raw/complaints_hospital_site_rows.csv", "raw/complaints_hospital_org_rows.csv"],
+        "outputs": ["view:Ask the data"]}
+DATASETS = {}  # id -> {"df", "title", "file", "period", "notes", "default_columns"}
 
-DATASET_NOTES = f"""Dataset: NHS England Consultant-led Referral to Treatment (RTT) waiting times, full CSV extract, {DF['Period'].iloc[0]}.
-File: {CSV_NAME} ({len(DF):,} rows, {len(DF.columns)} columns). Source: https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/
+
+def _load(ds_id, title, file, period, notes, loader, default_columns=None):
+    t = time.time()
+    try:
+        df = loader()
+    except FileNotFoundError as e:
+        print(f"  {ds_id}: skipped ({e})", flush=True)
+        return
+    DATASETS[ds_id] = {"df": df, "title": title, "file": file, "period": period, "notes": notes,
+                       "default_columns": default_columns}
+    print(f"  {ds_id}: {len(df):,} rows x {len(df.columns)} columns ({time.time() - t:.1f}s)", flush=True)
+
+
+def _zip_csv(path, **kw):
+    with zipfile.ZipFile(path) as z:
+        name = next(n for n in z.namelist() if n.endswith(".csv"))
+        return name, pd.read_csv(z.open(name), **kw)
+
+
+print("Loading datasets...", flush=True)
+CSV_NAME, _rtt = _zip_csv(DATA_ZIP, low_memory=False)
+WEEK_COLS = [c for c in _rtt.columns if c.startswith("Gt ") and c.endswith("SUM 1")]
+_load("rtt", "Referral to treatment (RTT) waiting times, full national extract", CSV_NAME, str(_rtt["Period"].iloc[0]),
+      f"""NHS England Consultant-led Referral to Treatment (RTT) waiting times, full CSV extract, {_rtt['Period'].iloc[0]}. England only.
+Source: https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/
 Each row = one provider (hospital trust or independent provider) x commissioner (sub-ICB / ICB) x RTT part x treatment function.
+Providers are whole trusts, not hospital sites. GP practices do not appear (they refer patients; the clock starts when the referral is received).
 RTT Part Type: Part_2 = incomplete pathways (people still waiting at month end, the headline waiting list);
 Part_2A = incomplete pathways with a decision to admit; Part_1A = completed admitted pathways; Part_1B = completed non-admitted pathways;
 Part_3 = new RTT periods (clock starts) in the month.
@@ -55,7 +78,92 @@ The {len(WEEK_COLS)} columns 'Gt 00 To 01 Weeks SUM 1' ... 'Gt 104 Weeks SUM 1' 
 Use 'Total All' as the patient count for every part: it always equals the week bins plus unknown clock starts.
 'Total' and 'Patients with unknown clock start date' are only filled for completed pathways (Part_1A, Part_1B) and are blank (NaN)
 for Part_2, Part_2A and Part_3, so summing 'Total' gives 0 for the waiting list. Part_3 has no week bins at all, only 'Total All'.
-Within 18 weeks = sum of the first 18 week bins (Gt 00 To 01 ... Gt 17 To 18). Over 52 weeks = bins from 'Gt 52 To 53' upward."""
+Commissioner Org Code NONC = non-English commissioners; NHS England's published England total excludes them.
+Within 18 weeks = sum of the first 18 week bins. Over 52 weeks = bins from 'Gt 52 To 53' upward.
+RTT covers consultant-led elective care, including cancer patients on consultant-led pathways; obstetrics (maternity) is excluded.""",
+      lambda: _rtt, default_columns=list(_rtt.columns[:13]) + ["Total All"])
+del _rtt
+
+
+def _ae():
+    frames = []
+    for f in sorted((HERE / "raw" / "ae").glob("ae_*26.csv")):
+        d = pd.read_csv(f)
+        frames.append(d[d["Org Code"] != "TOTAL"])
+    d = pd.concat(frames, ignore_index=True)
+    d.insert(1, "Month", d["Period"].str.replace("MSitAE-", "").str.title())
+    return d
+
+
+_load("ae", "A&E attendances and emergency admissions, every provider", "raw/ae/ae_sep26.csv + ae_oct26.csv", "September and October 2026",
+      """NHS England monthly A&E Attendances and Emergency Admissions, one row per provider per month (September and October 2026). England only.
+Source: https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/
+Providers are trusts (not individual hospitals) plus some GP practices, walk-in centres and urgent treatment centres that run 'Other' (type 3) departments.
+The publisher's England TOTAL row has been removed, so summing a column over one Month gives the England total. Filter on Month before summing.
+Department types: Type 1 = major consultant-led 24-hour emergency department; Type 2 = single-specialty (e.g. eye hospital);
+'Other A&E Department' = type 3 (urgent treatment centres, minor injury units, walk-in centres). 'Booked Appointments' columns are booked attendances.
+The 4-hour standard: % within 4 hours = 1 - (sum of all 'Attendances over 4hrs ...' columns) / (sum of all 'A&E attendances ...' columns).
+Use the ae_performance tool, which does this calculation. NHS England reported England as 74.0% within 4 hours in October 2026 and 74.4% in September.
+'Patients who have waited 12+ hrs from DTA to admission' = trolley waits: 12+ hours from decision to admit to admission.""",
+      _ae)
+
+
+def _mhsds():
+    _, d = _zip_csv(HERE / "raw" / "mh" / "mhsds_sep26_performance.zip", dtype=str)
+    d["VALUE"] = pd.to_numeric(d["MEASURE_VALUE"], errors="coerce")
+    for c in d.columns:
+        if c not in ("VALUE", "MEASURE_VALUE"):
+            d[c] = d[c].astype("category")
+    return d
+
+
+_load("mhsds", "Mental health services monthly statistics (MHSDS), full national file", "raw/mh/mhsds_sep26_performance.zip", "September 2026 (performance)",
+      """NHS England Mental Health Services Monthly Statistics (MHSDS), 'Performance' (provisional) file for September 2026. England only.
+Source: https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics
+LONG FORMAT: one row per BREAKDOWN x organisation (PRIMARY_LEVEL) x optional sub-group (SECONDARY_LEVEL) x measure (MEASURE_ID).
+Always filter to ONE MEASURE_ID and ONE BREAKDOWN before comparing or summing; adding values across different measures or breakdowns is meaningless.
+BREAKDOWN examples: 'England', 'Provider', 'Sub ICB - GP Practice or Residence', 'ICB of GP Practice or Residence', 'Provider; Age Band', 'Provider; Ethnicity'.
+PRIMARY_LEVEL holds codes (e.g. RVN = Avon and Wiltshire MH Partnership, RH5 = Somerset NHS FT, QSL/QOX/QUY = Somerset/BSW/BNSSG ICBs, 'England').
+MEASURE_VALUE is text (small numbers suppressed as '*'); VALUE is the numeric version (NaN where suppressed): use VALUE for maths.
+Counts are rounded to the nearest 5 at sub-national level; percentages (e.g. measures ending in a rate/proportion like MHS107b) must not be summed.
+REPORTING_PERIOD_START/END: most rows cover September 2026; some measures are rolling 3 months (01/07/2026-30/09/2026) or 12 months (01/10/2025-30/09/2026).
+To find a measure, use unique_values on MEASURE_NAME with a 'contains' filter. Definitions: raw/mh/mhsds-combined-metadata-11112026.xlsx.
+Common measures (MEASURE_ID: meaning):
+  MHS01: people in contact with (with an open referral to) secondary mental health services at month end. Published by 'Provider' and by
+         'Sub ICB - GP Practice or Residence' (sub-ICB codes 11X Somerset, 92G BSW, 15C BNSSG), not by ICB code. Sep 2026: England 2,434,789.
+  MHS23: open referrals at month end; MHS32: new referrals in the month; MHS29: contacts in the month; MHS57: people discharged from a referral;
+  MHS07: people in hospital (open spell) at month end; MHS21: open ward stays; MHS106: acute admissions; MHS107b: % of acute admissions
+  with no contact in the previous year (3-month rolling; England 9.52%); MHS95: under-18s supported with at least one contact (12-month rolling);
+  CYP23: open children and young people's referrals.
+Not every measure is published for every breakdown: if a filter returns nothing, check which BREAKDOWN values exist for that MEASURE_ID.""",
+      _mhsds, default_columns=["BREAKDOWN", "PRIMARY_LEVEL", "PRIMARY_LEVEL_DESCRIPTION", "SECONDARY_LEVEL_DESCRIPTION", "MEASURE_ID", "MEASURE_NAME", "MEASURE_VALUE"])
+
+_load("map_places", "Every GP practice and hospital on the map, with its figures", "places.json", "as built",
+      """One row per dot on the map: GP practices (from the NHS ODS register) and hospitals (curated list) in Somerset, Bath and North East Somerset and North Somerset.
+Columns include type (gp/hospital), code (practice code, or the hospital's trust code), kind, operator, postcode, ward, council_area, lat/lon,
+RTT figures (trust-wide for NHS hospitals, see rtt_figures_are_trustwide), A&E 4-hour % (trust-wide, October 2026) and written complaints 2025-26.
+Complaints are counts, not rates (not adjusted for practice size). GP practices have no RTT or A&E figures (not published per practice).""",
+      lambda: pd.read_json(HERE / "places.json"))
+
+for _f, _t in [("complaints_gp_rows.csv", "GP practices (KO41b)"), ("complaints_hospital_site_rows.csv", "hospital sites (KO41a)"),
+               ("complaints_hospital_org_rows.csv", "hospital trusts (KO41a)")]:
+    _load("complaints_" + _f.split("_")[1] + ("_site" if "site" in _f else "_org" if "org" in _f else ""),
+          f"Written complaints 2025-26, {_t}, local area", f"raw/{_f}", "financial year 2025-26",
+          f"""NHS written complaints, financial year 2025-26, {_t}: the verbatim rows for the map's area (sub-ICBs 11X, 92G, 15C for GPs; trusts RH5, RD1, RA7 for hospitals).
+Source: https://digital.nhs.uk/data-and-information/publications/statistical/data-on-written-complaints-in-the-nhs
+Counts of new complaints received, resolved, and upheld / partly upheld / not upheld; hospital files also have subject areas. Counts, not rates.""",
+          lambda _f=_f: pd.read_csv(HERE / "raw" / _f, encoding="utf-8"))
+
+
+_load("area_sites", "Every NHS-run register site in the map's three council areas", "estate.json", "register as fetched",
+      """Every active NHS organisation-register (ODS) organisation or site with a postcode in Somerset, Bath and North East Somerset or North Somerset councils.
+All rows are tier 'NHS-run'. category: NHS trust site, NHS trust (headquarters), Community diagnostic centre, Elective surgical hub, ICB. run_by / run_by_code: the organisation operating an NHS trust or independent site;
+run_by_status says 'legally closed <date>' when the register still attaches the site to a trust that no longer exists.
+The register has no 'hospital' type: an NHS trust site can be a hospital, clinic or office. Located by postcode centre.""",
+      lambda: pd.json_normalize([x for x in json.loads((HERE / "estate.json").read_text(encoding="utf-8"))["sites"] if x["tier"] == "NHS-run"]).assign(roles=lambda d: d["roles"].str.join(", ")))
+
+
+DEFAULT_DATASET = "rtt"
 
 FILTER_SCHEMA = {
     "type": "array",
@@ -76,20 +184,30 @@ class ToolError(Exception):
     pass
 
 
-def _col(name):
-    if name in DF.columns:
+def _ds(dataset):
+    d = dataset or DEFAULT_DATASET
+    if d not in DATASETS:
+        raise ToolError(f"No dataset {d!r}. Available: {list(DATASETS)}")
+    return DATASETS[d]["df"]
+
+
+def _col(df, name):
+    if name in df.columns:
         return name
-    low = {c.lower(): c for c in DF.columns}
+    low = {c.lower(): c for c in df.columns}
     if name.lower() in low:
         return low[name.lower()]
-    close = [c for c in DF.columns if name.lower() in c.lower()][:8]
-    raise ToolError(f"No column named {name!r}." + (f" Did you mean one of {close}?" if close else " Call list_columns to see them."))
+    close = [c for c in df.columns if name.lower() in c.lower()][:8]
+    elsewhere = [k for k, v in DATASETS.items() if v["df"] is not df and name.lower() in {c.lower() for c in v["df"].columns}]
+    where = next((k for k, v in DATASETS.items() if v["df"] is df), "?")
+    raise ToolError(f"No column named {name!r} in dataset {where!r}."
+                    + (f" That column is in dataset(s) {elsewhere}: pass dataset=\"{elsewhere[0]}\"." if elsewhere else "")
+                    + (f" Did you mean one of {close}?" if close else " Call list_columns to see them."))
 
 
-def _filtered(filters):
-    df = DF
+def _filtered(df, filters):
     for f in filters or []:
-        c, op, v = _col(f["column"]), f["op"], f.get("value")
+        c, op, v = _col(df, f["column"]), f["op"], f.get("value")
         s = df[c]
         if op in ("in", "not in"):
             vals = v if isinstance(v, list) else [v]
@@ -107,6 +225,22 @@ def _filtered(filters):
     return df
 
 
+def _vc(s):
+    vc = s.value_counts(dropna=False)
+    return vc[vc > 0]  # categoricals list unused categories with 0
+
+
+def _mh_warning(df, dataset):
+    if dataset != "mhsds":
+        return None
+    w = []
+    if df["MEASURE_ID"].nunique() > 1:
+        w.append(f"rows span {df['MEASURE_ID'].nunique()} different measures")
+    if df["BREAKDOWN"].nunique() > 1:
+        w.append(f"rows span {df['BREAKDOWN'].nunique()} breakdowns")
+    return ("MHSDS is long format and " + " and ".join(w) + ": sums or averages across them are meaningless. Filter to one MEASURE_ID and one BREAKDOWN.") if w else None
+
+
 def _clean(x):
     """Make pandas/numpy values JSON-safe."""
     if isinstance(x, dict):
@@ -122,52 +256,66 @@ def _clean(x):
     return x
 
 
-def t_dataset_info():
-    return {"rows": len(DF), "columns": len(DF.columns), "notes": DATASET_NOTES}
+def t_list_datasets():
+    return {"datasets": [{"dataset": k, "title": v["title"], "period": v["period"], "rows": len(v["df"]), "columns": len(v["df"].columns),
+                          "file": v["file"]} for k, v in DATASETS.items()],
+            "note": "Pass dataset=<id> to every other tool. Call dataset_info(dataset) before working with a dataset for the first time."}
 
 
-def t_list_columns():
+def t_dataset_info(dataset=None):
+    _ds(dataset)  # validates the id
+    d = DATASETS[dataset or DEFAULT_DATASET]
+    return {"dataset": dataset or DEFAULT_DATASET, "title": d["title"], "period": d["period"], "file": d["file"],
+            "rows": len(d["df"]), "columns": len(d["df"].columns), "notes": d["notes"]}
+
+
+def t_list_columns(dataset=None):
+    df = _ds(dataset)
     out = []
-    for c in DF.columns:
-        s = DF[c]
+    for c in df.columns:
+        s = df[c]
         out.append({"column": c, "dtype": str(s.dtype), "non_null": int(s.notna().sum()),
                     "nulls": int(s.isna().sum()), "distinct": int(s.nunique()),
                     "example": _clean(s.dropna().iloc[0]) if s.notna().any() else None})
-    return {"row_count": len(DF), "columns": out}
+    return {"dataset": dataset or DEFAULT_DATASET, "row_count": len(df), "columns": out}
 
 
-def t_unique_values(column, filters=None, limit=50):
-    c = _col(column)
-    s = _filtered(filters)[c]
-    vc = s.value_counts(dropna=False)
+def t_unique_values(column, filters=None, limit=50, dataset=None):
+    df = _ds(dataset)
+    c = _col(df, column)
+    s = _filtered(df, filters)[c]
+    vc = _vc(s)
     limit = max(1, min(int(limit), MAX_ROWS_OUT))
-    return {"column": c, "distinct": int(s.nunique(dropna=False)), "rows_considered": len(s),
+    return {"column": c, "distinct": int(len(vc)), "rows_considered": len(s),
             "values": [{"value": _clean(k), "rows": int(v)} for k, v in vc.head(limit).items()],
             "truncated": len(vc) > limit}
 
 
-def t_value_counts(column, filters=None, top_n=10, weight_column=None):
-    c = _col(column)
-    df = _filtered(filters)
+def t_value_counts(column, filters=None, top_n=10, weight_column=None, dataset=None):
+    df0 = _ds(dataset)
+    c = _col(df0, column)
+    df = _filtered(df0, filters)
     if weight_column:
-        w = _col(weight_column)
-        vc = df.groupby(c, dropna=False)[w].sum().sort_values(ascending=False)
+        w = _col(df0, weight_column)
+        vc = df.groupby(c, dropna=False, observed=True)[w].sum().sort_values(ascending=False)
         label = f"sum of {w}"
     else:
-        vc = df[c].value_counts(dropna=False)
+        vc = _vc(df[c])
         label = "rows"
     top_n = max(1, min(int(top_n), MAX_ROWS_OUT))
     total = float(vc.sum()) or 1.0
     items = [{"value": _clean(k), label: _clean(v), "share_pct": round(100 * float(v) / total, 2)} for k, v in vc.head(top_n).items()]
     return {"column": c, "measure": label, "distinct": int(len(vc)), "rows_considered": len(df), "top": items,
+            "warning": _mh_warning(df, dataset) if weight_column else None,
             "chart": {"type": "bar", "title": f"{c}: top {len(items)} by {label}",
                       "labels": [str(i["value"]) for i in items], "values": [i[label] for i in items]}}
 
 
-def t_describe_column(column, filters=None, bins=12):
-    c = _col(column)
-    s = _filtered(filters)[c]
-    if pd.api.types.is_numeric_dtype(s):
+def t_describe_column(column, filters=None, bins=12, dataset=None):
+    df0 = _ds(dataset)
+    c = _col(df0, column)
+    s = _filtered(df0, filters)[c]
+    if pd.api.types.is_numeric_dtype(s) and not pd.api.types.is_bool_dtype(s):
         d = s.describe(percentiles=[.05, .25, .5, .75, .95])
         stats = {k: _clean(v) for k, v in d.items()}
         stats.update(sum=_clean(s.sum()), nulls=int(s.isna().sum()), zeros=int((s == 0).sum()),
@@ -199,41 +347,50 @@ def t_describe_column(column, filters=None, bins=12):
                 title = f"Distribution of {c} ({len(nn):,} non-null rows)"
             chart = {"type": "bar", "title": title, "labels": labels, "values": values}
         return {"column": c, "kind": "numeric", "stats": stats, "chart": chart,
-                "note": "Heavily skewed counts are common: most rows are small provider x commissioner x specialty cells."}
-    vc = s.value_counts(dropna=False)
-    return {"column": c, "kind": "categorical", "rows": len(s), "distinct": int(s.nunique()), "nulls": int(s.isna().sum()),
+                "warning": _mh_warning(_filtered(df0, filters), dataset),
+                "note": "Heavily skewed counts are common: most rows are small cells (e.g. provider x commissioner x specialty)."}
+    vc = _vc(s)
+    return {"column": c, "kind": "categorical", "rows": len(s), "distinct": int(len(vc)), "nulls": int(s.isna().sum()),
             "most_common": [{"value": _clean(k), "rows": int(v)} for k, v in vc.head(10).items()],
             "mean_length": _clean(s.dropna().astype(str).str.len().mean())}
 
 
-def t_preview_rows(filters=None, columns=None, limit=10, sort_by=None, descending=True):
-    df = _filtered(filters)
+def t_preview_rows(filters=None, columns=None, limit=10, sort_by=None, descending=True, dataset=None):
+    df0 = _ds(dataset)
+    df = _filtered(df0, filters)
     if sort_by:
-        df = df.sort_values(_col(sort_by), ascending=not descending)
-    cols = [_col(c) for c in columns] if columns else list(DF.columns[:13]) + ["Total All"]
+        df = df.sort_values(_col(df0, sort_by), ascending=not descending)
+    default = DATASETS[dataset or DEFAULT_DATASET]["default_columns"] or list(df0.columns[:14])
+    cols = [_col(df0, c) for c in columns] if columns else default
     limit = max(1, min(int(limit), 50))
     return {"rows_matching": len(df), "columns": cols,
             "rows": [[_clean(v) for v in r] for r in df[cols].head(limit).itertuples(index=False)]}
 
 
-def t_group_aggregate(group_by, value_column, func="sum", filters=None, top_n=20, ascending=False):
-    gb = [_col(g) for g in (group_by if isinstance(group_by, list) else [group_by])]
-    v = _col(value_column)
+def t_group_aggregate(group_by, value_column, func="sum", filters=None, top_n=20, ascending=False, dataset=None):
+    df0 = _ds(dataset)
+    gb = [_col(df0, g) for g in (group_by if isinstance(group_by, list) else [group_by])]
+    v = _col(df0, value_column)
     if func not in ("sum", "mean", "median", "min", "max", "count", "nunique"):
         raise ToolError("func must be one of sum, mean, median, min, max, count, nunique")
-    df = _filtered(filters)
-    res = df.groupby(gb, dropna=False)[v].agg(func).sort_values(ascending=bool(ascending))
+    df = _filtered(df0, filters)
+    res = df.groupby(gb, dropna=False, observed=True)[v].agg(func).sort_values(ascending=bool(ascending))
     top_n = max(1, min(int(top_n), MAX_ROWS_OUT))
     rows = [{"group": _clean(list(k) if isinstance(k, tuple) else k), "value": _clean(val)} for k, val in res.head(top_n).items()]
-    return {"group_by": gb, "value": f"{func}({v})", "groups": int(len(res)), "rows_considered": len(df), "result": rows,
+    warn = None
+    if dataset == "mhsds":
+        per_group = df.groupby(gb, observed=True)[["MEASURE_ID", "BREAKDOWN"]].nunique()
+        if len(per_group) and (per_group.max() > 1).any() and func in ("sum", "mean", "median"):
+            warn = "Some groups mix several MEASURE_IDs or BREAKDOWNs, so this aggregate is meaningless. Filter to one MEASURE_ID and one BREAKDOWN (or group by them)."
+    return {"group_by": gb, "value": f"{func}({v})", "groups": int(len(res)), "rows_considered": len(df), "result": rows, "warning": warn,
             "chart": {"type": "bar", "title": f"{func} of {v} by {', '.join(gb)}",
                       "labels": [" / ".join(map(str, r["group"])) if isinstance(r["group"], list) else str(r["group"]) for r in rows],
                       "values": [r["value"] for r in rows]}}
 
 
 def t_wait_distribution(filters=None, band_weeks=4):
-    """Domain helper: sum the weekly bins over the filtered rows and summarise waits."""
-    df = _filtered(filters)
+    """Domain helper: sum the weekly bins over the filtered RTT rows and summarise waits."""
+    df = _filtered(_ds("rtt"), filters)
     bins = df[WEEK_COLS].sum(min_count=1).fillna(0).astype(float).values
     total = bins.sum()
     if not total:
@@ -269,34 +426,68 @@ def t_wait_distribution(filters=None, band_weeks=4):
             "chart": {"type": "bar", "title": f"Patients by weeks waited ({int(total):,} patients)", "labels": labels, "values": values}}
 
 
+def t_ae_performance(filters=None, group_by=None, top_n=20, ascending=True):
+    """A&E 4-hour performance (all types, and type 1 only) over the filtered rows, optionally per group."""
+    df = _filtered(_ds("ae"), filters)
+    if df["Month"].nunique() > 1 and not (group_by and "Month" in [g.title() for g in (group_by if isinstance(group_by, list) else [group_by])]):
+        raise ToolError(f"Rows cover {df['Month'].nunique()} months; filter Month (e.g. 'October-2026') or include Month in group_by.")
+    att = [c for c in df.columns if c.startswith("A&E attendances")]
+    over = [c for c in df.columns if c.startswith("Attendances over 4hrs")]
+    t1a = ["A&E attendances Type 1", "A&E attendances Booked Appointments Type 1"]
+    t1o = ["Attendances over 4hrs Type 1", "Attendances over 4hrs Booked Appointments Type 1"]
+
+    def summ(d):
+        a, o, a1, o1 = d[att].sum().sum(), d[over].sum().sum(), d[t1a].sum().sum(), d[t1o].sum().sum()
+        return {"attendances": int(a), "over_4h": int(o), "pct_within_4h": round(100 * (1 - o / a), 2) if a else None,
+                "type1_attendances": int(a1), "type1_pct_within_4h": round(100 * (1 - o1 / a1), 2) if a1 else None,
+                "waits_12h_from_decision_to_admit": int(d["Patients who have waited 12+ hrs from DTA to admission"].sum())}
+    out = {"rows_considered": len(df), "overall": summ(df)}
+    if group_by:
+        gb = [_col(df, g) for g in (group_by if isinstance(group_by, list) else [group_by])]
+        rows = [{"group": _clean(list(k) if isinstance(k, tuple) else k), **summ(g)} for k, g in df.groupby(gb)]
+        rows = [r for r in rows if r["attendances"]]
+        rows.sort(key=lambda r: (r["pct_within_4h"] is None, r["pct_within_4h"]), reverse=not ascending)
+        top_n = max(1, min(int(top_n), MAX_ROWS_OUT))
+        out["groups"] = rows[:top_n]
+        out["chart"] = {"type": "bar", "title": "% within 4 hours (all types)",
+                        "labels": [" / ".join(map(str, r["group"])) if isinstance(r["group"], list) else str(r["group"]) for r in rows[:top_n]],
+                        "values": [r["pct_within_4h"] for r in rows[:top_n]]}
+    return out
+
+
+DS_PROP = {"dataset": {"type": "string", "enum": list(DATASETS), "description": "Which dataset to query (see list_datasets). Always pass it."}}
+
+
+def _schema(props=None, required=None):
+    return {"type": "object", "properties": {**DS_PROP, **(props or {})}, "required": ["dataset"] + (required or [])}
+
+
 TOOLS = {
-    "dataset_info": (t_dataset_info, "What this dataset is, where it comes from, and how to read its columns. Call this first if unsure.",
-                     {"type": "object", "properties": {}}),
-    "list_columns": (t_list_columns, "All columns with dtype, null count, distinct count and an example value.",
-                     {"type": "object", "properties": {}}),
+    "list_datasets": (t_list_datasets, "List every dataset you can query, with its id, period and size.", {"type": "object", "properties": {}}),
+    "dataset_info": (t_dataset_info, "What a dataset is, where it comes from, and how to read its columns (pitfalls included). Call this before first using a dataset.",
+                     _schema()),
+    "list_columns": (t_list_columns, "All columns of a dataset with dtype, null count, distinct count and an example value.", _schema()),
     "unique_values": (t_unique_values, "Distinct values of one column with row counts (most frequent first).",
-                      {"type": "object", "properties": {"column": {"type": "string"}, "filters": FILTER_SCHEMA,
-                                                        "limit": {"type": "integer", "default": 50}}, "required": ["column"]}),
-    "value_counts": (t_value_counts, "Most common values of a column by number of rows, or by the sum of a weight column (e.g. weight_column='Total All' to count patients instead of rows).",
-                     {"type": "object", "properties": {"column": {"type": "string"}, "filters": FILTER_SCHEMA,
-                                                       "top_n": {"type": "integer", "default": 10},
-                                                       "weight_column": {"type": "string"}}, "required": ["column"]}),
+                      _schema({"column": {"type": "string"}, "filters": FILTER_SCHEMA, "limit": {"type": "integer", "default": 50}}, ["column"])),
+    "value_counts": (t_value_counts, "Most common values of a column by number of rows, or by the sum of a weight column (e.g. weight_column='Total All' to count RTT patients instead of rows).",
+                     _schema({"column": {"type": "string"}, "filters": FILTER_SCHEMA, "top_n": {"type": "integer", "default": 10},
+                              "weight_column": {"type": "string"}}, ["column"])),
     "describe_column": (t_describe_column, "Summary statistics and a histogram for a numeric column, or frequency summary for a text column.",
-                        {"type": "object", "properties": {"column": {"type": "string"}, "filters": FILTER_SCHEMA,
-                                                          "bins": {"type": "integer", "default": 12}}, "required": ["column"]}),
+                        _schema({"column": {"type": "string"}, "filters": FILTER_SCHEMA, "bins": {"type": "integer", "default": 12}}, ["column"])),
     "preview_rows": (t_preview_rows, "Show raw rows matching filters, optionally sorted, with chosen columns.",
-                     {"type": "object", "properties": {"filters": FILTER_SCHEMA, "columns": {"type": "array", "items": {"type": "string"}},
-                                                       "limit": {"type": "integer", "default": 10}, "sort_by": {"type": "string"},
-                                                       "descending": {"type": "boolean", "default": True}}}),
+                     _schema({"filters": FILTER_SCHEMA, "columns": {"type": "array", "items": {"type": "string"}},
+                              "limit": {"type": "integer", "default": 10}, "sort_by": {"type": "string"},
+                              "descending": {"type": "boolean", "default": True}})),
     "group_aggregate": (t_group_aggregate, "Group rows by one or more columns and aggregate a value column (sum, mean, median, min, max, count, nunique). Sorted by the result.",
-                        {"type": "object", "properties": {"group_by": {"type": "array", "items": {"type": "string"}},
-                                                          "value_column": {"type": "string"},
-                                                          "func": {"type": "string", "enum": ["sum", "mean", "median", "min", "max", "count", "nunique"]},
-                                                          "filters": FILTER_SCHEMA, "top_n": {"type": "integer", "default": 20},
-                                                          "ascending": {"type": "boolean", "default": False}},
-                         "required": ["group_by", "value_column"]}),
-    "wait_distribution": (t_wait_distribution, "RTT-specific: add up the weekly wait bins over the filtered rows and return % within 18 weeks, median wait, 52+/104+ week counts and a banded distribution. Usually filter RTT Part Type == Part_2 and Treatment Function Code == C_999.",
+                        _schema({"group_by": {"type": "array", "items": {"type": "string"}}, "value_column": {"type": "string"},
+                                 "func": {"type": "string", "enum": ["sum", "mean", "median", "min", "max", "count", "nunique"]},
+                                 "filters": FILTER_SCHEMA, "top_n": {"type": "integer", "default": 20},
+                                 "ascending": {"type": "boolean", "default": False}}, ["group_by", "value_column"])),
+    "wait_distribution": (t_wait_distribution, "RTT dataset only: add up the weekly wait bins over the filtered rows and return % within 18 weeks, median wait, 52+/104+ week counts and a banded distribution. Usually filter RTT Part Type == Part_2 and Treatment Function Code == C_999.",
                           {"type": "object", "properties": {"filters": FILTER_SCHEMA, "band_weeks": {"type": "integer", "default": 4}}}),
+    "ae_performance": (t_ae_performance, "A&E dataset only: % of attendances within 4 hours (all types, NHS England's headline), type 1 only, and 12-hour trolley waits, over the filtered rows; optionally per group (e.g. group_by ['Org name'] or ['Parent Org']), sorted worst first by default. Filter Month to one month unless grouping by Month.",
+                       {"type": "object", "properties": {"filters": FILTER_SCHEMA, "group_by": {"type": "array", "items": {"type": "string"}},
+                                                         "top_n": {"type": "integer", "default": 20}, "ascending": {"type": "boolean", "default": True}}}),
 }
 
 
@@ -309,14 +500,17 @@ def run_tool(name, args):
 
 # ---------------------------------------------------------------- LLM
 
-SYSTEM_PROMPT = f"""You are a careful data analyst helping someone explore one dataset: the NHS England RTT waiting times full extract.
+SYSTEM_PROMPT = """You are a careful data analyst helping someone explore NHS open datasets loaded on their computer.
 You can only see the data through the tools; always use them rather than guessing, and never invent numbers.
-{DATASET_NOTES}
+Datasets (pass dataset=<id> to the tools; call dataset_info(dataset) before first using one, because each has pitfalls):
+""" + "\n".join(f"- {k}: {v['title']} ({v['period']}, {len(v['df']):,} rows)" for k, v in DATASETS.items()) + """
 How to answer:
+- Pick the dataset(s) that fit the question; you may combine several (e.g. look up a trust code in map_places, then query rtt or ae).
 - Answer the question asked, concisely, in plain English with the key numbers. Use a small markdown table when listing several values.
-- Say which filters you used (e.g. "incomplete pathways, all-specialty total rows").
-- Point out data pitfalls when relevant: double counting C_999 Total rows with specialties, rows vs patients, NaN week bins in Part_3, one month only.
-- If a question can't be answered from this dataset, say so and say what data would be needed.
+- Say which dataset and filters you used.
+- Point out data pitfalls when relevant: double counting (RTT C_999 Total rows; MHSDS mixing measures or breakdowns), rows vs patients, trust-level not site-level, one month only, provisional data.
+- If a tool returns a warning, take it seriously and fix the query.
+- If a question can't be answered from these datasets, say so and say what data would be needed. Facts about the NHS that are not in the data should be labelled as general knowledge, not presented as coming from the data.
 - Charts returned by tools are shown to the user automatically; refer to them rather than repeating every value."""
 
 
@@ -339,7 +533,7 @@ def call_llm(messages):
             "tools": [{"type": "function", "function": {"name": n, "description": d, "parameters": p}} for n, (_, d, p) in TOOLS.items()],
             "tool_choice": "auto", "max_tokens": 4000}
     req = urllib.request.Request(OPENROUTER_URL, json.dumps(body).encode(), {
-        "Authorization": f"Bearer {key}", "Content-Type": "application/json", "X-Title": "RTT data explorer"})
+        "Authorization": f"Bearer {key}", "Content-Type": "application/json", "X-Title": "NHS data explorer"})
     try:
         with urllib.request.urlopen(req, timeout=180) as r:
             data = json.load(r)
@@ -405,8 +599,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     def do_GET(self):
         if self.path == "/api/status":
-            return self._json(200, {"model": MODEL, "key_present": bool(openrouter_key()), "rows": len(DF),
-                                    "columns": len(DF.columns), "file": CSV_NAME, "period": str(DF["Period"].iloc[0])})
+            return self._json(200, {"model": MODEL, "key_present": bool(openrouter_key()),
+                                    "datasets": t_list_datasets()["datasets"], "default": DEFAULT_DATASET})
         return super().do_GET()
 
     def do_POST(self):

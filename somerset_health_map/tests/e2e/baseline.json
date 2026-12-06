@@ -1,0 +1,75 @@
+{
+ "title": "Somerset hospitals",
+ "tabs": [
+  "Map",
+  "Data provenance",
+  "Ask the data"
+ ],
+ "panel": [
+  "Hospitals (26)",
+  "GP practices (94)",
+  "NHS trust site (655)",
+  "Community diagnostic centre (9)",
+  "NHS trust (headquarters) (6)",
+  "Elective surgical hub (2)",
+  "ICB / NHS strategic body (1)"
+ ],
+ "hospitals": 26,
+ "card_fields": [
+  "Name",
+  "Type",
+  "Register record",
+  "Run by",
+  "Postcode",
+  "Ward, council",
+  "Map position",
+  "Other register records at this postcode",
+  "Waiting list (September 2026)trust-wide",
+  "Waiting under 18 weekstrust-wide",
+  "Waiting over 52 weekstrust-wide",
+  "A&E within 4 hours (October 2026)trust-wide",
+  "Written complaints (2025-26)trust-wide"
+ ],
+ "graph_types": [
+  [
+   "object",
+   3
+  ],
+  [
+   "raw",
+   19
+  ],
+  [
+   "rule",
+   12
+  ],
+  [
+   "source",
+   6
+  ],
+  [
+   "step",
+   8
+  ],
+  [
+   "table",
+   7
+  ],
+  [
+   "view",
+   1
+  ]
+ ],
+ "provenance_sources": [
+  "ods-gp",
+  "hospitals",
+  "estate",
+  "rtt",
+  "complaints",
+  "ae",
+  "mhsds",
+  "postcodes",
+  "basemap",
+  "ask-rtt"
+ ]
+}

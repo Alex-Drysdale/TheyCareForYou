@@ -1,0 +1,13 @@
+#!/bin/sh
+# Secrets scan + fast tests before every commit. Installed by scripts/install-hooks.sh.
+root=$(git rev-parse --show-toplevel)
+
+bad=$(git diff --cached --name-only | grep -E '(^|/)\.secrets/|(^|/)\.env$|openrouter_key')
+if [ -n "$bad" ]; then echo "pre-commit: refusing secret files:"; echo "$bad"; exit 1; fi
+if git diff --cached -U0 | grep -E '^\+' | grep -qE 'sk-or-[A-Za-z0-9_-]{20,}|sk-ant-[A-Za-z0-9_-]{20,}|AKIA[0-9A-Z]{16}'; then
+  echo "pre-commit: staged changes contain something that looks like an API key"; exit 1
+fi
+big=$(git diff --cached --name-only --diff-filter=AM | while read f; do [ -f "$root/$f" ] && [ $(wc -c < "$root/$f") -gt 50000000 ] && echo "$f"; done)
+if [ -n "$big" ]; then echo "pre-commit: files over 50 MB (GitHub limit is 100 MB):"; echo "$big"; exit 1; fi
+
+cd "$root/somerset_health_map" && python -m pytest -q -m "not e2e" -x || { echo "pre-commit: fast tests failed"; exit 1; }

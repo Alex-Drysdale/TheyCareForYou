@@ -17,6 +17,9 @@ import sys
 import zipfile
 
 HERE = pathlib.Path(__file__).parent
+STEP = {"id": "complaints", "label": "complaints.py", "does": "Keep local GP, hospital-site and trust rows; count outcomes",
+        "inputs": ["raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip"], "rules": ["complaints.py:SUB_ICBS", "complaints.py:TRUSTS"],
+        "outputs": ["raw/complaints_gp_rows.csv", "raw/complaints_hospital_site_rows.csv", "raw/complaints_hospital_org_rows.csv", "complaints.json"]}
 SUB_ICBS = {"11X", "92G", "15C"}          # GP rows kept for these sub-ICB locations
 TRUSTS = {"RH5", "RD1", "RA7"}            # hospital rows kept for these trusts
 
