@@ -1,0 +1,467 @@
+{
+ "id": "ed_12h",
+ "title": "A&E: over 12 hours in the department",
+ "one_line": "Share of type 1 and 2 A&E attendances that spent more than 12 hours from arrival to admission, transfer or discharge.",
+ "published": "Monthly, NHS England, ECDS supplementary analysis alongside A&E Attendances and Emergency Admissions",
+ "sources": [
+  {
+   "id": "ecds_comm",
+   "label": "NHS England: ECDS Supplementary Analysis Statistical Commentary, October 2026 (provisional)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/ECDS_Supplementary_Analysis_Statistical_Commentary_October_2026_6L2V1N.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "ecds_spec",
+   "label": "NHS England: Supplementary ECDS Analysis Technical Specification v3.4",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/ECDS-Supplementary-Analysis-Technical-Specification-v3.4.pdf",
+   "publisher": "NHS England",
+   "date": "2025-11"
+  },
+  {
+   "id": "ecds_perf",
+   "label": "NHS England: ECDS Performance Provisional October 2026 (12 Hour Performance sheet)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "ecds_2025",
+   "label": "NHS England letter: Changes to the ECDS supplementary analysis publication, November 2025",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/ECDS-Publication-Changes-November-2025-1.pdf",
+   "publisher": "NHS England",
+   "date": "2025-10-30"
+  },
+  {
+   "id": "defs",
+   "label": "NHS England: A&E Attendances and Emergency Admissions Monthly Return Definitions v5.0",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/11/AE-Attendances-Emergency-Definitions-v5.0-final-August-2020.pdf",
+   "publisher": "NHS England and NHS Improvement",
+   "date": "2020-08"
+  },
+  {
+   "id": "csv_oct",
+   "label": "NHS England: A&E monthly CSV, October 2026",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/October-2026-CSV-WD35qg.csv",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "uec2526",
+   "label": "NHS England: Urgent and emergency care plan 2025/26",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2025/06/Urgent-and-emergency-care-plan-2025-26.pdf",
+   "publisher": "NHS England",
+   "date": "2025-06"
+  },
+  {
+   "id": "mtpf",
+   "label": "NHS England: Medium term planning framework, delivering change together 2026/27 to 2028/29",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2025/10/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29.pdf",
+   "publisher": "NHS England",
+   "date": "2025-10"
+  },
+  {
+   "id": "nao2026",
+   "label": "NAO: Managing the flow of patients through hospital from A&E (full report)",
+   "url": "https://www.nao.org.uk/wp-content/uploads/2026/09/Managing-the-flow-of-patients-through-hospital-from-AE.pdf",
+   "publisher": "National Audit Office",
+   "date": "2026-09-09"
+  },
+  {
+   "id": "rcem_iceberg",
+   "label": "RCEM: Tip of the Iceberg, 12-hour stays in the Emergency Department",
+   "url": "https://rcem.ac.uk/wp-content/uploads/2022/06/Tip-of-the-Iceberg-12-Hour-Stays-in-the-Emergency-Department.pdf",
+   "publisher": "Royal College of Emergency Medicine",
+   "date": "2022-06"
+  },
+  {
+   "id": "rcem_letter",
+   "label": "RCEM: letter to Sir David Norgrove (UK Statistics Authority) on 12-hour waits from arrival",
+   "url": "https://rcem.ac.uk/wp-content/uploads/2023/01/Letter_from_RCEM_to_David_Norgrove.pdf",
+   "publisher": "Royal College of Emergency Medicine",
+   "date": "2022-06-14"
+  },
+  {
+   "id": "hsj_virtual",
+   "label": "HSJ: Revealed: A&E patients at struggling trust 'admitted' to virtual ward (opening paragraph only; rest paywalled)",
+   "url": "https://www.hsj.co.uk/sectors/acute-care/revealed-ae-patients-at-struggling-trust-admitted-to-virtual-ward/7015483.article",
+   "publisher": "Health Service Journal",
+   "date": "2017-02-08"
+  },
+  {
+   "id": "bevan2009",
+   "label": "Bevan G, Hamblin R. Hitting and missing targets by ambulance services for emergency calls. JRSS A 2009;172(1):161-90",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2667302",
+   "publisher": "Royal Statistical Society",
+   "date": "2009"
+  }
+ ],
+ "what": [
+  {
+   "text": "Attendances at type 1 and 2 departments that spent over 12 hours (720 minutes) from arrival to departure, divided by all type 1 and 2 attendances that left that month.",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "text": "England October 2026: 171,680 of 1,604,647 attendances, 10.7%, about 5,538 a day. September 2026 was 10.1%.",
+   "src": [
+    "ecds_comm",
+    "ecds_perf"
+   ]
+  },
+  {
+   "text": "Not the 12-hour figure in the monthly A&E CSV. That counts only admitted patients, from decision to admit: 57,840 in England in October 2026. See the A&E 4-hour page for that return.",
+   "src": [
+    "csv_oct",
+    "defs"
+   ]
+  },
+  {
+   "text": "It comes from ECDS, the patient-level dataset, not the trust SitRep. NHS England calls it an official statistic in development; the SitRep remains the official 4-hour source.",
+   "src": [
+    "ecds_comm"
+   ]
+  },
+  {
+   "text": "The 2025/26 plan set the first numeric goal: reduce 12-hour stays against 2024/25 so they happen in under 10% of attendances.",
+   "src": [
+    "uec2526",
+    "nao2026"
+   ]
+  },
+  {
+   "text": "For 2026/27 the target is a higher share of patients leaving A&E within 12 hours than in 2025/26, then year-on-year gains to 2028/29.",
+   "src": [
+    "mtpf"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Arrives at Yeovil ED, treated, sent home 13 hours after arrival",
+   "verdict": "counts",
+   "why": "Every attendance counts, not only admissions. Discharged patients never appear in the decision-to-admit figure.",
+   "src": [
+    "ecds_spec",
+    "rcem_iceberg"
+   ]
+  },
+  {
+   "case": "Decision to admit at 3 hours, reaches a ward bed at 12h30",
+   "verdict": "counts",
+   "why": "Over 12 hours from arrival. Only 9h30 after the decision to admit, so it is not a 12-hour DTA breach.",
+   "src": [
+    "ecds_spec",
+    "defs"
+   ]
+  },
+  {
+   "case": "Admitted patient waits on a trolley in the ED corridor until hour 14",
+   "verdict": "counts",
+   "why": "Departure is when the patient leaves the department and stops being under the ED consultant. A corridor trolley is not a ward bed under the A&E definitions either.",
+   "src": [
+    "ecds_spec",
+    "defs"
+   ]
+  },
+  {
+   "case": "Moved to a same day emergency care (SDEC) unit at 11 hours",
+   "verdict": "does not count",
+   "why": "Going to SDEC or a similar short-stay admission unit ends the ED time, so the stay is under 12 hours.",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "case": "Treatment done at 11 hours, waits for hospital transport, leaves at 13 hours",
+   "verdict": "counts",
+   "why": "When waiting for hospital-arranged transport or social care, departure is when the patient actually leaves.",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "case": "Treatment done at 11 hours, family collect the patient at 13 hours",
+   "verdict": "does not count",
+   "why": "With family or private transport, departure is when the clinical episode ends, whether or not the patient has left.",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "case": "Waits 13 hours at a stand-alone urgent treatment centre (type 3)",
+   "verdict": "does not count",
+   "why": "Type 3 units are excluded from this measure. They appear only in the experimental all-types figure.",
+   "src": [
+    "ecds_spec",
+    "ecds_2025"
+   ]
+  },
+  {
+   "case": "Streamed from the ED to a co-located UTC on the same site",
+   "verdict": "depends",
+   "why": "Only the final department is counted, with the first arrival time carried over. If the stay ends in the UTC, it leaves the type 1 and 2 figure.",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "case": "Record has no departure date or time",
+   "verdict": "does not count",
+   "why": "Records with missing or negative departure times are excluded from the measure.",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "case": "Planned return within 7 days, or dead on arrival",
+   "verdict": "does not count",
+   "why": "Planned follow-ups to the same department and patients dead on arrival are excluded.",
+   "src": [
+    "ecds_spec"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Trusts send record-level ECDS data through SUS+. NHS England aggregates it by site, then to trust, ICB, region and England.",
+   "src": [
+    "ecds_comm"
+   ]
+  },
+  {
+   "text": "Arrival is when the patient is registered on the ED system, which should be as close as possible to crossing the threshold.",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "text": "Provisional data are extracted about 5 to 10 days after month end and replaced by final data about 5 to 6 weeks after. October 2026 is provisional.",
+   "src": [
+    "ecds_comm",
+    "ecds_perf"
+   ]
+  },
+  {
+   "text": "Published as received, with no further data quality checks. Since October 2025 the only inclusion rule is at least 100 attendances a month at a site.",
+   "src": [
+    "ecds_comm",
+    "ecds_spec"
+   ]
+  },
+  {
+   "text": "Before October 2025 a site needed data for every day and 90% valid departure times to be included in the 12-hour figure.",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "text": "Site counts below 8 are suppressed; trust and site counts are rounded to the nearest 5. England is not rounded.",
+   "src": [
+    "ecds_comm"
+   ]
+  },
+  {
+   "text": "Published from June 2023 for February 2023 onwards; site-level figures and an all-types version were added in November 2025.",
+   "src": [
+    "ecds_comm",
+    "ecds_2025"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "Royal United Hospitals Bath: 1,455 of 9,950 type 1 and 2 attendances over 12 hours in October 2026, 14.6%, well above England's 10.7%.",
+   "src": [
+    "ecds_perf"
+   ],
+   "evidence": {
+    "label": "RD1 over 12h from arrival",
+    "raw": {
+     "file": "raw/ed12h/ed12h_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Organisation Code": "RD1"
+     },
+     "columns": [
+      "Type 1 & 2 Attendances: Total",
+      "Type 1 & 2 Attendances: Over 12 Hours"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Type 1 & 2 Attendances: Over 12 Hours"
+     ],
+     "den": [
+      "Type 1 & 2 Attendances: Total"
+     ],
+     "dp": 1,
+     "expect": 14.6
+    }
+   }
+  },
+  {
+   "text": "Somerset FT is 3.6% for type 1 and 2. Counting its minor injury units and UTCs too, the all-types figure falls to 2.1%: the denominator grows, long waits barely change.",
+   "src": [
+    "ecds_perf",
+    "ecds_2025"
+   ],
+   "evidence": {
+    "label": "RH5 all types over 12h",
+    "raw": {
+     "file": "raw/ed12h/ed12h_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Organisation Code": "RH5"
+     },
+     "columns": [
+      "All Type Attendances: Total",
+      "All Type Attendances: Over 12 Hours"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "All Type Attendances: Over 12 Hours"
+     ],
+     "den": [
+      "All Type Attendances: Total"
+     ],
+     "dp": 1,
+     "expect": 2.1
+    }
+   }
+  },
+  {
+   "text": "Bristol (RA7) is still published under the old UHBW name but includes Southmead. Southmead alone: 685 of 10,215, 6.7%, against 4.3% for the trust.",
+   "src": [
+    "ecds_perf"
+   ],
+   "evidence": {
+    "label": "Southmead site J4C3O",
+    "raw": {
+     "file": "raw/ed12h/ed12h_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Organisation Code": "J4C3O"
+     },
+     "columns": [
+      "Type 1 & 2 Attendances: Total",
+      "Type 1 & 2 Attendances: Over 12 Hours"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Type 1 & 2 Attendances: Over 12 Hours"
+     ],
+     "den": [
+      "Type 1 & 2 Attendances: Total"
+     ],
+     "dp": 1,
+     "expect": 6.7
+    }
+   }
+  },
+  {
+   "text": "Decision-to-admit vs arrival, October 2026: RUH Bath reported 245 waits of 12+ hours from decision to admit, but 1,455 attendances over 12 hours from arrival.",
+   "src": [
+    "csv_oct",
+    "ecds_perf"
+   ]
+  },
+  {
+   "text": "RCEM found 10 trusts reporting no 12-hour decision-to-admit waits in 2021 had 31,800 patients over 12 hours from arrival.",
+   "src": [
+    "rcem_iceberg"
+   ]
+  },
+  {
+   "text": "Rounding to 5 means a trust's sites may not add up to its total. Bristol Eye Hospital's 12-hour count is suppressed.",
+   "src": [
+    "ecds_comm",
+    "ecds_perf"
+   ]
+  },
+  {
+   "text": "ECDS and the SitRep can disagree for some trusts. NHS England labels the all-types 12-hour figure experimental because type 3 coverage is uneven.",
+   "src": [
+    "ecds_2025"
+   ]
+  },
+  {
+   "text": "The national share over 12 hours rose from about 3% before COVID-19 to about 10% in 2025-26, the NAO says.",
+   "src": [
+    "nao2026"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "RCEM pushed for 12 hours to be measured from arrival and published monthly. It says over 12 hours should be very unusual, certainly under 1%.",
+   "src": [
+    "rcem_iceberg",
+    "rcem_letter"
+   ]
+  },
+  {
+   "text": "The 2022/23 NHS Standard Contract moved the 12-hour standard to arrival and set a ceiling of 2% of patients, RCEM reports.",
+   "src": [
+    "rcem_iceberg"
+   ]
+  },
+  {
+   "text": "Site-level figures and a 12-hour measure for all A&E types were added in November 2025, partly so moving patients to a UTC does not distort a trust's figure.",
+   "src": [
+    "ecds_2025"
+   ]
+  },
+  {
+   "text": "The NAO says the lack of marked improvement in 12-hour waits suggests a need for more systematic change.",
+   "src": [
+    "nao2026"
+   ]
+  },
+  {
+   "text": "On this site: show the 12-hour-from-arrival figure next to the decision-to-admit count, and site figures for each trust.",
+   "src": [
+    "ecds_perf",
+    "csv_oct"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "A trust found evidence of patients 'admitted' to a virtual ward while still physically in A&E, so breaches may have been under-reported. This was the 4-hour target.",
+   "kind": "documented",
+   "src": [
+    "hsj_virtual"
+   ]
+  },
+  {
+   "text": "Arrival is registration on the ED system. Could late registration of patients waiting outside in ambulances shorten the recorded stay?",
+   "kind": "possible",
+   "src": [
+    "ecds_spec",
+    "bevan2009"
+   ]
+  },
+  {
+   "text": "Transfer to SDEC or a short-stay unit ends the ED time. Could patients be moved near 12 hours mainly to stop the clock?",
+   "kind": "possible",
+   "src": [
+    "ecds_spec"
+   ]
+  },
+  {
+   "text": "Records without a departure time are dropped, and the 90% completeness rule ended in October 2025. Could incomplete recording remove long stays from the count?",
+   "kind": "possible",
+   "src": [
+    "ecds_spec",
+    "ecds_comm"
+   ]
+  }
+ ]
+}

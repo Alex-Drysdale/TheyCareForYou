@@ -1,0 +1,437 @@
+{
+ "_meta": {
+  "period": "September 2026",
+  "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-CSV-Provisional.csv",
+  "landing_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/cancer-waiting-times/monthly-data-and-summaries/2026-27-monthly-cancer-waiting-times-statistics/",
+  "published": "2026-11-12",
+  "processed": "2026-12-06T21:50:55",
+  "status": "Provisional",
+  "england": {
+   "cancer_fds28": 76.2,
+   "cancer_62d": 70.7
+  },
+  "ipr_england": {
+   "cancer_fds28": 76.2,
+   "cancer_62d": 70.7
+  },
+  "method": {
+   "cancer_fds28": "Within / Total x 100 on the Provider-basis England 'Total' row, Standard_or_Item FDS, ALL CANCERS, ALL ROUTES.",
+   "cancer_62d": "Within / Total x 100 on the Provider-basis England 'Total' row, Standard_or_Item 62D, ALL CANCERS, ALL ROUTES, ALL MODALITIES."
+  },
+  "basis_note": "Trust codes use the Provider basis (62-day shared pathways split 0/0.5/1 by breach-allocation rules); ICB codes use the Commissioner basis.",
+  "missing_orgs": {
+   "G3Z1Q": "not in CWT data",
+   "NT402": "not in CWT data",
+   "NT238": "not in CWT data",
+   "NTPH1": "not in CWT data"
+  }
+ },
+ "RH5": {
+  "name": "SOMERSET NHS FOUNDATION TRUST",
+  "cancer_fds28": {
+   "value": 69.5,
+   "num": 2007,
+   "den": 2889,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Provider",
+     "Org_Code": "RH5",
+     "Standard_or_Item": "FDS",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 69.5
+   }
+  },
+  "cancer_62d": {
+   "value": 70.5,
+   "num": 243.5,
+   "den": 345.5,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Provider",
+     "Org_Code": "RH5",
+     "Standard_or_Item": "62D",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES",
+     "Treatment_Modality": "ALL MODALITIES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 70.5
+   }
+  }
+ },
+ "RD1": {
+  "name": "ROYAL UNITED HOSPITALS BATH NHS FOUNDATION TRUST",
+  "cancer_fds28": {
+   "value": 70.7,
+   "num": 1804,
+   "den": 2550,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Provider",
+     "Org_Code": "RD1",
+     "Standard_or_Item": "FDS",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 70.7
+   }
+  },
+  "cancer_62d": {
+   "value": 59.3,
+   "num": 139,
+   "den": 234.5,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Provider",
+     "Org_Code": "RD1",
+     "Standard_or_Item": "62D",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES",
+     "Treatment_Modality": "ALL MODALITIES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 59.3
+   }
+  }
+ },
+ "RA7": {
+  "name": "BRISTOL NHS FOUNDATION TRUST",
+  "cancer_fds28": {
+   "value": 78.3,
+   "num": 4004,
+   "den": 5113,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Provider",
+     "Org_Code": "RA7",
+     "Standard_or_Item": "FDS",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 78.3
+   }
+  },
+  "cancer_62d": {
+   "value": 72.9,
+   "num": 459.5,
+   "den": 630,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Provider",
+     "Org_Code": "RA7",
+     "Standard_or_Item": "62D",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES",
+     "Treatment_Modality": "ALL MODALITIES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 72.9
+   }
+  }
+ },
+ "QSL": {
+  "name": "NHS SOMERSET INTEGRATED CARE BOARD",
+  "cancer_fds28": {
+   "value": 69.5,
+   "num": 2216,
+   "den": 3190,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Commissioner",
+     "Org_Code": "QSL",
+     "Standard_or_Item": "FDS",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 69.5
+   }
+  },
+  "cancer_62d": {
+   "value": 68.8,
+   "num": 278,
+   "den": 404,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Commissioner",
+     "Org_Code": "QSL",
+     "Standard_or_Item": "62D",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES",
+     "Treatment_Modality": "ALL MODALITIES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 68.8
+   }
+  }
+ },
+ "QOX": {
+  "name": "NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE INTEGRATED CARE BOARD",
+  "cancer_fds28": {
+   "value": 69.2,
+   "num": 3465,
+   "den": 5009,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Commissioner",
+     "Org_Code": "QOX",
+     "Standard_or_Item": "FDS",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 69.2
+   }
+  },
+  "cancer_62d": {
+   "value": 60.1,
+   "num": 316,
+   "den": 526,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Commissioner",
+     "Org_Code": "QOX",
+     "Standard_or_Item": "62D",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES",
+     "Treatment_Modality": "ALL MODALITIES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 60.1
+   }
+  }
+ },
+ "QUY": {
+  "name": "NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE INTEGRATED CARE BOARD",
+  "cancer_fds28": {
+   "value": 78.6,
+   "num": 3960,
+   "den": 5039,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Commissioner",
+     "Org_Code": "QUY",
+     "Standard_or_Item": "FDS",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 78.6
+   }
+  },
+  "cancer_62d": {
+   "value": 72.6,
+   "num": 409,
+   "den": 563,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/cancer/cancer_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Basis": "Commissioner",
+     "Org_Code": "QUY",
+     "Standard_or_Item": "62D",
+     "Cancer_Type": "ALL CANCERS",
+     "Referral_Route_or_Stage": "ALL ROUTES",
+     "Treatment_Modality": "ALL MODALITIES"
+    },
+    "columns": [
+     "Within",
+     "Total"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Within"
+    ],
+    "den": [
+     "Total"
+    ],
+    "dp": 1,
+    "expect": 72.6
+   }
+  }
+ }
+}

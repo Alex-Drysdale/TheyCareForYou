@@ -25,7 +25,7 @@ def test_every_raw_file_has_a_maker(lineage):
     """No orphan raw files: each was downloaded by hand or written by a step."""
     made = {e["to"] for e in lineage["edges"]}
     orphans = [n["id"] for n in lineage["nodes"] if n["type"] in ("raw", "table") and n["id"] not in made
-               and n["path"] not in ("provenance.json", "raw/estate_outcodes.json")]
+               and n["path"] not in ("provenance.json", "raw/estate_outcodes.json", "metrics/registry.json")]
     assert orphans == []
 
 

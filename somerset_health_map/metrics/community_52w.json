@@ -1,0 +1,406 @@
+{
+ "id": "community_52w",
+ "title": "Waiting over a year for community care",
+ "one_line": "Share of referrals waiting for community health services (adult and children's) that have waited 52 weeks (365 days) or more.",
+ "published": "Monthly, NHS England, Community health services waiting lists (CHS SitRep); September 2026 data came out on 12 November 2026",
+ "sources": [
+  {
+   "id": "landing",
+   "label": "NHS England: Community health services waiting lists (statistics landing page)",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/community-health-services-waiting-lists/",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "xlsx",
+   "label": "NHS England: Community health services waiting lists 2026-27, September (xlsx)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Community-health-services-waiting-lists-2026-27-September.xlsx",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "actions",
+   "label": "NHS England: Community health services waiting times, actions to meet Medium term planning framework targets",
+   "url": "https://www.england.nhs.uk/long-read/community-health-services-waiting-times-actions-to-meet-targets/",
+   "publisher": "NHS England",
+   "date": "2026-03-30"
+  },
+  {
+   "id": "checklist",
+   "label": "NHS England: Community health services waiting times action checklists (PRN02287 ii)",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2026/03/prn02287-ii-community-health-services-waiting-times-action-checklists.docx",
+   "publisher": "NHS England",
+   "date": "2026-03-30"
+  },
+  {
+   "id": "rttguid",
+   "label": "NHS England: Recording and reporting RTT waiting times guidance v5.2, section 7 (community health services)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Recording-and-reporting-RTT-waiting-times-guidance-v5.2-Feb25.pdf",
+   "publisher": "NHS England",
+   "date": "2025-10-14"
+  },
+  {
+   "id": "dataplan",
+   "label": "NHS England: NHS Community Health Services Data Plan 2024/25 to 2026/27",
+   "url": "https://www.england.nhs.uk/long-read/nhs-community-health-services-data-plan-2024-25-to-2026-27-april-2024/",
+   "publisher": "NHS England",
+   "date": "2025-05-27"
+  },
+  {
+   "id": "nuffield",
+   "label": "Nuffield Trust (QualityWatch): How will waiting times in community health services affect the shift towards neighbourhood health?",
+   "url": "https://www.nuffieldtrust.org.uk/resource/how-will-waiting-times-in-community-health-services-affect-the-shift-towards-neighbourhood-health",
+   "publisher": "Nuffield Trust",
+   "date": "2025-10-16"
+  },
+  {
+   "id": "rcpch26",
+   "label": "RCPCH: Collaborative healthcare in England, one year on",
+   "url": "https://www.rcpch.ac.uk/news-events/news/2026-08/collaborative-healthcare-england-one-year",
+   "publisher": "Royal College of Paediatrics and Child Health",
+   "date": "2026-08-18"
+  },
+  {
+   "id": "hssib",
+   "label": "HSSIB: Care of children waiting for access to child health community services (investigation)",
+   "url": "https://www.hssib.org.uk/patient-safety-investigations/care-of-children-waiting-for-access-to-child-health-community-services/",
+   "publisher": "Health Services Safety Investigations Body",
+   "date": "2026-08-04"
+  },
+  {
+   "id": "hcrg",
+   "label": "HCRG Care Group: BSW Community Health",
+   "url": "https://www.hcrgcaregroup.com/?p=7191",
+   "publisher": "HCRG Care Group",
+   "date": "2026"
+  },
+  {
+   "id": "remedy",
+   "label": "BNSSG ICB Remedy: Children's community services",
+   "url": "https://remedy.bnssg.icb.nhs.uk/children-young-people/childrens-community-services/childrens-community-services",
+   "publisher": "NHS Bristol, North Somerset and South Gloucestershire ICB",
+   "date": "2026-01-05"
+  }
+ ],
+ "what": [
+  {
+   "text": "Share of referrals waiting for community health services that have waited 52 weeks or more: the 52-104 week (365-728 days) and over-104 week bands together.",
+   "src": [
+    "landing"
+   ]
+  },
+  {
+   "text": "England, September 2026: 7.0%, or 88,158 of 1,259,103 waits; 38,039 had waited over two years.",
+   "src": [
+    "xlsx"
+   ]
+  },
+  {
+   "text": "A wait runs from the service receiving the referral until treatment or care begins, a clinician decides none is needed, or the patient declines.",
+   "src": [
+    "nuffield"
+   ]
+  },
+  {
+   "text": "Includes all providers and both children's and adult services.",
+   "src": [
+    "landing",
+    "xlsx"
+   ]
+  },
+  {
+   "text": "No numeric national target: systems should have clear plans to eliminate waits over 52 weeks, prioritising the longest waits.",
+   "src": [
+    "actions"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Child waiting 365 days for a community paediatric appointment",
+   "verdict": "counts",
+   "why": "365 days is the first day of the 52-104 week band.",
+   "src": [
+    "landing"
+   ]
+  },
+  {
+   "case": "Adult waiting 364 days for podiatry",
+   "verdict": "does not count",
+   "why": "Still in the 18-52 week band (127-364 days).",
+   "src": [
+    "landing"
+   ]
+  },
+  {
+   "case": "Child who has waited three years for speech and language therapy",
+   "verdict": "counts",
+   "why": "Falls in the over-104 weeks band, part of over 52 weeks.",
+   "src": [
+    "landing"
+   ]
+  },
+  {
+   "case": "Patient already in treatment, waiting a year for a follow-up review",
+   "verdict": "does not count",
+   "why": "Patients receiving care and waiting for follow-up are not on the waiting list.",
+   "src": [
+    "nuffield"
+   ]
+  },
+  {
+   "case": "Child referred to consultant-led community paediatrics, waiting 60 weeks",
+   "verdict": "counts",
+   "why": "Consultant-led community pathways are reported in community datasets, not hospital RTT, since February 2024.",
+   "src": [
+    "rttguid",
+    "landing"
+   ]
+  },
+  {
+   "case": "Neurodevelopmental assessment delivered under CAMHS, waiting 70 weeks",
+   "verdict": "does not count",
+   "why": "These waits belong in mental health datasets, not the community SitRep.",
+   "src": [
+    "checklist"
+   ]
+  },
+  {
+   "case": "Child with two open referrals, both over a year old",
+   "verdict": "counts",
+   "why": "Counted twice: open referrals are counted, not unique patients.",
+   "src": [
+    "nuffield"
+   ]
+  },
+  {
+   "case": "Long-waiting patient removed after saying they no longer want care, with capacity and communication needs met",
+   "verdict": "does not count",
+   "why": "Guidance allows removal in those conditions, so the wait leaves the list.",
+   "src": [
+    "checklist"
+   ]
+  },
+  {
+   "case": "Provider reports a total for a service without week bands",
+   "verdict": "depends",
+   "why": "In this calculation the wait is in the total but in no band, so it can never count as over 52 weeks.",
+   "src": [
+    "xlsx"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Aggregate monthly provider returns (CHS SitRep) per service line, irrespective of how many ICBs or regions a provider serves.",
+   "src": [
+    "landing"
+   ]
+  },
+  {
+   "text": "Rapid turnaround, minimal validation; may not cover all services in some systems.",
+   "src": [
+    "landing",
+    "nuffield"
+   ]
+  },
+  {
+   "text": "The over-104 week band was added from the February 2025 publication.",
+   "src": [
+    "landing"
+   ]
+  },
+  {
+   "text": "Week bands may not add up to the total because some providers send totals only.",
+   "src": [
+    "xlsx"
+   ]
+  },
+  {
+   "text": "Collection is relatively manual; NHS England planned a record-level method for community waiting times.",
+   "src": [
+    "dataplan"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "Sirona (BNSSG community child health): 17.5% of waits over 52 weeks. 4,270 of its 4,287 year-plus waits are in community paediatrics.",
+   "src": [
+    "xlsx",
+    "remedy"
+   ],
+   "evidence": {
+    "label": "NLX community paediatrics waits over 52 weeks",
+    "raw": {
+     "file": "raw/community/community_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Organisation Code": "NLX",
+      "Service": "(CYP) Community paediatric service"
+     },
+     "columns": [
+      "Waiting >52-104 weeks",
+      "Waiting >104 weeks"
+     ]
+    },
+    "check": {
+     "type": "sum",
+     "columns": [
+      "Waiting >52-104 weeks",
+      "Waiting >104 weeks"
+     ],
+     "expect": 4270
+    }
+   }
+  },
+  {
+   "text": "Somerset NHS FT reports no waits over 52 weeks in any service line; its community paediatric list is 68.",
+   "src": [
+    "xlsx"
+   ],
+   "evidence": {
+    "label": "RH5 waits over 52 weeks, all service lines",
+    "raw": {
+     "file": "raw/community/community_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Organisation Code": "RH5"
+     },
+     "columns": [
+      "Waiting >52-104 weeks",
+      "Waiting >104 weeks"
+     ]
+    },
+    "check": {
+     "type": "sum",
+     "columns": [
+      "Waiting >52-104 weeks",
+      "Waiting >104 weeks"
+     ],
+     "expect": 0
+    }
+   }
+  },
+  {
+   "text": "The BSW ICB row is blank, though HCRG runs BSW community services. HCRG Care Services (NDA) files one return, 3.8% over 52 weeks, outside every South West ICB; the file can't show whether BSW waits are in it.",
+   "src": [
+    "xlsx",
+    "hcrg"
+   ],
+   "evidence": {
+    "label": "QOX service lines with a total",
+    "raw": {
+     "file": "raw/community/community_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Organisation Code": "QOX"
+     },
+     "columns": [
+      "Total waiting list"
+     ]
+    },
+    "check": {
+     "type": "count_values",
+     "column": "Total waiting list",
+     "expect": 0
+    }
+   }
+  },
+  {
+   "text": "Children carry the long waits: England CYP 27.2% over 52 weeks against 0.6% for adults (September 2026).",
+   "src": [
+    "xlsx",
+    "rcpch26"
+   ]
+  },
+  {
+   "text": "Nuffield found 88% of children's year-plus waits were in community paediatrics, partly driven by autism and ADHD assessment demand.",
+   "src": [
+    "nuffield"
+   ]
+  },
+  {
+   "text": "Moving community paediatrics out of RTT in February 2024 brought long paediatric waits into this series: a break, not a sudden rise.",
+   "src": [
+    "landing",
+    "rttguid"
+   ]
+  },
+  {
+   "text": "Errors: November 2024 timeseries tabs double counted a provider (4,013); January 2024 missed late resubmissions (about 7,000).",
+   "src": [
+    "landing"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "Clinical validation that prioritises patients waiting over 104 and 52 weeks, with risk stratification for those likely to deteriorate.",
+   "src": [
+    "checklist"
+   ]
+  },
+  {
+   "text": "Systems should set measurable local ambitions for reducing waits over 52 weeks.",
+   "src": [
+    "actions"
+   ]
+  },
+  {
+   "text": "Children's long waits need sustained, long-term effort; NHS England plans service-line action lists, starting with the longest waits.",
+   "src": [
+    "actions"
+   ]
+  },
+  {
+   "text": "Support people while they wait: information at referral, self-management resources, routine risk monitoring.",
+   "src": [
+    "checklist"
+   ]
+  },
+  {
+   "text": "HSSIB is investigating how risks to children on long community waits are owned and managed.",
+   "src": [
+    "hssib"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "Validation and contact exercises can remove long waiters. Are removals of over-52-week waits audited against the communication-needs rule?",
+   "kind": "possible",
+   "src": [
+    "checklist"
+   ]
+  },
+  {
+   "text": "Could a first contact that is not really treatment be recorded as care starting, ending a year-long wait?",
+   "kind": "possible",
+   "src": [
+    "nuffield"
+   ]
+  },
+  {
+   "text": "Long paediatric waits could be reclassified into a mental health service and leave this dataset. Would anyone notice?",
+   "kind": "possible",
+   "src": [
+    "checklist"
+   ]
+  },
+  {
+   "text": "The definition would allow week bands to be left blank; unbanded waits can never count as over 52 weeks. How large is that gap locally?",
+   "kind": "possible",
+   "src": [
+    "xlsx"
+   ]
+  },
+  {
+   "text": "Merging multiple referrals into one pathway is encouraged. Could it reset clocks, or only reduce the count?",
+   "kind": "possible",
+   "src": [
+    "checklist"
+   ]
+  }
+ ]
+}

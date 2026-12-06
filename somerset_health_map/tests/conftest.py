@@ -18,7 +18,14 @@ import pytest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-PORT = int(os.environ.get("TEST_PORT", "8799"))
+def _free_port():
+    import socket
+    with socket.socket() as so:
+        so.bind(("127.0.0.1", 0))
+        return so.getsockname()[1]
+
+
+PORT = int(os.environ.get("TEST_PORT") or _free_port())  # each run gets its own server, so parallel runs can't share a stale one
 
 
 def page_const(name):
@@ -111,14 +118,10 @@ def run_check(c, rows):
 @pytest.fixture(scope="session")
 def server():
     url = f"http://127.0.0.1:{PORT}"
-    try:  # reuse one already running on the test port
-        urllib.request.urlopen(url + "/api/status", timeout=2)
-        yield url
-        return
-    except OSError:
-        pass
     env = {**os.environ, "PORT": str(PORT)}
-    proc = subprocess.Popen([sys.executable, "chat_server.py"], cwd=ROOT, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    import tempfile
+    log = tempfile.TemporaryFile()  # not a pipe: an unread pipe fills up and blocks the server
+    proc = subprocess.Popen([sys.executable, "chat_server.py"], cwd=ROOT, env=env, stdout=log, stderr=subprocess.STDOUT)
     deadline = time.time() + 180
     while time.time() < deadline:
         try:
@@ -126,7 +129,8 @@ def server():
             break
         except OSError:
             if proc.poll() is not None:
-                raise RuntimeError("chat_server.py exited: " + proc.stderr.read().decode()[-2000:])
+                log.seek(0)
+                raise RuntimeError("chat_server.py exited: " + log.read().decode(errors="replace")[-2000:])
             time.sleep(1)
     else:
         proc.kill()

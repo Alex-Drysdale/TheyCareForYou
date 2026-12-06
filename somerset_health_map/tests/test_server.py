@@ -80,3 +80,24 @@ def test_public_files_are_served(server, path):
 def test_chat_answers_with_tools(server):
     code, r = post_json(server + "/api/chat", {"messages": [{"role": "user", "content": "How many patients are waiting at RD1 in total (all specialties)?"}]})
     assert code == 200 and r["steps"] and "42,853" in r["reply"].replace(" ", "")
+
+
+def test_scorecard_tool_for_sulis(server):
+    code, r = tool(server, "hospital_scorecard", hospital="Sulis Hospital Bath")
+    assert code == 200 and r["provider_code"] == "G3Z1Q"
+    ae = next(m for m in r["metrics"] if m["metric"] == "ae_4h")
+    assert ae["status"] == "not reported"
+
+
+def test_metric_page_tool(server):
+    code, r = tool(server, "metric_page", metric_id="corridor_ed", sections=["gaming"])
+    assert code == 200 and r["gaming"] and r["sources"]
+
+
+@pytest.mark.skipif(os.environ.get("RUN_LLM_TESTS") != "1", reason="calls the AI and costs money; set RUN_LLM_TESTS=1")
+def test_agent_answers_sulis_failing_question(server):
+    code, r = post_json(server + "/api/chat", {"messages": [{"role": "user", "content": "Why is Sulis hospital failing? Which metrics does it fail on?"}]})
+    names = [s.get("tool") or s.get("name") for s in r["steps"]]
+    assert code == 200 and "hospital_scorecard" in str(names)
+    text = r["reply"]
+    assert "68.2" in text and "57.7" not in text   # its own RTT figure; never RUH's A&E figure

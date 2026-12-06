@@ -39,23 +39,23 @@
   ],
   [
    "raw",
-   23
+   37
   ],
   [
    "rule",
-   13
+   20
   ],
   [
    "source",
-   7
+   14
   ],
   [
    "step",
-   9
+   16
   ],
   [
    "table",
-   8
+   16
   ],
   [
    "view",
@@ -76,8 +76,19 @@
   "ask-rtt"
  ],
  "metrics": [
+  "adult_mh_paired",
   "ae_4h",
+  "amb_999",
+  "amb_cat2",
+  "cancer_62d",
+  "cancer_fds28",
+  "community_18w",
+  "community_52w",
   "corridor_ed",
+  "cyp_mh_104w",
+  "diag_6w",
+  "ed_12h",
+  "lda_long_stay",
   "rtt_18w"
  ]
 }

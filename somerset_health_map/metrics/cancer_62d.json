@@ -1,0 +1,447 @@
+{
+ "id": "cancer_62d",
+ "title": "Cancer: 62-day combined standard",
+ "one_line": "Share of people starting first definitive cancer treatment within 62 days of an urgent referral, screening referral or consultant upgrade.",
+ "published": "Monthly, NHS England, Cancer Waiting Times (provider returns via SDCS)",
+ "sources": [
+  {
+   "id": "guid",
+   "label": "NHS England: National cancer waiting times monitoring dataset guidance, version 12.1",
+   "url": "https://www.england.nhs.uk/long-read/national-cancer-waiting-times-monitoring-dataset-guidance/",
+   "publisher": "NHS England",
+   "date": "2025-04-09"
+  },
+  {
+   "id": "rel",
+   "label": "NHS England: Cancer Waiting Times statistical release, September 2026, provider based, provisional",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Cancer-Waiting-Times-Statistical-Release-September-2026-Provider-based-Provisional.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "csv",
+   "label": "NHS England: September 2026 Monthly Combined CSV (provisional)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-CSV-Provisional.csv",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "dqm",
+   "label": "NHS England: Cancer Waiting Times data quality and methods",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Data-Quality-and-Methods-CWT-publication.pdf",
+   "publisher": "NHS England",
+   "date": "2025-10"
+  },
+  {
+   "id": "osr",
+   "label": "Office for Statistics Regulation: assessment of statistics about cancer waiting times in England",
+   "url": "https://osr.statisticsauthority.gov.uk/publication/statistics-about-cancer-waiting-times-in-england/",
+   "publisher": "Office for Statistics Regulation",
+   "date": "2025-06-19"
+  },
+  {
+   "id": "crs",
+   "label": "NHS England: Cancer waiting times review, models of care and measurement, consultation response",
+   "url": "https://www.england.nhs.uk/long-read/cancer-waiting-times-review/",
+   "publisher": "NHS England",
+   "date": "2023-09-25"
+  },
+  {
+   "id": "nuf",
+   "label": "Nuffield Trust QualityWatch: Cancer waiting time targets",
+   "url": "https://www.nuffieldtrust.org.uk/resource/cancer-waiting-time-targets",
+   "publisher": "Nuffield Trust",
+   "date": "2026-06-25"
+  },
+  {
+   "id": "alloc",
+   "label": "NHS England and NHS Improvement: National Cancer Breach Allocation Guidance",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2016/03/cancr-brch-allocatn-guid-2016.pdf",
+   "publisher": "NHS England and NHS Improvement",
+   "date": "2016-04"
+  },
+  {
+   "id": "cqc",
+   "label": "CQC: Care Quality Commission recommends Essex hospital trust is put into special measures",
+   "url": "https://www.cqc.org.uk/news/releases/care-quality-commission-recommends-essex-hospital-trust-put-special-measures",
+   "publisher": "Care Quality Commission",
+   "date": "2013-11-05"
+  },
+  {
+   "id": "colch",
+   "label": "GOV.UK (Monitor): Independent investigation finds no individuals bullied into changing cancer target data at Colchester Hospital",
+   "url": "https://www.gov.uk/government/news/independent-investigation-finds-no-individuals-bullied-into-changing-cancer-target-data-at-colchester-hospital",
+   "publisher": "Monitor",
+   "date": "2014-12-17"
+  }
+ ],
+ "what": [
+  {
+   "text": "Measures the share of people who start first definitive treatment within 62 days of an urgent suspected cancer, breast symptomatic or screening referral, or a consultant upgrade.",
+   "src": [
+    "rel"
+   ]
+  },
+  {
+   "text": "The operational standard is 85%.",
+   "src": [
+    "rel"
+   ]
+  },
+  {
+   "text": "Combined in October 2023 from separate 62-day measures, so the same expectation applies whatever the route or treatment type.",
+   "src": [
+    "crs"
+   ]
+  },
+  {
+   "text": "The clock stops at first definitive treatment: the start of treatment aimed at removing, eradicating or shrinking the cancer.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "After a consultant upgrade the clock starts on the upgrade date, not the date of the original referral.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "England, September 2026: 70.7% of 30,522 people treated began within 62 days, down from 71.9% in August.",
+   "src": [
+    "rel"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Urgent suspected cancer referral, surgery on day 60 at the same trust",
+   "verdict": "counts",
+   "why": "A first definitive treatment within 62 days of referral; counts as within standard.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Urgent referral finds a recurrence of a cancer already treated",
+   "verdict": "does not count",
+   "why": "Recurrences fall under the 31-day standard as subsequent treatment, not the 62-day standard.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Routine referral, consultant suspects cancer and upgrades the patient",
+   "verdict": "counts",
+   "why": "Counts from the upgrade date, and only if a new cancer is diagnosed and treated.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient misses a first appointment booked with proper notice",
+   "verdict": "counts",
+   "why": "Counts, but the time from referral to rebooking can be deducted as a first-seen adjustment.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "After agreeing treatment, patient asks to wait until after a holiday",
+   "verdict": "counts",
+   "why": "Counts with a patient-choice adjustment from the decision to treat to the chosen date.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient told to stop smoking or do prehabilitation before surgery",
+   "verdict": "counts",
+   "why": "No adjustment; the clock keeps running. The 85% threshold allows for such cases.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient declines an earlier date offered at a different hospital",
+   "verdict": "counts",
+   "why": "No adjustment can be taken when the offer was at another provider.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Transferred to a second trust on day 30, treated there on day 55",
+   "verdict": "depends",
+   "why": "Counts once nationally; at trust level half a patient, within standard, goes to each trust.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Transferred on day 45, treated 20 days later on day 65",
+   "verdict": "depends",
+   "why": "A breach. Late transfer and treatment within 24 days of it: the whole breach goes to the referring trust.",
+   "src": [
+    "guid"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "An inter-provider transfer is recorded only when responsibility for care formally moves; a referral just for a test or MDT opinion is not one.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Shared pathways are split at the last transfer. If it happens by day 38 and treatment is within 62 days, each trust gets half a patient, within standard.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Transfer by day 38 but treated after day 62: the treating trust takes the whole breach. Transfer after day 38 but treated within 62: the treating trust gets the whole success.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Transfer after day 38 and treatment more than 24 days after it: half the breach to each trust. Within 24 days: all of it to the referring trust.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "With several transfers, the investigating trust is chosen by pathway length before the same split rules apply.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Records with no first-seen provider are dropped from the 62-day figures; in September 2026 that cut national 62-day activity by an estimated 0.41%.",
+   "src": [
+    "rel"
+   ]
+  },
+  {
+   "text": "NHS England validates transfer records between trusts as one of its checks against misreporting.",
+   "src": [
+    "dqm"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "Somerset FT's 62-day total for September 2026 is 345.5 patients. The half patient comes from pathways shared with another trust.",
+   "src": [
+    "csv",
+    "guid"
+   ],
+   "evidence": {
+    "label": "RH5 62-day total (Provider basis)",
+    "raw": {
+     "file": "raw/cancer/cancer_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Basis": "Provider",
+      "Org_Code": "RH5",
+      "Standard_or_Item": "62D",
+      "Cancer_Type": "ALL CANCERS",
+      "Treatment_Modality": "ALL MODALITIES",
+      "Referral_Route_or_Stage": "ALL ROUTES"
+     },
+     "columns": [
+      "Total",
+      "Within",
+      "After"
+     ]
+    },
+    "check": {
+     "type": "equals",
+     "column": "Total",
+     "expect": "345.5"
+    }
+   }
+  },
+  {
+   "text": "Royal United Hospitals Bath (RD1) treated 47.7% of urgent suspected cancer referrals within 62 days.",
+   "src": [
+    "csv"
+   ],
+   "evidence": {
+    "label": "RD1 62-day, urgent suspected cancer route",
+    "raw": {
+     "file": "raw/cancer/cancer_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Basis": "Provider",
+      "Org_Code": "RD1",
+      "Standard_or_Item": "62D",
+      "Cancer_Type": "ALL CANCERS",
+      "Treatment_Modality": "ALL MODALITIES",
+      "Referral_Route_or_Stage": "Urgent Suspected Cancer"
+     },
+     "columns": [
+      "Within",
+      "Total"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Within"
+     ],
+     "den": [
+      "Total"
+     ],
+     "dp": 1,
+     "expect": 47.7
+    }
+   }
+  },
+  {
+   "text": "RD1's consultant upgrades reached 84.4%; their clock starts later, at the upgrade. The route mix moves a trust's headline.",
+   "src": [
+    "csv",
+    "guid"
+   ],
+   "evidence": {
+    "label": "RD1 62-day, consultant upgrade route",
+    "raw": {
+     "file": "raw/cancer/cancer_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Basis": "Provider",
+      "Org_Code": "RD1",
+      "Standard_or_Item": "62D",
+      "Cancer_Type": "ALL CANCERS",
+      "Treatment_Modality": "ALL MODALITIES",
+      "Referral_Route_or_Stage": "Consultant Upgrade"
+     },
+     "columns": [
+      "Within",
+      "Total"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Within"
+     ],
+     "den": [
+      "Total"
+     ],
+     "dp": 1,
+     "expect": 84.4
+    }
+   }
+  },
+  {
+   "text": "ICB rows count each patient once against the patient's ICB: Somerset ICB 68.8% on 404 patients against Somerset FT 70.5% on 345.5.",
+   "src": [
+    "csv"
+   ]
+  },
+  {
+   "text": "In 2016 about 15% of 62-day pathways were shared, took up to 50% longer, and made up a third of all breaches.",
+   "src": [
+    "alloc"
+   ]
+  },
+  {
+   "text": "Specialist centres get many late referrals, sometimes past day 62. Before reallocation they shared those breaches automatically.",
+   "src": [
+    "alloc"
+   ]
+  },
+  {
+   "text": "Figures before October 2023 measure different standards and are not directly comparable.",
+   "src": [
+    "dqm"
+   ]
+  },
+  {
+   "text": "OSR found little published information on data quality and methods; the statistics were not accredited when assessed in 2025.",
+   "src": [
+    "osr"
+   ]
+  },
+  {
+   "text": "Nationally the 62-day standard has not been met; Nuffield Trust puts April 2026 at 72% against an interim 80% objective for March 2027.",
+   "src": [
+    "nuf"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "Agree day 38 as the single latest handover date from referring to treating trust, leaving 24 days to treat.",
+   "src": [
+    "alloc"
+   ]
+  },
+  {
+   "text": "Have local breach allocation policies and shared transfer data so each trust can see where delay occurs on the whole pathway.",
+   "src": [
+    "alloc"
+   ]
+  },
+  {
+   "text": "Send a complete transfer form with results and imaging; the receiving trust should acknowledge or ask for more within one working day.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Faster diagnosis upstream helps: straight-to-test pathways skip a first outpatient appointment.",
+   "src": [
+    "crs"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "CQC found Colchester's cancer waiting-time records did not match patient notes, and staff said they were pressured to change data (2013).",
+   "kind": "documented",
+   "src": [
+    "cqc"
+   ]
+  },
+  {
+   "text": "A 2014 investigation at Colchester found data changes a manager could not adequately explain, but no evidence of an instruction to manipulate.",
+   "kind": "documented",
+   "src": [
+    "colch"
+   ]
+  },
+  {
+   "text": "Could a receiving trust delay recording a transfer until information is complete, moving a breach to the referring trust? The guidance allows this delay when information is missing.",
+   "kind": "possible",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Could a minor procedure be recorded as first definitive treatment to stop the clock? Tumour-specific rules say which procedures qualify.",
+   "kind": "possible",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Could prehabilitation or lifestyle advice be recorded as urgent treatment of another condition to take an adjustment? The guidance rules this out.",
+   "kind": "possible",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Could active monitoring be recorded before cancer is confirmed? The guidance says it applies only to confirmed cancers.",
+   "kind": "possible",
+   "src": [
+    "guid"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "id": "lda_long_stay",
+ "title": "Learning disability and autism: inpatients with the longest stays",
+ "one_line": "Share of people with a learning disability and autistic people in mental health hospital at month end whose total stay is very long for their group.",
+ "published": "Monthly, NHS England Digital, Learning Disability Services Monthly Statistics (Assuring Transformation, table 5.7)",
+ "sources": [
+  {
+   "id": "ipr",
+   "label": "NHS England Board: Integrated Performance Report, November 2026",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "pub",
+   "label": "NHS England Digital: Learning Disability Services Monthly Statistics, AT: September 2026, MHSDS: August 2026",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-september-2026-mhsds-august-2026",
+   "publisher": "NHS England Digital",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "t57",
+   "label": "NHS England Digital: AT data tables, September 2026 (table 5.7 and notes)",
+   "url": "https://files.digital.nhs.uk/84/A3DE98/LD_AT_DataTables_Sep2026.xlsx",
+   "publisher": "NHS England Digital",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "bg",
+   "label": "NHS England Digital: About the Assuring Transformation dataset (September 2026 release)",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-september-2026-mhsds-august-2026/background---at",
+   "publisher": "NHS England Digital",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "dq",
+   "label": "NHS England Digital: Data quality statement - AT (September 2026 release)",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-september-2026-mhsds-august-2026/data-quality---at",
+   "publisher": "NHS England Digital",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "app",
+   "label": "NHS England Digital: Appendices - AT (September 2026 release)",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-september-2026-mhsds-august-2026/appendices---at",
+   "publisher": "NHS England Digital",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "sum",
+   "label": "NHS England Digital: Summary findings from the AT dataset, September 2026",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-september-2026-mhsds-august-2026/summary-report---at",
+   "publisher": "NHS England Digital",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "nof",
+   "label": "NHS England: NHS Oversight Framework 2026/27",
+   "url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
+   "publisher": "NHS England",
+   "date": "2026-06-11"
+  },
+  {
+   "id": "acute",
+   "label": "NHS England: National guidance to support ICBs to commission acute mental health inpatient services for adults with a learning disability and autistic adults",
+   "url": "https://www.england.nhs.uk/long-read/national-guidance-to-support-integrated-care-boards-to-commission-acute-mental-health-inpatient-services-for-adults-with-a-learning-disability-and-autistic-adults/",
+   "publisher": "NHS England",
+   "date": "2023-11-23 (updated 2024-02-08)"
+  }
+ ],
+ "what": [
+  {
+   "text": "Of people with a learning disability and autistic people in hospital at month end, the percentage with a very long total stay.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "text": "Very long means 9 months or more for under-18s, 2 years or more for adults not under restrictions, and 5 years or more for restricted adults.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "text": "England was 44.2% in September 2026, up 0.2 points on August and below April's 45.4%. The measure is new.",
+   "src": [
+    "ipr"
+   ]
+  },
+  {
+   "text": "It comes from Assuring Transformation, a commissioner return set up after Winterbourne View to track people with a learning disability and autistic people in hospital.",
+   "src": [
+    "bg"
+   ]
+  },
+  {
+   "text": "It is a contextual metric for ICBs in the NHS Oversight Framework 2026/27: reported, but not scored.",
+   "src": [
+    "nof"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Adult, not under a restriction order, in hospital continuously for 3 years",
+   "verdict": "counts",
+   "why": "Over the 2-year threshold for unrestricted adults.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "case": "Adult, not restricted, in hospital for 18 months",
+   "verdict": "does not count",
+   "why": "Under 2 years: in the denominator only.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "case": "Adult on a section 41 restriction order, in hospital for 4 years",
+   "verdict": "does not count",
+   "why": "Restricted adults count only from 5 years.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "case": "Restricted adult (section 41 or 49) in hospital for 6 years",
+   "verdict": "counts",
+   "why": "Over the 5-year threshold for restricted adults.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "case": "16-year-old in hospital for 10 months",
+   "verdict": "counts",
+   "why": "Under-18s count from 9 months.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "case": "Adult moved between two hospitals with no gap, 30 months in total",
+   "verdict": "counts",
+   "why": "Contiguous episodes are joined into one spell, so total stay runs from the first admission.",
+   "src": [
+    "t57",
+    "sum"
+   ]
+  },
+  {
+   "case": "Patient on extended section 17 leave who cannot be discharged because of a court judgment",
+   "verdict": "does not count",
+   "why": "Since November 2024 such patients are excluded from inpatient counts.",
+   "src": [
+    "dq"
+   ]
+  },
+  {
+   "case": "Long-stay patient commissioned by a provider collaborative",
+   "verdict": "depends",
+   "why": "Counted under the originating ICB where recorded; if only the collaborative is known, only in the England total.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "case": "Autistic adult in a general mental illness bed, 3 years",
+   "verdict": "counts",
+   "why": "AT covers people with a diagnosed or understood learning disability or autism in mental illness beds as well as learning disability beds.",
+   "src": [
+    "bg",
+    "t57"
+   ]
+  },
+  {
+   "case": "Person discharged after 4 years last month",
+   "verdict": "does not count",
+   "why": "Only people still in hospital at month end are counted.",
+   "src": [
+    "t57"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Sub-ICBs, commissioning support units, hubs and provider collaboratives keep each patient's record up to date on a live system (the Clinical Audit Platform).",
+   "src": [
+    "bg",
+    "dq"
+   ]
+  },
+  {
+   "text": "NHS England takes a snapshot at the end of each month. If a commissioner changes nothing, the data held is assumed accurate.",
+   "src": [
+    "dq"
+   ]
+  },
+  {
+   "text": "Total stay runs from the first admission to any hospital in the continuous period, using the admission dates recorded in each episode.",
+   "src": [
+    "t57",
+    "sum"
+   ]
+  },
+  {
+   "text": "Restricted means held under a section 41 restriction order or a section 49 restriction direction.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "text": "Table 5.7 is the original monthly cut and is not revised later, unlike the refreshed tables.",
+   "src": [
+    "t57",
+    "bg"
+   ]
+  },
+  {
+   "text": "Counts under 5 are suppressed and others rounded to the nearest 5; percentages use unrounded counts and are rounded to whole numbers.",
+   "src": [
+    "app"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "AT counted 2,115 inpatients at the end of September 2026; MHSDS, a provider return, counted 3,995 at the end of August. The two sources do not match.",
+   "src": [
+    "pub"
+   ]
+  },
+  {
+   "text": "BNSSG ICB was 59% in September 2026, Somerset ICB 31% and BSW ICB 46%, against England's 44.2%. Local numbers are small (15 to 35 people).",
+   "src": [
+    "t57"
+   ],
+   "evidence": {
+    "label": "QUY published proportion, Sep 2026",
+    "raw": {
+     "file": "raw/lda/lda_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Org code": "QUY",
+      "Measure": "Current inpatients with the longest lengths of stay",
+      "Month": "2026-09"
+     },
+     "columns": [
+      "Org code",
+      "Month",
+      "Numerator",
+      "Denominator",
+      "Proportion"
+     ]
+    },
+    "check": {
+     "type": "equals",
+     "column": "Proportion",
+     "expect": "59"
+    }
+   }
+  },
+  {
+   "text": "Rounding to 5 matters locally: BNSSG's published 20 of 30 gives 66.7%, but the published share is 59%, from unrounded counts.",
+   "src": [
+    "app"
+   ],
+   "evidence": {
+    "label": "QUY rounded counts ratio",
+    "raw": {
+     "file": "raw/lda/lda_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Org code": "QUY",
+      "Measure": "Current inpatients with the longest lengths of stay",
+      "Month": "2026-09"
+     },
+     "columns": [
+      "Org code",
+      "Month",
+      "Numerator",
+      "Denominator",
+      "Proportion"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Numerator"
+     ],
+     "den": [
+      "Denominator"
+     ],
+     "dp": 1,
+     "expect": 66.7
+    }
+   }
+  },
+  {
+   "text": "England's 935 of 2,115 gives 44.2%, matching the IPR; the table itself shows 44 because it rounds percentages to whole numbers.",
+   "src": [
+    "t57",
+    "ipr"
+   ],
+   "evidence": {
+    "label": "England rounded counts ratio, Sep 2026",
+    "raw": {
+     "file": "raw/lda/lda_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Org code": "England",
+      "Measure": "Current inpatients with the longest lengths of stay",
+      "Month": "2026-09"
+     },
+     "columns": [
+      "Org code",
+      "Month",
+      "Numerator",
+      "Denominator",
+      "Proportion"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Numerator"
+     ],
+     "den": [
+      "Denominator"
+     ],
+     "dp": 1,
+     "expect": 44.2
+    }
+   }
+  },
+  {
+   "text": "The headline AT figure, 48% in hospital over 2 years, is a different measure: one threshold for everyone.",
+   "src": [
+    "sum"
+   ]
+  },
+  {
+   "text": "Patients placed by hubs or provider collaboratives without an originating ICB appear only in the England total, so ICB figures can miss some local people.",
+   "src": [
+    "t57"
+   ]
+  },
+  {
+   "text": "From April 2026 six new ICBs were formed and Frimley split, so some ICB time series restart.",
+   "src": [
+    "dq"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "Plan discharge from admission or before, and keep any stay as short as possible.",
+   "src": [
+    "acute"
+   ]
+  },
+  {
+   "text": "Each discharge plan should say whether the person belongs on the local dynamic support register and where they are on the 12-point discharge plan from the C(E)TR policy.",
+   "src": [
+    "acute"
+   ]
+  },
+  {
+   "text": "NHS England plans a revised dynamic support register and C(E)TR policy in Q3 2026/27, and national C(E)TR panel training from Q4.",
+   "src": [
+    "ipr"
+   ]
+  },
+  {
+   "text": "Commissioners should keep AT records current; NHS England assumes unchanged records are accurate.",
+   "src": [
+    "dq"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "Total stay covers one continuous period; only a same-day move counts as a transfer, anything else is a readmission. Could a brief discharge and readmission reset a long stay?",
+   "kind": "possible",
+   "src": [
+    "sum",
+    "t57"
+   ]
+  },
+  {
+   "text": "Patients on extended section 17 leave tied to a court judgment are excluded. Is the use of that category checked?",
+   "kind": "possible",
+   "src": [
+    "dq"
+   ]
+  },
+  {
+   "text": "AT relies on commissioners updating records. Could out-of-date admission dates or restriction status move someone across a threshold unnoticed?",
+   "kind": "possible",
+   "src": [
+    "dq",
+    "t57"
+   ]
+  },
+  {
+   "text": "Moving a patient to a setting outside AT's hospital-bed scope removes them from the count. Is the new setting really community care?",
+   "kind": "possible",
+   "src": [
+    "bg"
+   ]
+  }
+ ]
+}

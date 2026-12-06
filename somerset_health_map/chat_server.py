@@ -38,7 +38,7 @@ MAX_ROWS_OUT = 200
 
 ROOT = HERE.parent
 STEP = {"id": "chat", "label": "chat_server.py", "does": "Load the tables for the Ask the data tab; the AI queries them with read-only tools",
-        "inputs": ["raw/rtt_full_extract_sep26.zip", "raw/ae/ae_sep26.csv", "raw/ae/ae_oct26.csv", "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv", "raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv", "raw/mh/mhsds_sep26_performance.zip",
+        "inputs": ["metrics/registry.json", "diagnostics.json", "cancer.json", "community.json", "ed12h.json", "ambulance.json", "mhaccess.json", "lda.json", "raw/rtt_full_extract_sep26.zip", "raw/ae/ae_sep26.csv", "raw/ae/ae_oct26.csv", "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv", "raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv", "raw/mh/mhsds_sep26_performance.zip",
                    "places.json", "estate.json", "raw/complaints_gp_rows.csv", "raw/complaints_hospital_site_rows.csv", "raw/complaints_hospital_org_rows.csv"],
         "outputs": ["view:Ask the data"]}
 DATASETS = {}  # id -> {"df", "title", "file", "period", "notes", "default_columns"}
@@ -482,7 +482,40 @@ def _schema(props=None, required=None):
     return {"type": "object", "properties": {**DS_PROP, **(props or {})}, "required": ["dataset"] + (required or [])}
 
 
+import scorecard as _sc
+
+
+def t_list_metrics():
+    reg = _sc.registry()
+    have = {f.stem for f in (HERE / "metrics").glob("*.json")}
+    return {"source": reg["ipr"], "metrics": [{"id": m["id"], "area": m["area"], "name": m["name"], "measured_at": m["measured_at"],
+            "england": m.get("england_display") or m["england"], "period": m["period"], "page": m["page"] if m["page"] in have else None} for m in reg["metrics"]]}
+
+
+def t_hospital_scorecard(hospital):
+    r = _sc.scorecard(hospital)
+    if "error" in r:
+        raise ToolError(r["error"] + ". Options: " + ", ".join(r["options"][:30]))
+    for m in r["metrics"]:
+        m.pop("raw", None); m.pop("check", None)
+    return r
+
+
+def t_metric_page(metric_id, sections=None):
+    r = _sc.metric_page(metric_id, sections)
+    if "error" in r:
+        raise ToolError(r["error"] + ". Pages: " + ", ".join(r["available"]))
+    return r
+
+
 TOOLS = {
+    "list_metrics": (t_list_metrics, "The NHS England performance report's 'Access to services' metrics (plus corridor care): id, who is measured, England figure and period, and whether a researched explainer page exists.",
+                     {"type": "object", "properties": {}}),
+    "hospital_scorecard": (t_hospital_scorecard, "For one hospital on the map: every access metric with the hospital's (or its trust's, or its area body's) figure, England's figure, and a computed verdict (better/worse than England). Says when a metric is not reported for that provider. Use for 'how is X doing' and 'why is X failing'.",
+                           {"type": "object", "properties": {"hospital": {"type": "string", "description": "Hospital name, e.g. 'Sulis Hospital Bath' or 'Musgrove'"}}, "required": ["hospital"]}),
+    "metric_page": (t_metric_page, "Researched, sourced explainer for one metric: what it is, what counts, how it is recorded, how recording differs between places, how it can be gamed (documented vs possible) and how to improve it. Every item has source ids; sources listed with URLs.",
+                    {"type": "object", "properties": {"metric_id": {"type": "string", "description": "Page id from list_metrics / hospital_scorecard (e.g. ae_4h, rtt_18w, corridor_ed)"},
+                     "sections": {"type": "array", "items": {"type": "string", "enum": ["what", "counts", "recorded", "differs", "improve", "gaming"]}}}, "required": ["metric_id"]}),
     "list_datasets": (t_list_datasets, "List every dataset you can query, with its id, period and size.", {"type": "object", "properties": {}}),
     "dataset_info": (t_dataset_info, "What a dataset is, where it comes from, and how to read its columns (pitfalls included). Call this before first using a dataset.",
                      _schema()),
@@ -531,7 +564,10 @@ How to answer:
 - Point out data pitfalls when relevant: double counting (RTT C_999 Total rows; MHSDS mixing measures or breakdowns), rows vs patients, trust-level not site-level, one month only, provisional data.
 - If a tool returns a warning, take it seriously and fix the query.
 - If a question can't be answered from these datasets, say so and say what data would be needed. Facts about the NHS that are not in the data should be labelled as general knowledge, not presented as coming from the data.
-- Charts returned by tools are shown to the user automatically; refer to them rather than repeating every value."""
+- Charts returned by tools are shown to the user automatically; refer to them rather than repeating every value.
+
+""" + (HERE / "agent" / "instructions.md").read_text(encoding="utf-8") + 2 * chr(10) + (2 * chr(10)).join(
+    f.read_text(encoding="utf-8") for f in sorted((HERE / "agent" / "skills").glob("*.md")))
 
 
 def openrouter_key():

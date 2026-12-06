@@ -1,0 +1,97 @@
+Org code,Org name,Measure,Month,Numerator,Denominator,Proportion
+England,England,Current inpatients with the longest lengths of stay,2026-04,955,2105,45
+England,England,Current inpatients with the longest lengths of stay,2026-05,955,2130,45
+England,England,Current inpatients with the longest lengths of stay,2026-06,950,2150,44
+England,England,Current inpatients with the longest lengths of stay,2026-07,945,2115,45
+England,England,Current inpatients with the longest lengths of stay,2026-08,935,2125,44
+England,England,Current inpatients with the longest lengths of stay,2026-09,935,2115,44
+England,England,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-04,595,1385,43
+England,England,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-05,590,1395,42
+England,England,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-06,585,1405,42
+England,England,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-07,575,1370,42
+England,England,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-08,570,1385,41
+England,England,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-09,570,1375,41
+England,England,Current adult restricted inpatients with lengths of stay of 5+ years,2026-04,305,520,59
+England,England,Current adult restricted inpatients with lengths of stay of 5+ years,2026-05,310,525,59
+England,England,Current adult restricted inpatients with lengths of stay of 5+ years,2026-06,310,525,59
+England,England,Current adult restricted inpatients with lengths of stay of 5+ years,2026-07,310,530,58
+England,England,Current adult restricted inpatients with lengths of stay of 5+ years,2026-08,310,530,58
+England,England,Current adult restricted inpatients with lengths of stay of 5+ years,2026-09,310,525,60
+England,England,Current under 18 inpatients with lengths of stay of 9+ months,2026-04,55,200,27
+England,England,Current under 18 inpatients with lengths of stay of 9+ months,2026-05,55,210,25
+England,England,Current under 18 inpatients with lengths of stay of 9+ months,2026-06,55,215,26
+England,England,Current under 18 inpatients with lengths of stay of 9+ months,2026-07,60,215,28
+England,England,Current under 18 inpatients with lengths of stay of 9+ months,2026-08,55,215,26
+England,England,Current under 18 inpatients with lengths of stay of 9+ months,2026-09,55,210,26
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current inpatients with the longest lengths of stay,2026-04,15,35,44
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current inpatients with the longest lengths of stay,2026-05,15,35,43
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current inpatients with the longest lengths of stay,2026-06,15,35,43
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current inpatients with the longest lengths of stay,2026-07,15,35,40
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current inpatients with the longest lengths of stay,2026-08,15,35,39
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current inpatients with the longest lengths of stay,2026-09,15,35,46
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-04,10,30,43
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-05,10,30,39
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-06,10,30,38
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-07,10,30,34
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-08,10,30,32
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-09,10,25,37
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-04,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-05,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-06,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-07,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-08,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-09,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-04,*,5,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-05,*,5,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-06,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-07,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-08,*,*,*
+QOX,"NHS BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-09,*,*,*
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current inpatients with the longest lengths of stay,2026-04,15,35,52
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current inpatients with the longest lengths of stay,2026-05,15,35,50
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current inpatients with the longest lengths of stay,2026-06,20,35,51
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current inpatients with the longest lengths of stay,2026-07,20,35,54
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current inpatients with the longest lengths of stay,2026-08,20,35,54
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current inpatients with the longest lengths of stay,2026-09,20,30,59
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-04,10,20,52
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-05,10,20,55
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-06,10,20,67
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-07,15,20,72
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-08,15,20,72
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-09,15,15,76
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-04,5,10,50
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-05,5,10,46
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-06,5,10,42
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-07,5,10,42
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-08,5,10,42
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current adult restricted inpatients with lengths of stay of 5+ years,2026-09,5,10,54
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-04,*,*,*
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-05,*,*,*
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-06,*,5,*
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-07,*,5,*
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-08,*,5,*
+QUY,"NHS BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",Current under 18 inpatients with lengths of stay of 9+ months,2026-09,*,*,*
+QSL,NHS SOMERSET,Current inpatients with the longest lengths of stay,2026-04,5,15,33
+QSL,NHS SOMERSET,Current inpatients with the longest lengths of stay,2026-05,5,15,31
+QSL,NHS SOMERSET,Current inpatients with the longest lengths of stay,2026-06,5,15,29
+QSL,NHS SOMERSET,Current inpatients with the longest lengths of stay,2026-07,5,15,29
+QSL,NHS SOMERSET,Current inpatients with the longest lengths of stay,2026-08,5,15,31
+QSL,NHS SOMERSET,Current inpatients with the longest lengths of stay,2026-09,5,15,31
+QSL,NHS SOMERSET,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-04,*,10,*
+QSL,NHS SOMERSET,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-05,*,10,*
+QSL,NHS SOMERSET,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-06,*,15,*
+QSL,NHS SOMERSET,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-07,*,15,*
+QSL,NHS SOMERSET,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-08,*,10,*
+QSL,NHS SOMERSET,Current adult non-restricted inpatients with lengths of stay of 2+ years,2026-09,*,10,*
+QSL,NHS SOMERSET,Current adult restricted inpatients with lengths of stay of 5+ years,2026-04,*,*,*
+QSL,NHS SOMERSET,Current adult restricted inpatients with lengths of stay of 5+ years,2026-05,*,*,*
+QSL,NHS SOMERSET,Current adult restricted inpatients with lengths of stay of 5+ years,2026-06,*,*,*
+QSL,NHS SOMERSET,Current adult restricted inpatients with lengths of stay of 5+ years,2026-07,*,*,*
+QSL,NHS SOMERSET,Current adult restricted inpatients with lengths of stay of 5+ years,2026-08,*,*,*
+QSL,NHS SOMERSET,Current adult restricted inpatients with lengths of stay of 5+ years,2026-09,*,*,*
+QSL,NHS SOMERSET,Current under 18 inpatients with lengths of stay of 9+ months,2026-04,*,*,*
+QSL,NHS SOMERSET,Current under 18 inpatients with lengths of stay of 9+ months,2026-05,*,*,*
+QSL,NHS SOMERSET,Current under 18 inpatients with lengths of stay of 9+ months,2026-06,*,*,*
+QSL,NHS SOMERSET,Current under 18 inpatients with lengths of stay of 9+ months,2026-07,*,*,*
+QSL,NHS SOMERSET,Current under 18 inpatients with lengths of stay of 9+ months,2026-08,*,*,*
+QSL,NHS SOMERSET,Current under 18 inpatients with lengths of stay of 9+ months,2026-09,*,*,*

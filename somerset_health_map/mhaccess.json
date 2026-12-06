@@ -1,0 +1,510 @@
+{
+ "_meta": {
+  "period": "September 2026",
+  "source_url": "https://files.digital.nhs.uk/87/1DAA20/MHSDS%20Data_4WW_SepPerf_2026.zip",
+  "source_urls": {
+   "cyp_mh_104w": "https://files.digital.nhs.uk/87/1DAA20/MHSDS%20Data_4WW_SepPerf_2026.zip",
+   "adult_mh_paired": "https://files.digital.nhs.uk/6B/328D2A/MHSDS%20Data_SepPerf_2026.zip",
+   "cyp_mh_paired": "https://files.digital.nhs.uk/6B/328D2A/MHSDS%20Data_SepPerf_2026.zip"
+  },
+  "landing_page": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026",
+  "published": "2026-11-12",
+  "processed": "2026-12-06T22:12:30",
+  "england": {
+   "cyp_mh_104w": 26.9,
+   "adult_mh_paired": 15.2,
+   "cyp_mh_paired": 25.2
+  },
+  "ipr_england": {
+   "cyp_mh_104w": 26.9,
+   "adult_mh_paired": 15.2,
+   "cyp_mh_paired": 25.2
+  },
+  "method": {
+   "cyp_mh_104w": "MRS09b for pathway d (spells with an 'other' referral, not autism, neurodevelopmental or gender identity): open CYP referral-spells at 30/09/2026 waiting over 104 weeks for a full clock stop (MRS09a) / all open CYP referral-spells waiting (MRS09).",
+   "adult_mh_paired": "MHS162: closed referrals from adult community mental health services with 2+ contacts and a paired outcome score from any perspective (MHS161) / closed referrals with 2+ contacts (MHS160), rolling quarter Jul-Sep 2026.",
+   "cyp_mh_paired": "MHS112a: closed CYP (0-17) referrals with 2+ contacts and a paired outcome score from any perspective (MHS112) / closed CYP referrals with 2+ contacts (MHS110), discharges in September 2026 only (the metadata says 12 months, but the published code and the row's period report a single month)."
+  },
+  "note": "Sub-national counts are rounded to the nearest 5 and proportions to whole numbers by NHS England Digital; '*' means suppressed. Sub-ICBs 11X, 92G and 15C are each the whole of their ICB, so only the ICB rows are kept."
+ },
+ "QSL": {
+  "name": "NHS Somerset ICB",
+  "cyp_mh_104w": {
+   "value": 37.0,
+   "num": 1180.0,
+   "den": 3210.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence; Pathway",
+     "PRIMARY_LEVEL": "QSL",
+     "MEASURE_ID": "MRS09b",
+     "SECONDARY_LEVEL": "d"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "37"
+   }
+  },
+  "adult_mh_paired": {
+   "value": 26.0,
+   "num": 535.0,
+   "den": 2030.0,
+   "period": "01/07/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence",
+     "PRIMARY_LEVEL": "QSL",
+     "MEASURE_ID": "MHS162",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "26"
+   }
+  },
+  "cyp_mh_paired": {
+   "value": 29.0,
+   "num": 130.0,
+   "den": 440.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence",
+     "PRIMARY_LEVEL": "QSL",
+     "MEASURE_ID": "MHS112a",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "29"
+   }
+  }
+ },
+ "QOX": {
+  "name": "NHS Bath and North East Somerset, Swindon and Wiltshire ICB",
+  "cyp_mh_104w": {
+   "value": 17.0,
+   "num": 535.0,
+   "den": 3080.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence; Pathway",
+     "PRIMARY_LEVEL": "QOX",
+     "MEASURE_ID": "MRS09b",
+     "SECONDARY_LEVEL": "d"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "17"
+   }
+  },
+  "adult_mh_paired": {
+   "value": 5.0,
+   "num": 80.0,
+   "den": 1450.0,
+   "period": "01/07/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence",
+     "PRIMARY_LEVEL": "QOX",
+     "MEASURE_ID": "MHS162",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "5"
+   }
+  },
+  "cyp_mh_paired": {
+   "value": 32.0,
+   "num": 200.0,
+   "den": 625.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence",
+     "PRIMARY_LEVEL": "QOX",
+     "MEASURE_ID": "MHS112a",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "32"
+   }
+  }
+ },
+ "QUY": {
+  "name": "NHS Bristol, North Somerset and South Gloucestershire ICB",
+  "cyp_mh_104w": {
+   "value": 9.0,
+   "num": 275.0,
+   "den": 3175.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence; Pathway",
+     "PRIMARY_LEVEL": "QUY",
+     "MEASURE_ID": "MRS09b",
+     "SECONDARY_LEVEL": "d"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "9"
+   }
+  },
+  "adult_mh_paired": {
+   "value": 6.0,
+   "num": 105.0,
+   "den": 1740.0,
+   "period": "01/07/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence",
+     "PRIMARY_LEVEL": "QUY",
+     "MEASURE_ID": "MHS162",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "6"
+   }
+  },
+  "cyp_mh_paired": {
+   "value": 19.0,
+   "num": 100.0,
+   "den": 510.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "ICB of GP Practice or Residence",
+     "PRIMARY_LEVEL": "QUY",
+     "MEASURE_ID": "MHS112a",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "19"
+   }
+  }
+ },
+ "RH5": {
+  "name": "Somerset NHS Foundation Trust",
+  "cyp_mh_104w": {
+   "value": 49.0,
+   "num": 1185.0,
+   "den": 2440.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "Provider; Pathway",
+     "PRIMARY_LEVEL": "RH5",
+     "MEASURE_ID": "MRS09b",
+     "SECONDARY_LEVEL": "d"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "49"
+   }
+  },
+  "adult_mh_paired": {
+   "value": 27.0,
+   "num": 535.0,
+   "den": 2020.0,
+   "period": "01/07/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "Provider",
+     "PRIMARY_LEVEL": "RH5",
+     "MEASURE_ID": "MHS162",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "27"
+   }
+  },
+  "cyp_mh_paired": {
+   "value": 2.0,
+   "num": 5.0,
+   "den": 245.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "Provider",
+     "PRIMARY_LEVEL": "RH5",
+     "MEASURE_ID": "MHS112a",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "2"
+   }
+  }
+ },
+ "RVN": {
+  "name": "Avon and Wiltshire Mental Health Partnership NHS Trust",
+  "cyp_mh_104w": {
+   "value": 10.0,
+   "num": 245.0,
+   "den": 2465.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "Provider; Pathway",
+     "PRIMARY_LEVEL": "RVN",
+     "MEASURE_ID": "MRS09b",
+     "SECONDARY_LEVEL": "d"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "10"
+   }
+  },
+  "adult_mh_paired": {
+   "value": 5.0,
+   "num": 175.0,
+   "den": 3165.0,
+   "period": "01/07/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "Provider",
+     "PRIMARY_LEVEL": "RVN",
+     "MEASURE_ID": "MHS162",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "5"
+   }
+  },
+  "cyp_mh_paired": {
+   "value": 21.0,
+   "num": 95.0,
+   "den": 440.0,
+   "period": "01/09/2026 to 30/09/2026",
+   "raw": {
+    "file": "raw/mhaccess/mhaccess_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "BREAKDOWN": "Provider",
+     "PRIMARY_LEVEL": "RVN",
+     "MEASURE_ID": "MHS112a",
+     "SECONDARY_LEVEL": "NONE"
+    },
+    "columns": [
+     "REPORTING_PERIOD_START",
+     "REPORTING_PERIOD_END",
+     "BREAKDOWN",
+     "PRIMARY_LEVEL",
+     "PRIMARY_LEVEL_DESCRIPTION",
+     "SECONDARY_LEVEL",
+     "MEASURE_ID",
+     "MEASURE_VALUE"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "MEASURE_VALUE",
+    "expect": "21"
+   }
+  }
+ }
+}

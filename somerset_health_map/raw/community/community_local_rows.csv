@@ -1,0 +1,333 @@
+Table,Organisation Type,Organisation Code,Organisation Name,Service,Total waiting list,Waiting 0-1 weeks,Waiting >1-2 weeks,Waiting >2-4 weeks,Waiting >4-12 weeks,Waiting >12-18 weeks,Waiting >18-52 weeks,Waiting >52-104 weeks,Waiting >104 weeks
+Table 3,National,,England,England,1259103,138709,102922,161988,386641,167374,212777,50119,38039
+Table 3,National,,England,Adult services,957448,122531,89530,141287,332300,133514,132034,5796,261
+Table 3,National,,England,CYP services,301655,16178,13392,20701,54341,33860,80743,44323,37778
+Table 3,National,,England,(A) Adult safeguarding,2,,,,,,,,0
+Table 3,National,,England,(A) Audiology,16481,1327,1335,2353,4906,1756,4457,334,13
+Table 3,National,,England,"(A) Clinical support to social care, care homes and domiciliary care",1086,320,186,257,290,15,18,0,0
+Table 3,National,,England,(A) Community nursing services,31224,13208,5301,5259,5546,1214,656,32,8
+Table 3,National,,England,(A) Home oxygen assessment services,1363,193,112,201,459,201,196,1,0
+Table 3,National,,England,(A) Intermediate care and reablement,6743,2054,1069,1228,1859,362,147,1,0
+Table 3,National,,England,(A) Musculoskeletal service,475246,48448,38648,64849,167997,76180,77526,1434,2
+Table 3,National,,England,(A) Neurorehabilitation (multi-disciplinary),13796,1550,1221,1942,4665,2010,2363,43,0
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: Continence/ colostomy,43696,6041,4651,7084,15084,5299,5360,136,41
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: Diabetes,17532,2664,2031,3014,6236,1789,1770,27,1
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: Falls,10613,1951,1394,1940,3787,975,565,1,0
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: Heart failure,9348,1751,1099,1675,3016,1144,654,9,0
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: Lymphoedema,5921,668,568,949,2465,599,670,1,1
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: MND,4,1,1,2,0,0,0,0,0
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: MS,113,13,10,29,45,8,8,0,0
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: Respiratory/COPD,13512,2488,1708,2603,4577,1234,852,29,21
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: Stroke,2282,434,257,337,775,272,188,19,0
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: TB,1248,184,160,211,457,49,46,11,130
+Table 3,National,,England,(A) Nursing and Therapy support for LTCs: Tissue viability,4521,1476,595,753,1156,353,176,5,0
+Table 3,National,,England,(A) Podiatry and podiatric surgery,114116,12342,9770,16236,42598,17495,14544,1131,0
+Table 3,National,,England,(A) Rehabilitation bed-based care,142,73,25,24,17,3,0,0,0
+Table 3,National,,England,(A) Rehabilitation services (integrated),41945,7599,5047,7388,14408,4048,3192,256,7
+Table 3,National,,England,(A) Therapy interventions: Dietetics,36112,4488,3693,6041,12503,4117,3707,1560,3
+Table 3,National,,England,(A) Therapy interventions: Occupational therapy,9366,1382,1044,1531,3260,1050,1091,8,0
+Table 3,National,,England,(A) Therapy interventions: Orthotics,5633,435,438,694,1455,771,1835,5,0
+Table 3,National,,England,(A) Therapy interventions: Physiotherapy,52223,5728,5219,8639,19666,6993,5666,309,3
+Table 3,National,,England,(A) Therapy interventions: Speech and language,27561,3219,2470,3937,9829,3790,4163,153,0
+Table 3,National,,England,(A) Urgent Community Response/Rapid Response team,945,590,101,91,125,24,14,0,0
+Table 3,National,,England,(A) Weight management and obesity services,2814,269,173,332,1300,192,391,140,16
+Table 3,National,,England,"(A) Wheelchair, orthotics, prosthetics and equipment",11860,1633,1204,1688,3819,1571,1779,151,15
+Table 3,National,,England,"(CYP) Antenatal, new-born and children screening and immunisation services",125,47,35,32,6,4,1,0,0
+Table 3,National,,England,(CYP) Audiology,14746,1581,1435,2295,4118,2112,3095,108,2
+Table 3,National,,England,(CYP) Child health information service,0,0,0,0,0,0,0,0,0
+Table 3,National,,England,(CYP) Community nursing services (planned care and rapid response teams),3556,635,343,567,1089,532,379,8,3
+Table 3,National,,England,(CYP) Community paediatric service,169596,3347,2873,4946,17806,13505,49848,40746,36525
+Table 3,National,,England,(CYP) Looked after children teams,1712,,,,,,,,8
+Table 3,National,,England,(CYP) New-born hearing screening,898,385,315,146,37,4,11,0,0
+Table 3,National,,England,(CYP) Nursing and Therapy teams support for long term conditions,2802,350,366,594,987,260,242,3,0
+Table 3,National,,England,(CYP) Rapid Response Services,23,12,5,2,4,0,0,0,0
+Table 3,National,,England,(CYP) Safeguarding,15,,,,,,,,0
+Table 3,National,,England,(CYP) Therapy interventions: Dietetics,8033,774,623,1092,2385,1116,1240,743,60
+Table 3,National,,England,(CYP) Therapy interventions: Occupational therapy,18896,1612,1199,1907,5249,3102,4947,725,155
+Table 3,National,,England,(CYP) Therapy interventions: Orthotics,429,35,53,91,143,43,56,3,5
+Table 3,National,,England,(CYP) Therapy interventions: Physiotherapy,20628,2459,2121,3180,7125,2797,2805,130,11
+Table 3,National,,England,(CYP) Therapy interventions: Speech and language,56763,4435,3509,5000,13636,9617,17403,1815,1009
+Table 3,National,,England,(CYP) Vision screening,1513,125,142,214,493,273,266,0,0
+Table 3,National,,England,"(CYP) Wheelchair, orthotics, prosthetics and equipment",1920,206,194,323,606,275,284,32,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Adult safeguarding,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Audiology,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,"(A) Clinical support to social care, care homes and domiciliary care",82,33,6,13,24,5,1,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Community nursing services,2606,1037,362,346,419,287,153,2,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Home oxygen assessment services,25,8,0,7,7,2,1,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Intermediate care and reablement,456,160,57,70,118,34,17,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Musculoskeletal service,11661,1220,959,1502,3924,2064,1957,35,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Neurorehabilitation (multi-disciplinary),977,65,54,98,323,240,195,2,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: Continence/ colostomy,2062,289,108,155,766,319,416,9,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: Diabetes,452,79,37,60,123,91,55,7,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: Falls,234,43,31,24,10,70,56,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: Heart failure,896,104,59,85,357,212,79,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: Lymphoedema,619,33,32,31,132,42,349,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: MND,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: MS,1,0,0,0,1,0,0,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: Respiratory/COPD,658,93,61,93,192,91,128,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: Stroke,86,16,4,9,14,1,41,1,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: TB,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Nursing and Therapy support for LTCs: Tissue viability,354,71,27,57,127,50,22,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Podiatry and podiatric surgery,5087,485,277,344,1706,1201,1031,43,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Rehabilitation bed-based care,28,4,4,11,9,0,0,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Rehabilitation services (integrated),2779,296,231,344,745,423,734,6,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Therapy interventions: Dietetics,876,118,93,147,239,111,165,3,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Therapy interventions: Occupational therapy,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Therapy interventions: Physiotherapy,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Therapy interventions: Speech and language,919,113,86,145,313,161,101,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Urgent Community Response/Rapid Response team,67,33,8,10,12,4,0,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(A) Weight management and obesity services,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,"(A) Wheelchair, orthotics, prosthetics and equipment",687,49,53,98,180,70,189,48,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,"(CYP) Antenatal, new-born and children screening and immunisation services",,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Audiology,195,18,40,36,77,11,13,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Child health information service,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Community nursing services (planned care and rapid response teams),664,33,36,65,166,161,203,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Community paediatric service,4934,162,134,210,835,712,1576,1058,247
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Looked after children teams,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) New-born hearing screening,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Nursing and Therapy teams support for long term conditions,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Rapid Response Services,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Safeguarding,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Therapy interventions: Dietetics,150,16,8,11,30,38,47,0,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Therapy interventions: Occupational therapy,999,54,50,88,275,227,290,14,1
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Therapy interventions: Orthotics,7,0,0,0,0,0,0,2,5
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Therapy interventions: Physiotherapy,482,45,36,43,187,63,88,9,11
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Therapy interventions: Speech and language,1408,53,41,81,291,304,621,17,0
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,(CYP) Vision screening,,,,,,,,,
+Table 4-4h,Provider,NDA,HCRG CARE SERVICES LTD,"(CYP) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Adult safeguarding,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Audiology,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,"(A) Clinical support to social care, care homes and domiciliary care",,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Community nursing services,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Home oxygen assessment services,17,3,0,2,5,3,4,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Intermediate care and reablement,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Musculoskeletal service,6650,643,509,918,2090,904,1570,16,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Neurorehabilitation (multi-disciplinary),567,53,32,73,165,101,143,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: Continence/ colostomy,527,124,76,69,189,64,5,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: Diabetes,289,67,46,60,43,28,45,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: Falls,309,17,18,46,135,65,28,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: Heart failure,170,37,33,56,42,2,0,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: Lymphoedema,109,18,24,37,27,3,0,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: MND,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: MS,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: Respiratory/COPD,156,39,32,44,37,4,0,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: Stroke,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: TB,168,22,6,35,64,20,21,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Nursing and Therapy support for LTCs: Tissue viability,86,65,9,7,4,1,0,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Podiatry and podiatric surgery,388,79,68,71,153,15,2,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Rehabilitation bed-based care,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Rehabilitation services (integrated),138,35,16,15,38,12,21,1,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Therapy interventions: Dietetics,307,7,3,23,201,58,15,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Therapy interventions: Occupational therapy,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Therapy interventions: Physiotherapy,7808,578,563,771,2433,1818,1645,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Therapy interventions: Speech and language,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Urgent Community Response/Rapid Response team,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(A) Weight management and obesity services,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,"(A) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,"(CYP) Antenatal, new-born and children screening and immunisation services",,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Audiology,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Child health information service,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Community nursing services (planned care and rapid response teams),,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Community paediatric service,6288,80,40,88,300,262,1248,1894,2376
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Looked after children teams,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) New-born hearing screening,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Nursing and Therapy teams support for long term conditions,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Rapid Response Services,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Safeguarding,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Therapy interventions: Dietetics,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Therapy interventions: Occupational therapy,172,25,7,15,53,66,6,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Therapy interventions: Physiotherapy,56,8,12,13,20,2,1,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Therapy interventions: Speech and language,339,80,27,72,121,33,6,0,0
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,(CYP) Vision screening,,,,,,,,,
+Table 4-4h,Provider,NLX,SIRONA CARE & HEALTH,"(CYP) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Adult safeguarding,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Audiology,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE","(A) Clinical support to social care, care homes and domiciliary care",,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Community nursing services,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Home oxygen assessment services,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Intermediate care and reablement,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Musculoskeletal service,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Neurorehabilitation (multi-disciplinary),,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: Continence/ colostomy,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: Diabetes,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: Falls,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: Heart failure,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: Lymphoedema,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: MND,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: MS,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: Respiratory/COPD,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: Stroke,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: TB,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Nursing and Therapy support for LTCs: Tissue viability,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Podiatry and podiatric surgery,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Rehabilitation bed-based care,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Rehabilitation services (integrated),,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Therapy interventions: Dietetics,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Therapy interventions: Occupational therapy,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Therapy interventions: Physiotherapy,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Therapy interventions: Speech and language,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Urgent Community Response/Rapid Response team,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(A) Weight management and obesity services,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE","(A) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE","(CYP) Antenatal, new-born and children screening and immunisation services",,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Audiology,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Child health information service,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Community nursing services (planned care and rapid response teams),,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Community paediatric service,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Looked after children teams,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) New-born hearing screening,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Nursing and Therapy teams support for long term conditions,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Rapid Response Services,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Safeguarding,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Therapy interventions: Dietetics,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Therapy interventions: Occupational therapy,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Therapy interventions: Physiotherapy,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Therapy interventions: Speech and language,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE",(CYP) Vision screening,,,,,,,,,
+Table 4-4h,ICB,QOX,"BATH AND NORTH EAST SOMERSET, SWINDON AND WILTSHIRE","(CYP) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Adult safeguarding,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Audiology,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,"(A) Clinical support to social care, care homes and domiciliary care",,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Community nursing services,312,178,24,38,58,10,4,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Home oxygen assessment services,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Intermediate care and reablement,7,6,0,0,1,0,0,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Musculoskeletal service,9126,1320,1027,1758,3803,879,339,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Neurorehabilitation (multi-disciplinary),,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: Continence/ colostomy,58,29,11,18,0,0,0,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: Diabetes,166,27,13,49,62,9,6,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: Falls,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: Heart failure,32,6,0,2,11,10,3,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: Lymphoedema,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: MND,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: MS,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: Respiratory/COPD,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: Stroke,17,8,3,3,2,1,0,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: TB,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Nursing and Therapy support for LTCs: Tissue viability,97,42,22,25,8,0,0,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Podiatry and podiatric surgery,575,77,38,64,147,92,157,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Rehabilitation bed-based care,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Rehabilitation services (integrated),1165,339,227,272,310,15,2,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Therapy interventions: Dietetics,703,140,101,138,251,41,32,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Therapy interventions: Occupational therapy,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Therapy interventions: Physiotherapy,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(A) Therapy interventions: Speech and language,153,68,28,27,28,2,0,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Urgent Community Response/Rapid Response team,4,3,1,0,0,0,0,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(A) Weight management and obesity services,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,"(A) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,"(CYP) Antenatal, new-born and children screening and immunisation services",,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Audiology,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Child health information service,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Community nursing services (planned care and rapid response teams),,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Community paediatric service,68,0,7,12,39,6,4,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Looked after children teams,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) New-born hearing screening,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Nursing and Therapy teams support for long term conditions,317,23,19,57,126,37,55,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Rapid Response Services,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Safeguarding,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Therapy interventions: Dietetics,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Therapy interventions: Occupational therapy,691,44,41,69,155,134,248,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Therapy interventions: Physiotherapy,176,8,3,16,67,25,57,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Therapy interventions: Speech and language,491,68,28,27,28,2,0,0,0
+Table 4-4h,ICB,QSL,SOMERSET,(CYP) Vision screening,,,,,,,,,
+Table 4-4h,ICB,QSL,SOMERSET,"(CYP) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Adult safeguarding,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Audiology,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE","(A) Clinical support to social care, care homes and domiciliary care",,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Community nursing services,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Home oxygen assessment services,17,3,0,2,5,3,4,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Intermediate care and reablement,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Musculoskeletal service,6650,643,509,918,2090,904,1570,16,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Neurorehabilitation (multi-disciplinary),567,53,32,73,165,101,143,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: Continence/ colostomy,527,124,76,69,189,64,5,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: Diabetes,289,67,46,60,43,28,45,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: Falls,309,17,18,46,135,65,28,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: Heart failure,170,37,33,56,42,2,0,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: Lymphoedema,109,18,24,37,27,3,0,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: MND,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: MS,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: Respiratory/COPD,156,39,32,44,37,4,0,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: Stroke,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: TB,168,22,6,35,64,20,21,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Nursing and Therapy support for LTCs: Tissue viability,86,65,9,7,4,1,0,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Podiatry and podiatric surgery,388,79,68,71,153,15,2,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Rehabilitation bed-based care,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Rehabilitation services (integrated),138,35,16,15,38,12,21,1,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Therapy interventions: Dietetics,307,7,3,23,201,58,15,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Therapy interventions: Occupational therapy,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Therapy interventions: Physiotherapy,7808,578,563,771,2433,1818,1645,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Therapy interventions: Speech and language,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Urgent Community Response/Rapid Response team,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(A) Weight management and obesity services,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE","(A) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE","(CYP) Antenatal, new-born and children screening and immunisation services",,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Audiology,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Child health information service,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Community nursing services (planned care and rapid response teams),,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Community paediatric service,6288,80,40,88,300,262,1248,1894,2376
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Looked after children teams,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) New-born hearing screening,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Nursing and Therapy teams support for long term conditions,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Rapid Response Services,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Safeguarding,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Therapy interventions: Dietetics,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Therapy interventions: Occupational therapy,172,25,7,15,53,66,6,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Therapy interventions: Physiotherapy,56,8,12,13,20,2,1,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Therapy interventions: Speech and language,339,80,27,72,121,33,6,0,0
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE",(CYP) Vision screening,,,,,,,,,
+Table 4-4h,ICB,QUY,"BRISTOL, NORTH SOMERSET AND SOUTH GLOUCESTERSHIRE","(CYP) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Adult safeguarding,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Audiology,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,"(A) Clinical support to social care, care homes and domiciliary care",,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Community nursing services,312,178,24,38,58,10,4,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Home oxygen assessment services,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Intermediate care and reablement,7,6,0,0,1,0,0,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Musculoskeletal service,9126,1320,1027,1758,3803,879,339,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Neurorehabilitation (multi-disciplinary),,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: Continence/ colostomy,58,29,11,18,0,0,0,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: Diabetes,166,27,13,49,62,9,6,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: Falls,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: Heart failure,32,6,0,2,11,10,3,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: Lymphoedema,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: MND,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: MS,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: Respiratory/COPD,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: Stroke,17,8,3,3,2,1,0,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: TB,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Nursing and Therapy support for LTCs: Tissue viability,97,42,22,25,8,0,0,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Podiatry and podiatric surgery,575,77,38,64,147,92,157,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Rehabilitation bed-based care,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Rehabilitation services (integrated),1165,339,227,272,310,15,2,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Therapy interventions: Dietetics,703,140,101,138,251,41,32,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Therapy interventions: Occupational therapy,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Therapy interventions: Physiotherapy,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Therapy interventions: Speech and language,153,68,28,27,28,2,0,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Urgent Community Response/Rapid Response team,4,3,1,0,0,0,0,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(A) Weight management and obesity services,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,"(A) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,"(CYP) Antenatal, new-born and children screening and immunisation services",,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Audiology,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Child health information service,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Community nursing services (planned care and rapid response teams),,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Community paediatric service,68,0,7,12,39,6,4,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Looked after children teams,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) New-born hearing screening,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Nursing and Therapy teams support for long term conditions,317,23,19,57,126,37,55,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Rapid Response Services,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Safeguarding,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Therapy interventions: Dietetics,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Therapy interventions: Occupational therapy,691,44,41,69,155,134,248,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Therapy interventions: Orthotics,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Therapy interventions: Physiotherapy,176,8,3,16,67,25,57,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Therapy interventions: Speech and language,491,68,28,27,28,2,0,0,0
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,(CYP) Vision screening,,,,,,,,,
+Table 4-4h,Provider,RH5,SOMERSET NHS FOUNDATION TRUST,"(CYP) Wheelchair, orthotics, prosthetics and equipment",,,,,,,,,

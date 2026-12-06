@@ -1,0 +1,98 @@
+{
+ "_meta": {
+  "period": "October 2026",
+  "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/AmbSYS-to-Oct-2026-b34sa.csv",
+  "landing_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/",
+  "published": "2026-11-12",
+  "processed": "2026-12-06T21:54:25",
+  "source_file": "raw/ambulance/AmbSYS-to-Oct-2026-b34sa.csv",
+  "england": {
+   "amb_cat2": 1965,
+   "amb_999": 8
+  },
+  "england_display": {
+   "amb_cat2": "00:32:45",
+   "amb_999": "8 seconds"
+  },
+  "ipr_england": {
+   "amb_cat2": 1965,
+   "amb_999": 8
+  },
+  "method": {
+   "amb_cat2": "AmbSYS A31: total Category 2 response time (A30, seconds) divided by C2 incidents with a response on scene (A10), rounded to the nearest second.",
+   "amb_999": "AmbSYS A3: total 999 call answer time (A2, seconds from call connect to answer) divided by calls answered (A1), rounded to the nearest second."
+  },
+  "notes": [
+   "The AQI Statistical Note (12 Nov 2026) says SWAST and NEAS advised their October 2026 response times may need correcting.",
+   "Region Y58 (South West) duplicates the RYF row; always select by Org Code."
+  ],
+  "raw": [
+   {
+    "file": "raw/ambulance/ambulance_local_rows.csv",
+    "label": "AmbSYS October 2026: England and RYF rows, unchanged"
+   },
+   {
+    "file": "raw/ambulance/AmbSYS-to-Oct-2026-b34sa.csv",
+    "label": "AmbSYS October 2018 to October 2026, full CSV as downloaded"
+   }
+  ]
+ },
+ "RYF": {
+  "name": "South Western Ambulance Service NHS Foundation Trust",
+  "amb_cat2": {
+   "value": 2536,
+   "display": "00:42:16",
+   "num": 117742367,
+   "den": 46432,
+   "period": "October 2026",
+   "raw": {
+    "file": "raw/ambulance/ambulance_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Org Code": "RYF",
+     "Year": "2026",
+     "Month": "10"
+    },
+    "columns": [
+     "Org Code",
+     "A10",
+     "A30",
+     "A31"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "A31",
+    "expect": 2536
+   },
+   "note": "SWAST told NHS England its October 2026 response times may need correcting"
+  },
+  "amb_999": {
+   "value": 9,
+   "display": "9 seconds",
+   "num": 937163,
+   "den": 104382,
+   "period": "October 2026",
+   "raw": {
+    "file": "raw/ambulance/ambulance_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Org Code": "RYF",
+     "Year": "2026",
+     "Month": "10"
+    },
+    "columns": [
+     "Org Code",
+     "A1",
+     "A2",
+     "A3"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "A3",
+    "expect": 9
+   }
+  }
+ }
+}

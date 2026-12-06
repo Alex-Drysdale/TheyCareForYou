@@ -1,0 +1,417 @@
+{
+ "id": "cancer_fds28",
+ "title": "Cancer: 28-day Faster Diagnosis Standard",
+ "one_line": "Share of people urgently referred for suspected cancer who were told they have cancer, or that it was ruled out, within 28 days.",
+ "published": "Monthly, NHS England, Cancer Waiting Times (provider returns via SDCS)",
+ "sources": [
+  {
+   "id": "guid",
+   "label": "NHS England: National cancer waiting times monitoring dataset guidance, version 12.1",
+   "url": "https://www.england.nhs.uk/long-read/national-cancer-waiting-times-monitoring-dataset-guidance/",
+   "publisher": "NHS England",
+   "date": "2025-04-09"
+  },
+  {
+   "id": "rel",
+   "label": "NHS England: Cancer Waiting Times statistical release, September 2026, provider based, provisional",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Cancer-Waiting-Times-Statistical-Release-September-2026-Provider-based-Provisional.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "csv",
+   "label": "NHS England: September 2026 Monthly Combined CSV (provisional)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/September-2026-Monthly-Combined-CSV-Provisional.csv",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "dqm",
+   "label": "NHS England: Cancer Waiting Times data quality and methods",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/10/Data-Quality-and-Methods-CWT-publication.pdf",
+   "publisher": "NHS England",
+   "date": "2025-10"
+  },
+  {
+   "id": "osr",
+   "label": "Office for Statistics Regulation: assessment of statistics about cancer waiting times in England",
+   "url": "https://osr.statisticsauthority.gov.uk/publication/statistics-about-cancer-waiting-times-in-england/",
+   "publisher": "Office for Statistics Regulation",
+   "date": "2025-06-19"
+  },
+  {
+   "id": "crs",
+   "label": "NHS England: Cancer waiting times review, models of care and measurement, consultation response",
+   "url": "https://www.england.nhs.uk/long-read/cancer-waiting-times-review/",
+   "publisher": "NHS England",
+   "date": "2023-09-25"
+  },
+  {
+   "id": "nuf",
+   "label": "Nuffield Trust QualityWatch: Cancer waiting time targets",
+   "url": "https://www.nuffieldtrust.org.uk/resource/cancer-waiting-time-targets",
+   "publisher": "Nuffield Trust",
+   "date": "2026-06-25"
+  },
+  {
+   "id": "breast",
+   "label": "NHS England: Implementing a timed breast cancer diagnostic pathway",
+   "url": "https://www.england.nhs.uk/long-read/faster-diagnostic-pathways-implementing-a-timed-breast-cancer-diagnostic-pathway-guidance-for-local-health-and-social-care-systems/",
+   "publisher": "NHS England",
+   "date": "2024-03-04"
+  }
+ ],
+ "what": [
+  {
+   "text": "Measures the share of people told they have cancer, or that cancer is definitively excluded, within 28 days of an urgent referral.",
+   "src": [
+    "rel"
+   ]
+  },
+  {
+   "text": "The standard is 80% from 1 April 2026; it was 75% from October 2023 to March 2026.",
+   "src": [
+    "rel"
+   ]
+  },
+  {
+   "text": "The clock starts when the provider that will first see the patient receives the referral. That day is day zero.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Covers urgent suspected cancer referrals, breast symptoms where cancer is not suspected, and screening referrals; the published file splits these routes.",
+   "src": [
+    "csv",
+    "guid"
+   ]
+  },
+  {
+   "text": "It replaced the two-week wait for a first appointment when the standards were cut from nine to three in October 2023.",
+   "src": [
+    "crs",
+    "dqm"
+   ]
+  },
+  {
+   "text": "England, September 2026: 76.2% of 300,367 people were told within 28 days, down from 78.6% in August.",
+   "src": [
+    "rel"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Letter telling the patient cancer is ruled out, sent on day 25",
+   "verdict": "counts",
+   "why": "A letter or email is an accepted way to communicate a ruling out; the sent date ends the pathway, inside 28 days.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient dies on day 20 before being told a diagnosis",
+   "verdict": "does not count",
+   "why": "Death before communication is an exclusion when it falls within 28 days. Death after day 28 is counted as a breach.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient declines all diagnostic tests and is discharged to the GP",
+   "verdict": "does not count",
+   "why": "An exclusion, but only if every diagnostic is declined; declining one test while still followed up does not qualify.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient chooses to pay for private diagnostics",
+   "verdict": "does not count",
+   "why": "Privately funded diagnostics are an exclusion. NHS diagnostics sub-contracted to a private provider still count.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient misses one appointment and is rebooked",
+   "verdict": "counts",
+   "why": "Exclusion for non-attendance needs repeated missed appointments and a clinical decision to discharge, never a single one.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Low-risk lung nodule: patient told on day 10 they will have an interval scan in 3 months",
+   "verdict": "counts",
+   "why": "Interval scanning in line with clinical guidance stops the clock on the day the patient is told the plan.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient admitted as an emergency for the same problem before being seen",
+   "verdict": "does not count",
+   "why": "The emergency admission supersedes the referral; if cancer is suspected the patient is upgraded onto the 62-day pathway instead.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Patient followed up because doctors cannot yet give a non-cancer diagnosis",
+   "verdict": "counts",
+   "why": "Diagnostic uncertainty keeps the clock running until cancer is diagnosed or excluded and the patient is told.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "case": "Referred for suspected cancer, found to have a cancer outside the treatment standards",
+   "verdict": "counts",
+   "why": "The pathway ends when the patient is told, recorded as a ruling out of cancer for this standard.",
+   "src": [
+    "guid"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Providers submit monthly to NHS England through SDCS, drawn from record-level systems such as the Somerset Cancer Registry.",
+   "src": [
+    "dqm"
+   ]
+  },
+  {
+   "text": "On a shared pathway only the provider that tells the patient records the end. The end date sets both the reporting month and the provider credited.",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "NHS England compares each submission with the provider's previous six and queries anything outside normal variation.",
+   "src": [
+    "dqm"
+   ]
+  },
+  {
+   "text": "Monthly figures are provisional; providers can resubmit every six months and revised data are published later.",
+   "src": [
+    "dqm"
+   ]
+  },
+  {
+   "text": "Missing or partial returns are listed in the release. For September 2026 NHS England estimated the effect on national performance at about 0.02 points.",
+   "src": [
+    "rel"
+   ]
+  },
+  {
+   "text": "Contracted independent sector providers report as well as NHS trusts.",
+   "src": [
+    "dqm"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "Somerset FT (RH5) told 44.1% of suspected skin cancer patients within 28 days in September 2026, against 69.5% for the trust overall.",
+   "src": [
+    "csv"
+   ],
+   "evidence": {
+    "label": "RH5 suspected skin cancer, FDS",
+    "raw": {
+     "file": "raw/cancer/cancer_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Basis": "Provider",
+      "Org_Code": "RH5",
+      "Standard_or_Item": "FDS",
+      "Referral_Route_or_Stage": "ALL ROUTES",
+      "Cancer_Type": "Suspected skin cancer"
+     },
+     "columns": [
+      "Within",
+      "Total"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Within"
+     ],
+     "den": [
+      "Total"
+     ],
+     "dp": 1,
+     "expect": 44.1
+    }
+   }
+  },
+  {
+   "text": "The same trust's suspected breast cancer pathway reached 94.1%. A trust's headline depends heavily on its tumour mix.",
+   "src": [
+    "csv"
+   ],
+   "evidence": {
+    "label": "RH5 suspected breast cancer, FDS",
+    "raw": {
+     "file": "raw/cancer/cancer_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Basis": "Provider",
+      "Org_Code": "RH5",
+      "Standard_or_Item": "FDS",
+      "Referral_Route_or_Stage": "ALL ROUTES",
+      "Cancer_Type": "Suspected breast cancer"
+     },
+     "columns": [
+      "Within",
+      "Total"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Within"
+     ],
+     "den": [
+      "Total"
+     ],
+     "dp": 1,
+     "expect": 94.1
+    }
+   }
+  },
+  {
+   "text": "Royal United Hospitals Bath (RD1) told 45.9% of suspected lower GI cancer patients within 28 days.",
+   "src": [
+    "csv"
+   ],
+   "evidence": {
+    "label": "RD1 suspected lower GI cancer, FDS",
+    "raw": {
+     "file": "raw/cancer/cancer_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Basis": "Provider",
+      "Org_Code": "RD1",
+      "Standard_or_Item": "FDS",
+      "Referral_Route_or_Stage": "ALL ROUTES",
+      "Cancer_Type": "Suspected lower gastrointestinal cancer"
+     },
+     "columns": [
+      "Within",
+      "Total"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Within"
+     ],
+     "den": [
+      "Total"
+     ],
+     "dp": 1,
+     "expect": 45.9
+    }
+   }
+  },
+  {
+   "text": "Sources disagree on the threshold: NHS England's release says 80% from April 2026; Nuffield Trust describes 80% as a target for March 2029.",
+   "src": [
+    "rel",
+    "nuf"
+   ]
+  },
+  {
+   "text": "Trust figures count patients by provider; ICB figures count the same patients by commissioner, so the two do not add up the same way.",
+   "src": [
+    "csv"
+   ]
+  },
+  {
+   "text": "Only partly NHS-funded pathways are included. About 80% of patients appear in both this dataset and the national cancer registry.",
+   "src": [
+    "dqm"
+   ]
+  },
+  {
+   "text": "OSR found little published information on data quality and methods; the statistics were not accredited when assessed in 2025.",
+   "src": [
+    "osr"
+   ]
+  },
+  {
+   "text": "Waits tend to be longer for people who turn out to need treatment than for people given the all-clear.",
+   "src": [
+    "nuf"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "Send patients straight to test, such as colonoscopy, rather than to an outpatient appointment first.",
+   "src": [
+    "crs"
+   ]
+  },
+  {
+   "text": "Triage every breast referral and divert low-risk patients away from one-stop clinics, saving those slots for people who need imaging and biopsy.",
+   "src": [
+    "breast"
+   ]
+  },
+  {
+   "text": "Offer examination, mammography, ultrasound and biopsy in one visit where possible, and agree a minimum referral dataset with GPs.",
+   "src": [
+    "breast"
+   ]
+  },
+  {
+   "text": "Over 40% of people already get an answer within 14 days, and test sites showed services could change models quickly without harm to waits.",
+   "src": [
+    "crs"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "Under the old two-week wait, clinicians told NHS England some patients were brought in for an appointment just to stop the clock. FDS was designed to end this.",
+   "kind": "documented",
+   "src": [
+    "crs"
+   ]
+  },
+  {
+   "text": "Could a ruling-out letter be sent before reasonable diagnostics are complete? The guidance requires reasonable diagnostics first.",
+   "kind": "possible",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Could an interval scan be recorded when the real reason for waiting is lack of capacity? The guidance forbids this.",
+   "kind": "possible",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Could patients be discharged to the GP after one missed appointment to exclude them? The guidance requires repeated non-attendance and a clinical decision.",
+   "kind": "possible",
+   "src": [
+    "guid"
+   ]
+  },
+  {
+   "text": "Do record-level systems and validation make misreporting hard? NHS England says it would likely breach ethical and clinical codes.",
+   "kind": "possible",
+   "src": [
+    "dqm"
+   ]
+  }
+ ]
+}

@@ -23,7 +23,7 @@ import pathlib
 import zipfile
 
 HERE = pathlib.Path(__file__).parent
-SCRIPTS = ["estate.py", "rtt.py", "ae.py", "corridor.py", "complaints.py", "mh.py", "build.py", "chat_server.py"]
+SCRIPTS = ["estate.py", "rtt.py", "ae.py", "corridor.py", "diagnostics.py", "cancer.py", "community.py", "ed12h.py", "ambulance.py", "mhaccess.py", "lda.py", "complaints.py", "mh.py", "build.py", "chat_server.py"]
 
 SOURCES = {
     "src:ods-api": {"label": "NHS organisation register (ODS)", "url": "https://directory.spineservices.nhs.uk/ORD/2-0-0/organisations",
@@ -32,6 +32,13 @@ SOURCES = {
     "src:rtt": {"label": "NHS England RTT waiting times", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/", "card": "rtt"},
     "src:ae": {"label": "NHS England A&E attendances", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2026-27/", "card": "ae"},
     "src:corridor": {"label": "NHS England corridor care (UEC SitRep)", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/corridor-care-urgent-and-emergency-care-daily-situation-reports/", "card": "corridor"},
+    "src:diagnostics": {"label": "NHS England diagnostic waiting times (DM01)", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostics-waiting-times-and-activity/monthly-diagnostics-waiting-times-and-activity/monthly-diagnostics-data-2026-27/", "card": "diagnostics"},
+    "src:cancer": {"label": "NHS England cancer waiting times", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/cancer-waiting-times/monthly-data-and-summaries/2026-27-monthly-cancer-waiting-times-statistics/", "card": "cancer"},
+    "src:community": {"label": "NHS England community health services waiting lists", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/community-health-services-waiting-lists/", "card": "community"},
+    "src:ed12h": {"label": "NHS England ECDS 12 hours in A&E", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2026-27/", "card": "ed12h"},
+    "src:ambulance": {"label": "NHS England ambulance quality indicators", "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/", "card": "ambulance"},
+    "src:mhaccess": {"label": "NHS England Digital MHSDS referral waits", "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026", "card": "mhaccess"},
+    "src:lda": {"label": "NHS England Digital learning disability services (Assuring Transformation)", "url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-september-2026-mhsds-august-2026", "card": "lda"},
     "src:complaints": {"label": "NHS written complaints (KO41a/b)", "url": "https://digital.nhs.uk/data-and-information/publications/statistical/data-on-written-complaints-in-the-nhs/2025-26", "card": "complaints"},
     "src:mhsds": {"label": "NHS mental health statistics (MHSDS)", "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics", "card": "mhsds"},
 }
@@ -44,6 +51,13 @@ DOWNLOADS = [
     ("src:corridor", "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv"),
     ("src:corridor", "raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv"),
     ("src:corridor", "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1.xlsx"),
+    ("src:diagnostics", "raw/diagnostics/DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip"),
+    ("src:cancer", "raw/cancer/September-2026-Monthly-Combined-CSV-Provisional.csv"),
+    ("src:community", "raw/community/Community-health-services-waiting-lists-2026-27-September.xlsx"),
+    ("src:ed12h", "raw/ed12h/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx"),
+    ("src:ambulance", "raw/ambulance/AmbSYS-to-Oct-2026-b34sa.csv"),
+    ("src:mhaccess", "raw/mhaccess/MHSDS Data_4WW_SepPerf_2026.zip"),
+    ("src:lda", "raw/lda/LD_AT_DataTables_Sep2026.xlsx"),
     ("src:complaints", "raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip"),
     ("src:mhsds", "raw/mh/mhsds_sep26_performance.zip"),
     ("src:mhsds", "raw/mh/mhsds-combined-metadata-11112026.xlsx"),

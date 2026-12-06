@@ -1,0 +1,438 @@
+{
+ "id": "cyp_mh_104w",
+ "title": "Children's mental health: waiting over 104 weeks (pathway D)",
+ "one_line": "Share of children and young people's open mental health referral-spells (pathway D) still waiting after more than 104 weeks for help to start.",
+ "published": "Monthly, NHS England Digital, Mental Health Services Monthly Statistics (MHSDS referral-spells file, measure MRS09b)",
+ "sources": [
+  {
+   "id": "ipr",
+   "label": "NHS England Board: Integrated Performance Report, November 2026",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "pub",
+   "label": "NHS England Digital: Mental Health Services Monthly Statistics, Performance September 2026",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026",
+   "publisher": "NHS England Digital",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "meta",
+   "label": "NHS England Digital: MHSDS combined metadata (11 November 2026)",
+   "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/datasets/mhsds/statistics-and-reports/mhsds-combined-metadata-11112026.xlsx",
+   "publisher": "NHS England Digital",
+   "date": "2026-11-11"
+  },
+  {
+   "id": "guide",
+   "label": "NHS England Digital: Children and young people waiting times (referral spells) quick guide to submitting MHSDS data",
+   "url": "https://digital.nhs.uk/data-and-information/data-collections-and-data-sets/data-sets/mental-health-services-data-set/submit-data/quick-guides-to-submitting-mhsds-data/children-and-young-people-referral-spells",
+   "publisher": "NHS England Digital",
+   "date": "2026"
+  },
+  {
+   "id": "code",
+   "label": "NHS England Digital (GitHub): 4w_waits_prep.py, referral-spell code used for the publication",
+   "url": "https://github.com/NHSDigital/mental-health-monthly-statistics/blob/main/Mental_Health_Monthly_Statistics/menh_bbrb/notebooks/02_Specific_Prepare/02_4w_waits/4w_waits_prep.py",
+   "publisher": "NHS England Digital",
+   "date": "2026"
+  },
+  {
+   "id": "dq",
+   "label": "NHS England Digital: MHSDS Performance September 2026, data quality statement",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026/data-quality",
+   "publisher": "NHS England Digital",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "nof",
+   "label": "NHS England: NHS Oversight Framework 2026/27",
+   "url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
+   "publisher": "NHS England",
+   "date": "2026-06-11"
+  },
+  {
+   "id": "cc2024",
+   "label": "Children's Commissioner: over a quarter of a million children still waiting for mental health support (Children's Mental Health Services 2022-23)",
+   "url": "https://www.childrenscommissioner.gov.uk/blog/over-a-quarter-of-a-million-children-still-waiting-for-mental-health-support",
+   "publisher": "Children's Commissioner for England",
+   "date": "2024-03-15"
+  },
+  {
+   "id": "cc2025",
+   "label": "Children's Commissioner: press notice on waiting times and inequality in children's mental health care (2023-24 data)",
+   "url": "https://www.childrenscommissioner.gov.uk/news/press-notice-childrens-commissioner-calls-for-urgent-action-to-tackle-waiting-times-and-inequality-in-mental-health-care-for-children",
+   "publisher": "Children's Commissioner for England",
+   "date": "2025-05-18"
+  }
+ ],
+ "what": [
+  {
+   "text": "Of all open CYP referral-spells in pathway D at the end of the month, the percentage that have waited more than 104 weeks without a full clock stop (MRS09a divided by MRS09).",
+   "src": [
+    "meta"
+   ]
+  },
+  {
+   "text": "England was 26.9% in September 2026, down 1.2 points on August; NHS England reports trusts ranging from 2% to 57%.",
+   "src": [
+    "ipr"
+   ]
+  },
+  {
+   "text": "Pathway D means spells with at least one 'other' referral: not for autism, other neurodevelopmental conditions or gender identity.",
+   "src": [
+    "guide",
+    "ipr"
+   ]
+  },
+  {
+   "text": "A referral-spell joins a child's referrals to one provider that overlap, or that start within 5 days of the previous one ending. The wait runs from the first referral.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "The clock only stops when the spell has a care contact, a baseline outcome measure, and an agreed care plan, a recorded intervention or an ADHD/autism assessment.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "It is a scoring metric for trusts in the NHS Oversight Framework 2026/27.",
+   "src": [
+    "nof"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Child referred for low mood 2.5 years ago, seen once, no outcome measure or care plan recorded",
+   "verdict": "counts",
+   "why": "One contact is not a full clock stop; an outcome measure and a care plan or intervention are also needed.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "case": "Child referred 2.5 years ago with contact, baseline questionnaire and an agreed care plan all recorded",
+   "verdict": "does not count",
+   "why": "All three clock-stop elements are present, so the spell is no longer waiting.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "case": "Referral only for suspected autism, to an autism service, open 3 years",
+   "verdict": "does not count",
+   "why": "Primary reason 25 or an autism team puts the spell in pathway C, not D.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "case": "Child with an open anxiety referral and an open autism referral at the same provider, 2.5 years",
+   "verdict": "counts",
+   "why": "The anxiety referral is an 'other' referral, so the spell is in pathway D (and in the overlap group E).",
+   "src": [
+    "guide",
+    "code"
+   ]
+  },
+  {
+   "case": "Referred at 17, now 19 and still waiting",
+   "verdict": "counts",
+   "why": "Scope is age 0 to 17 when the referral was received, so some people counted are now adults.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "case": "Referral to a crisis resolution or paediatric liaison team",
+   "verdict": "does not count",
+   "why": "Crisis team types are excluded from CYP referral-spells.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "case": "Referral with eating disorder as primary reason to an eating disorder team",
+   "verdict": "does not count",
+   "why": "Eating disorder referrals are excluded unless made to a single point of access or a mental health support team.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "case": "Referral to a digital provider such as Kooth",
+   "verdict": "does not count",
+   "why": "Four digital provider codes are excluded.",
+   "src": [
+    "guide",
+    "code"
+   ]
+  },
+  {
+   "case": "First referral discharged, second opened 3 days later; 110 weeks since the first",
+   "verdict": "counts",
+   "why": "A referral starting within 5 days of the last one ending joins the same spell, so the wait runs from the first.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "case": "Child admitted to a mental health ward during the referral",
+   "verdict": "does not count",
+   "why": "Referrals with a linked hospital spell are excluded.",
+   "src": [
+    "guide",
+    "code"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Providers submit referrals, contacts, care plans, outcome scores and SNOMED-coded activity to MHSDS each month. NHS England Digital builds the spells centrally; nobody submits a wait.",
+   "src": [
+    "guide",
+    "code"
+   ]
+  },
+  {
+   "text": "Contacts must be attended, by face to face, phone, talk type or video. Indirect activity recorded against the referral also counts as contact.",
+   "src": [
+    "guide",
+    "code"
+   ]
+  },
+  {
+   "text": "Interventions must come from the psychological therapies, psychosocial interventions or medication reference sets. The Current View tool does not count as a baseline outcome.",
+   "src": [
+    "guide",
+    "code"
+   ]
+  },
+  {
+   "text": "A spell is open only if an in-scope referral flowed in that month's submission and at least one referral was open at month end.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "Pathways use the latest primary reason for referral and any team type recorded while the referral was in scope. Pathways overlap.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "Published in the separate referral-spells file (measure IDs starting MRS) by England, region, ICB, sub-ICB and provider.",
+   "src": [
+    "pub",
+    "meta"
+   ]
+  },
+  {
+   "text": "Sub-national counts are rounded to the nearest 5 and percentages to whole numbers; counts under 5 are suppressed.",
+   "src": [
+    "dq"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "The IPR calls it waiting 'for contact', but the measure waits for a full clock stop, so a child already seen can still count.",
+   "src": [
+    "ipr",
+    "meta",
+    "guide"
+   ]
+  },
+  {
+   "text": "Pathway D is less than half of all waits: 260,919 of 568,578 open CYP spells in England in September 2026.",
+   "src": [
+    "pub",
+    "meta"
+   ],
+   "evidence": {
+    "label": "England pathway D open spells (MRS09)",
+    "raw": {
+     "file": "raw/mhaccess/mhaccess_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "BREAKDOWN": "England; Pathway",
+      "PRIMARY_LEVEL": "d",
+      "MEASURE_ID": "MRS09"
+     },
+     "columns": [
+      "BREAKDOWN",
+      "PRIMARY_LEVEL",
+      "MEASURE_ID",
+      "MEASURE_VALUE"
+     ]
+    },
+    "check": {
+     "type": "equals",
+     "column": "MEASURE_VALUE",
+     "expect": "260919"
+    }
+   }
+  },
+  {
+   "text": "Somerset NHS FT was 49% in September 2026, near the top of the 2% to 57% trust range the IPR reports.",
+   "src": [
+    "ipr",
+    "pub"
+   ],
+   "evidence": {
+    "label": "RH5 pathway D, MRS09b",
+    "raw": {
+     "file": "raw/mhaccess/mhaccess_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "BREAKDOWN": "Provider; Pathway",
+      "PRIMARY_LEVEL": "RH5",
+      "SECONDARY_LEVEL": "d",
+      "MEASURE_ID": "MRS09b"
+     },
+     "columns": [
+      "PRIMARY_LEVEL",
+      "SECONDARY_LEVEL",
+      "MEASURE_ID",
+      "MEASURE_VALUE"
+     ]
+    },
+    "check": {
+     "type": "equals",
+     "column": "MEASURE_VALUE",
+     "expect": "49"
+    }
+   }
+  },
+  {
+   "text": "Somerset ICB, counting its residents at any provider, shows 37%; the BNSSG ICB shows 9%. ICB and trust figures are different populations.",
+   "src": [
+    "pub"
+   ],
+   "evidence": {
+    "label": "QSL pathway D, MRS09b",
+    "raw": {
+     "file": "raw/mhaccess/mhaccess_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "BREAKDOWN": "ICB of GP Practice or Residence; Pathway",
+      "PRIMARY_LEVEL": "QSL",
+      "SECONDARY_LEVEL": "d",
+      "MEASURE_ID": "MRS09b"
+     },
+     "columns": [
+      "PRIMARY_LEVEL",
+      "SECONDARY_LEVEL",
+      "MEASURE_ID",
+      "MEASURE_VALUE"
+     ]
+    },
+    "check": {
+     "type": "equals",
+     "column": "MEASURE_VALUE",
+     "expect": "37"
+    }
+   }
+  },
+  {
+   "text": "Local percentages are worked out from unrounded counts, so the published counts (for Somerset NHS FT 1,185 of 2,440) will not always reproduce them exactly.",
+   "src": [
+    "dq"
+   ]
+  },
+  {
+   "text": "The Children's Commissioner found waits almost always rise when only direct contact with professionals is counted; official figures include contact such as professionals' meetings.",
+   "src": [
+    "cc2025"
+   ]
+  },
+  {
+   "text": "A spell stays open until every referral in it is closed, so referrals never closed in the record can look like very long waits.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "NHS England updated its quick guide on how spells are built and closed after questions from local systems.",
+   "src": [
+    "ipr"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "Close finished referrals with a discharge, rejection or closure date so they stop counting as open spells.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "Record the baseline outcome measure, agreed care plan and SNOMED-coded intervention when help actually starts, so real care stops the clock.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "Record an accurate primary reason for referral and team type, which decide the pathway.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "NHS England has asked for all waits over 78 weeks to be eliminated in 2027/28 medium-term planning. The Midlands region has written a resource on ending 104-week waits.",
+   "src": [
+    "ipr"
+   ]
+  },
+  {
+   "text": "The Children's Commissioner wants no child waiting more than four weeks for assessment and four for treatment, measured by one national referral-to-treatment measure.",
+   "src": [
+    "cc2025"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "Closing a long-waiting referral without treatment removes it from the count. The Children's Commissioner found 39% of 2022-23 referrals closed before support. Do audits check why long waiters' referrals are closed?",
+   "kind": "possible",
+   "src": [
+    "cc2024",
+    "guide"
+   ]
+  },
+  {
+   "text": "If a referral is closed and a new one opened more than 5 days later, a new spell starts. Could this restart a long wait?",
+   "kind": "possible",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "The clock stops on a recorded care plan or intervention code. Could a token care plan or one session stop it before help really starts?",
+   "kind": "possible",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "Recoding the primary reason to autism or another neurodevelopmental reason moves a spell out of pathway D. Is that recoding ever checked?",
+   "kind": "possible",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "When a referral stops being submitted, its spell is treated as closed. Could dropping long waiters from submissions shorten the list?",
+   "kind": "possible",
+   "src": [
+    "guide"
+   ]
+  }
+ ]
+}

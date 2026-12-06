@@ -231,7 +231,7 @@ def load_metrics():
     """metrics/<id>.json pages (files starting research_ are drafts and are skipped)."""
     out = []
     for f in sorted((HERE / "metrics").glob("*.json")):
-        if not f.name.startswith("research_"):
+        if not f.name.startswith("research_") and f.stem != "registry":
             out.append(json.loads(f.read_text(encoding="utf-8")))
     return out
 

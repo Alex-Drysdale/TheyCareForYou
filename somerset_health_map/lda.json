@@ -1,0 +1,174 @@
+{
+ "_meta": {
+  "period": "September 2026",
+  "source_url": "https://files.digital.nhs.uk/84/A3DE98/LD_AT_DataTables_Sep2026.xlsx",
+  "landing_page": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-september-2026-mhsds-august-2026",
+  "published": "2026-10-15",
+  "processed": "2026-12-06T21:54:59",
+  "england": {
+   "lda_long_stay": 44.2
+  },
+  "ipr_england": {
+   "lda_long_stay": 44.2
+  },
+  "england_series": {
+   "2026-04": 45.4,
+   "2026-05": 44.8,
+   "2026-06": 44.2,
+   "2026-07": 44.7,
+   "2026-08": 44.0,
+   "2026-09": 44.2
+  },
+  "method": {
+   "lda_long_stay": "AT table 5.7: inpatients at month end with total length of stay of 9+ months (under 18), 2+ years (adults, not restricted) or 5+ years (restricted adults) / all inpatients at month end; England recomputed from the published (rounded) counts 935 / 2115."
+  },
+  "note": "Table 5.7 is the original monthly data cut. ICB = originating ICB; patients commissioned by hubs or provider collaboratives are only in the England total. ICB counts are rounded to 5, so the published ICB proportion (from unrounded counts) is the figure to use."
+ },
+ "QSL": {
+  "name": "NHS Somerset ICB",
+  "lda_long_stay": {
+   "value": 31.0,
+   "num": 5.0,
+   "den": 15.0,
+   "period": "September 2026 (inpatients at 30/09/2026)",
+   "raw": {
+    "file": "raw/lda/lda_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Org code": "QSL",
+     "Measure": "Current inpatients with the longest lengths of stay",
+     "Month": "2026-09"
+    },
+    "columns": [
+     "Org code",
+     "Org name",
+     "Measure",
+     "Month",
+     "Numerator",
+     "Denominator",
+     "Proportion"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "Proportion",
+    "expect": "31"
+   },
+   "breakdown": {
+    "adult non-restricted inpatients with lengths of stay of 2+ years": {
+     "Numerator": "*",
+     "Denominator": "10",
+     "Proportion": "*"
+    },
+    "adult restricted inpatients with lengths of stay of 5+ years": {
+     "Numerator": "*",
+     "Denominator": "*",
+     "Proportion": "*"
+    },
+    "under 18 inpatients with lengths of stay of 9+ months": {
+     "Numerator": "*",
+     "Denominator": "*",
+     "Proportion": "*"
+    }
+   }
+  }
+ },
+ "QOX": {
+  "name": "NHS Bath and North East Somerset, Swindon and Wiltshire ICB",
+  "lda_long_stay": {
+   "value": 46.0,
+   "num": 15.0,
+   "den": 35.0,
+   "period": "September 2026 (inpatients at 30/09/2026)",
+   "raw": {
+    "file": "raw/lda/lda_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Org code": "QOX",
+     "Measure": "Current inpatients with the longest lengths of stay",
+     "Month": "2026-09"
+    },
+    "columns": [
+     "Org code",
+     "Org name",
+     "Measure",
+     "Month",
+     "Numerator",
+     "Denominator",
+     "Proportion"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "Proportion",
+    "expect": "46"
+   },
+   "breakdown": {
+    "adult non-restricted inpatients with lengths of stay of 2+ years": {
+     "Numerator": "10",
+     "Denominator": "25",
+     "Proportion": "37"
+    },
+    "adult restricted inpatients with lengths of stay of 5+ years": {
+     "Numerator": "*",
+     "Denominator": "*",
+     "Proportion": "*"
+    },
+    "under 18 inpatients with lengths of stay of 9+ months": {
+     "Numerator": "*",
+     "Denominator": "*",
+     "Proportion": "*"
+    }
+   }
+  }
+ },
+ "QUY": {
+  "name": "NHS Bristol, North Somerset and South Gloucestershire ICB",
+  "lda_long_stay": {
+   "value": 59.0,
+   "num": 20.0,
+   "den": 30.0,
+   "period": "September 2026 (inpatients at 30/09/2026)",
+   "raw": {
+    "file": "raw/lda/lda_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Org code": "QUY",
+     "Measure": "Current inpatients with the longest lengths of stay",
+     "Month": "2026-09"
+    },
+    "columns": [
+     "Org code",
+     "Org name",
+     "Measure",
+     "Month",
+     "Numerator",
+     "Denominator",
+     "Proportion"
+    ]
+   },
+   "check": {
+    "type": "equals",
+    "column": "Proportion",
+    "expect": "59"
+   },
+   "breakdown": {
+    "adult non-restricted inpatients with lengths of stay of 2+ years": {
+     "Numerator": "15",
+     "Denominator": "15",
+     "Proportion": "76"
+    },
+    "adult restricted inpatients with lengths of stay of 5+ years": {
+     "Numerator": "5",
+     "Denominator": "10",
+     "Proportion": "54"
+    },
+    "under 18 inpatients with lengths of stay of 9+ months": {
+     "Numerator": "*",
+     "Denominator": "*",
+     "Proportion": "*"
+    }
+   }
+  }
+ }
+}

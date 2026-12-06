@@ -1,0 +1,44 @@
+{
+ "id": "amb_999",
+ "title": "Ambulance: mean 999 call answer time",
+ "one_line": "Average seconds from a 999 call connecting to the ambulance control room to a call taker answering it.",
+ "published": "Monthly, NHS England, Ambulance Quality Indicators: Systems Indicators (AmbSYS)",
+ "sources": [
+  {"id": "spec", "label": "NHS England: AmbSYS specification, 30 January 2026", "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/20260130-AmbSYS-specification.pdf", "publisher": "NHS England", "date": "2026-01-30"},
+  {"id": "note", "label": "NHS England: AQI Statistical Note, 12 November 2026", "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/20261112-AQI-Stats-Note-dgf7k.pdf", "publisher": "NHS England", "date": "2026-11-12"},
+  {"id": "csv", "label": "NHS England: AmbSYS October 2018 to October 2026 (CSV)", "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/AmbSYS-to-Oct-2026-b34sa.csv", "publisher": "NHS England", "date": "2026-11-12"},
+  {"id": "bevan2009", "label": "Bevan G, Hamblin R. Hitting and missing targets by ambulance services for emergency calls. JRSS A 2009;172(1):161-90", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2667302", "publisher": "Royal Statistical Society", "date": "2009"}
+ ],
+ "what": [
+  {"text": "Despite the IPR's wording, this is call answer time, not the time for an ambulance to arrive: total answer time divided by calls answered (AmbSYS A2 / A1).", "src": ["spec"]},
+  {"text": "England October 2026: 8 seconds, the slowest since December 2023, with 30.4 thousand calls answered a day.", "src": ["note", "csv"]}
+ ],
+ "counts": [
+  {"case": "999 or 112 call answered by the ambulance control room", "verdict": "counts", "why": "Timed from the moment BT first tries to connect the call to the moment a call taker answers.", "src": ["spec"]},
+  {"case": "Caller hangs up before the call is answered", "verdict": "does not count", "why": "Abandoned calls are excluded from both the count and the times.", "src": ["spec"]},
+  {"case": "Police, fire or a GP ringing a direct-dial line", "verdict": "does not count", "why": "Only calls on the 999 emergency lines are included.", "src": ["spec"]},
+  {"case": "NHS 111 case passed electronically to the ambulance service", "verdict": "does not count", "why": "Excluded from call answer times unless the 111 call is put straight through to the 999 line.", "src": ["spec", "note"]},
+  {"case": "Call answered but no connect time recorded", "verdict": "counts", "why": "Counted with an answer time of zero seconds.", "src": ["spec"]}
+ ],
+ "recorded": [
+  {"text": "Trusts send total seconds and the number of calls answered; NHS England divides and rounds to the nearest second.", "src": ["spec"]},
+  {"text": "Since October 2022 NHS England also counts calls automatically diverted between trusts, taken straight from the national call routing platform.", "src": ["spec"]}
+ ],
+ "differs": [
+  {"text": "The mean is pulled up by a few long waits. In October 2026 half of SWAST's 999 calls were answered in 0 seconds, but one in ten took 35 seconds or more.", "src": ["csv"],
+   "evidence": {"label": "RYF 90th centile call answer (A114)",
+    "raw": {"file": "raw/ambulance/ambulance_local_rows.csv", "format": "csv", "find": {"Org Code": "RYF", "Year": "2026", "Month": "10"}, "columns": ["A3", "A4", "A114"]},
+    "check": {"type": "equals", "column": "A114", "expect": 35}}},
+  {"text": "SWAST's mean was 9 seconds against England's 8. It answered 806 calls diverted from other trusts and had 254 diverted out.", "src": ["csv"],
+   "evidence": {"label": "RYF mean call answer (A3)",
+    "raw": {"file": "raw/ambulance/ambulance_local_rows.csv", "format": "csv", "find": {"Org Code": "RYF", "Year": "2026", "Month": "10"}, "columns": ["A1", "A2", "A3", "A124", "A125"]},
+    "check": {"type": "equals", "column": "A3", "expect": 9}}}
+ ],
+ "improve": [
+  {"text": "On this site: show the 90th centile next to the mean, since most calls are answered almost at once.", "src": ["csv"]}
+ ],
+ "gaming": [
+  {"text": "A 2006 audit found some ambulance trusts did not start the clock as soon as a 999 call was received. That was for response times, not call answer.", "kind": "documented", "src": ["bevan2009"]},
+  {"text": "A missing connect time counts as zero seconds. Could gaps in telephony records make answer times look faster?", "kind": "possible", "src": ["spec"]}
+ ]
+}

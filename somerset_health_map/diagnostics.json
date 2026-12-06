@@ -1,0 +1,388 @@
+{
+ "_meta": {
+  "period": "September 2026",
+  "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip",
+  "landing_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostics-waiting-times-and-activity/monthly-diagnostics-waiting-times-and-activity/monthly-diagnostics-data-2026-27/",
+  "published": "2026-11-12",
+  "processed": "2026-12-06T21:51:48",
+  "england": {
+   "diag_6w": 22.6
+  },
+  "ipr_england": {
+   "diag_6w": 22.6
+  },
+  "england_detail": {
+   "diag_6w": {
+    "num": 422997,
+    "den": 1874878,
+    "raw": {
+     "file": "raw/diagnostics/diagnostics_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Diagnostic Tests": "TOTAL"
+     },
+     "columns": [
+      "06 < 07 Weeks",
+      "07 < 08 Weeks",
+      "08 < 09 Weeks",
+      "09 < 10 Weeks",
+      "10 < 11 Weeks",
+      "11 < 12 Weeks",
+      "12 < 13 Weeks",
+      "13+ Weeks",
+      "Total WL"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "06 < 07 Weeks",
+      "07 < 08 Weeks",
+      "08 < 09 Weeks",
+      "09 < 10 Weeks",
+      "10 < 11 Weeks",
+      "11 < 12 Weeks",
+      "12 < 13 Weeks",
+      "13+ Weeks"
+     ],
+     "den": [
+      "Total WL"
+     ],
+     "dp": 1,
+     "expect": 22.6
+    }
+   }
+  },
+  "method": {
+   "diag_6w": "Patients waiting 6 weeks or more (06<07 to 13+ week bands) divided by Total WL, summed over all providers' TOTAL test rows, excluding NONC (non-English commissioner) rows."
+  },
+  "notes": [
+   "The DM01 extract has no England row; England is the sum of every provider's TOTAL row (all in the local rows CSV).",
+   "Provider figures cover all English commissioners; NONC rows are excluded as in NHS England's totals.",
+   "NT238 in the data is Nuffield Health, Taunton Hospital (not Bristol). Nuffield Bristol is NT206, not kept.",
+   "NT402 (3 waiting) and NT238 (1 waiting) have very small lists; their percentages mean little."
+  ]
+ },
+ "G3Z1Q": {
+  "name": "Sulis Hospital Bath (Foxcote Avenue)",
+  "diag_6w": {
+   "value": 3.0,
+   "num": 9,
+   "den": 302,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/diagnostics/diagnostics_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Provider Org Code": "G3Z1Q",
+     "Diagnostic Tests": "TOTAL"
+    },
+    "columns": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks",
+     "Total WL"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks"
+    ],
+    "den": [
+     "Total WL"
+    ],
+    "dp": 1,
+    "expect": 3.0
+   }
+  }
+ },
+ "NT238": {
+  "name": "Nuffield Health, Taunton Hospital",
+  "diag_6w": {
+   "value": 0.0,
+   "num": 0,
+   "den": 1,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/diagnostics/diagnostics_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Provider Org Code": "NT238",
+     "Diagnostic Tests": "TOTAL"
+    },
+    "columns": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks",
+     "Total WL"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks"
+    ],
+    "den": [
+     "Total WL"
+    ],
+    "dp": 1,
+    "expect": 0.0
+   }
+  }
+ },
+ "NT402": {
+  "name": "Bath Clinic",
+  "diag_6w": {
+   "value": 0.0,
+   "num": 0,
+   "den": 3,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/diagnostics/diagnostics_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Provider Org Code": "NT402",
+     "Diagnostic Tests": "TOTAL"
+    },
+    "columns": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks",
+     "Total WL"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks"
+    ],
+    "den": [
+     "Total WL"
+    ],
+    "dp": 1,
+    "expect": 0.0
+   }
+  }
+ },
+ "NTPH1": {
+  "name": "Practice Plus Group Hospital - Shepton Mallet",
+  "diag_6w": {
+   "value": 14.9,
+   "num": 90,
+   "den": 606,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/diagnostics/diagnostics_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Provider Org Code": "NTPH1",
+     "Diagnostic Tests": "TOTAL"
+    },
+    "columns": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks",
+     "Total WL"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks"
+    ],
+    "den": [
+     "Total WL"
+    ],
+    "dp": 1,
+    "expect": 14.9
+   }
+  }
+ },
+ "RA7": {
+  "name": "Bristol NHS Foundation Trust",
+  "diag_6w": {
+   "value": 6.4,
+   "num": 1716,
+   "den": 26979,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/diagnostics/diagnostics_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Provider Org Code": "RA7",
+     "Diagnostic Tests": "TOTAL"
+    },
+    "columns": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks",
+     "Total WL"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks"
+    ],
+    "den": [
+     "Total WL"
+    ],
+    "dp": 1,
+    "expect": 6.4
+   }
+  }
+ },
+ "RD1": {
+  "name": "Royal United Hospitals Bath NHS Foundation Trust",
+  "diag_6w": {
+   "value": 14.0,
+   "num": 1078,
+   "den": 7683,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/diagnostics/diagnostics_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Provider Org Code": "RD1",
+     "Diagnostic Tests": "TOTAL"
+    },
+    "columns": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks",
+     "Total WL"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks"
+    ],
+    "den": [
+     "Total WL"
+    ],
+    "dp": 1,
+    "expect": 14.0
+   }
+  }
+ },
+ "RH5": {
+  "name": "Somerset NHS Foundation Trust",
+  "diag_6w": {
+   "value": 20.5,
+   "num": 2710,
+   "den": 13197,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/diagnostics/diagnostics_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Provider Org Code": "RH5",
+     "Diagnostic Tests": "TOTAL"
+    },
+    "columns": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks",
+     "Total WL"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "06 < 07 Weeks",
+     "07 < 08 Weeks",
+     "08 < 09 Weeks",
+     "09 < 10 Weeks",
+     "10 < 11 Weeks",
+     "11 < 12 Weeks",
+     "12 < 13 Weeks",
+     "13+ Weeks"
+    ],
+    "den": [
+     "Total WL"
+    ],
+    "dp": 1,
+    "expect": 20.5
+   }
+  }
+ }
+}

@@ -1,0 +1,547 @@
+{
+ "id": "diag_6w",
+ "title": "Diagnostic tests: waits over 6 weeks",
+ "one_line": "Share of people still waiting for one of 15 key diagnostic tests at month end who have waited 6 weeks or more.",
+ "published": "Monthly, NHS England, Diagnostic Waiting Times and Activity (DM01) via SDCS",
+ "sources": [
+  {
+   "id": "guide",
+   "label": "NHS England: DM01 guidance v9, completing the monthly diagnostic waiting times and activity collection",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/05/DM01-Guidance-v9.pdf",
+   "publisher": "NHS England",
+   "date": "2026-03-10"
+  },
+  {
+   "id": "faqs",
+   "label": "NHS England: DM01 FAQs v6",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/05/DM01-FAQs-v6.pdf",
+   "publisher": "NHS England",
+   "date": "2025-05-29"
+  },
+  {
+   "id": "dq",
+   "label": "NHS England: Data quality and methodology statement, monthly diagnostic waiting times and activity",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2013/08/Diagnostics-Data-Quality-Statement.pdf",
+   "publisher": "NHS England",
+   "date": "2013"
+  },
+  {
+   "id": "report",
+   "label": "NHS England: Diagnostic Waiting Times and Activity, September 2026 monthly report",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/DWTA-September-2026-Report_BT5O0T.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "extract",
+   "label": "NHS England: DM01 September 2026 full extract (CSV in zip)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip",
+   "publisher": "NHS England",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "page",
+   "label": "NHS England: Monthly diagnostics data 2026-27 (statistics page)",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostics-waiting-times-and-activity/monthly-diagnostics-waiting-times-and-activity/monthly-diagnostics-data-2026-27/",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "echo",
+   "label": "NHS England: Annex C, DM01 guidance for echocardiography (PRN00140)",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2023/08/PRN00140_Reporting-Diagnostic-Activity-and-Waiting-Times-DM01-in-Echocardiography_August-2023.pdf",
+   "publisher": "NHS England",
+   "date": "2023-08-01"
+  },
+  {
+   "id": "aud",
+   "label": "NHS England: Reporting diagnostics activity and waiting times (DM01) for audiology, Annexe A",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/01/Annexe-A-Audiology-v1.pdf",
+   "publisher": "NHS England",
+   "date": "2024-11"
+  },
+  {
+   "id": "consult",
+   "label": "NHS England: Quarterly Diagnostics Census and Monthly Diagnostics Waiting Times and Activity Return consultation",
+   "url": "https://www.engage.england.nhs.uk/consultation/diagnostics-census-waiting-times-activity-return/supporting_documents/diagnosticsconsultationdocument.pdf",
+   "publisher": "NHS England",
+   "date": "2018-02-08"
+  },
+  {
+   "id": "richards",
+   "label": "Richards M. Diagnostics: Recovery and Renewal, independent review of diagnostic services for NHS England",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2020/11/diagnostics-recovery-and-renewal-independent-review-of-diagnostic-services-for-nhs-england-2.pdf",
+   "publisher": "NHS England",
+   "date": "2020-10"
+  },
+  {
+   "id": "nuffield",
+   "label": "Nuffield Trust: Diagnostic test waiting times (QualityWatch indicator)",
+   "url": "https://www.nuffieldtrust.org.uk/resource/diagnostic-test-waiting-times",
+   "publisher": "Nuffield Trust",
+   "date": "2026-04-30"
+  },
+  {
+   "id": "rcr",
+   "label": "Royal College of Radiologists: Nearly half of NHS trusts missing test waiting time target as backlogs grow",
+   "url": "https://www.rcr.ac.uk/news-policy/latest-updates/nearly-half-of-nhs-trusts-missing-test-waiting-time-target-as-backlogs-grow/",
+   "publisher": "Royal College of Radiologists",
+   "date": "2025-12-01"
+  }
+ ],
+ "what": [
+  {
+   "text": "Share of patients still waiting for one of 15 key diagnostic tests at month end who had waited 6 weeks or more since referral. England, September 2026: 422,997 of 1,874,878, or 22.6%.",
+   "src": [
+    "report",
+    "extract"
+   ]
+  },
+  {
+   "text": "The 15 tests: imaging (MRI, CT, non-obstetric ultrasound, barium enema, DEXA), physiological science (audiology, echocardiography, electrophysiology, peripheral neurophysiology, sleep studies, urodynamics) and endoscopy (colonoscopy, flexi sigmoidoscopy, cystoscopy, gastroscopy).",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "The NHS Constitution pledges no one should wait 6 weeks or more; the operational standard is under 1%. The 2025/26 Standard Contract seeks progress towards at most 5%.",
+   "src": [
+    "report"
+   ]
+  },
+  {
+   "text": "RCR reports an interim planning target of no more than 20% waiting 6 weeks, to be met by 2027. In September 2025, 61 of 133 acute trusts missed it.",
+   "src": [
+    "rcr"
+   ]
+  },
+  {
+   "text": "The 1% standard was last met nationally in November 2013. In September 2026, 127 of 133 reporting acute trusts missed it.",
+   "src": [
+    "report"
+   ]
+  },
+  {
+   "text": "Two separate measures: the waiting list is a snapshot of people still waiting on the last day of the month; activity counts tests done during the month (2,648,780 in September 2026).",
+   "src": [
+    "report",
+    "faqs"
+   ]
+  },
+  {
+   "text": "Tests differ widely. In September 2026, 9.7% of people waiting for CT had waited 6+ weeks, against 45.2% for urodynamics.",
+   "src": [
+    "report"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "GP refers for an MRI; still waiting 7 weeks later on the last day of the month",
+   "verdict": "counts",
+   "why": "On the waiting list and in the 6+ week group. All referral routes and settings count, including direct access from GPs.",
+   "src": [
+    "guide",
+    "faqs"
+   ]
+  },
+  {
+   "case": "Referred on a Monday, still waiting at the end of the Monday six weeks later",
+   "verdict": "counts",
+   "why": "Referral day is day 0. Day 42 is a breach from the start of that day, whatever time the referral was made.",
+   "src": [
+    "faqs"
+   ]
+  },
+  {
+   "case": "6-month check cystoscopy booked as part of a treatment plan, not yet due",
+   "verdict": "does not count",
+   "why": "Planned or surveillance tests on a planned list are excluded from the waiting list. They are counted as planned activity when done.",
+   "src": [
+    "guide",
+    "faqs"
+   ]
+  },
+  {
+   "case": "Surveillance echo was due in July; still not done at the end of August",
+   "verdict": "counts",
+   "why": "Once a planned test is overdue it moves to the active waiting list. The clock starts from the date the test was due.",
+   "src": [
+    "faqs",
+    "echo"
+   ]
+  },
+  {
+   "case": "Patient misses a reasonably offered colonoscopy appointment",
+   "verdict": "depends",
+   "why": "Stays on the list, but the clock resets to zero from the missed appointment date. A missed appointment offered at short notice does not reset it.",
+   "src": [
+    "guide",
+    "faqs"
+   ]
+  },
+  {
+   "case": "Patient turns down an appointment offered for next week",
+   "verdict": "counts",
+   "why": "A reasonable offer needs three or more weeks' notice. Declining a shorter-notice offer does not reset the clock.",
+   "src": [
+    "faqs"
+   ]
+  },
+  {
+   "case": "Emergency inpatient needs a CT scan during the admission",
+   "verdict": "does not count",
+   "why": "Not on the waiting list. The scan is counted as unscheduled activity, as are tests in A&E.",
+   "src": [
+    "guide",
+    "faqs"
+   ]
+  },
+  {
+   "case": "Colonoscopy after a positive bowel screening (FIT) result",
+   "verdict": "counts",
+   "why": "The screening test itself is excluded, but any diagnostic test triggered by an abnormal screening result is included.",
+   "src": [
+    "guide",
+    "faqs"
+   ]
+  },
+  {
+   "case": "Endoscopy abandoned under sedation; patient relisted for a general anaesthetic",
+   "verdict": "counts",
+   "why": "No clock restart is allowed. Waits like this are meant to sit within the 1% tolerance.",
+   "src": [
+    "faqs"
+   ]
+  },
+  {
+   "case": "Gastroscopy and colonoscopy booked together in one session",
+   "verdict": "counts",
+   "why": "One wait, recorded on one endoscopy line, but two units of activity when done.",
+   "src": [
+    "faqs"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Providers fill in an aggregate spreadsheet by commissioner and upload it to SDCS. Commissioners then have about 10 working days to review their figures.",
+   "src": [
+    "faqs"
+   ]
+  },
+  {
+   "text": "Waits are reported in weekly bands up to 13+ weeks. Bands above 13 weeks were dropped in 2009, so longer waits cannot be seen.",
+   "src": [
+    "dq",
+    "extract"
+   ]
+  },
+  {
+   "text": "Activity is split into waiting list, planned (surveillance) and unscheduled tests. Unscheduled covers A&E and emergency inpatients.",
+   "src": [
+    "guide"
+   ]
+  },
+  {
+   "text": "The clock belongs to the trust with clinical responsibility. If a trust outsources only the test to an independent provider, the trust still reports the wait.",
+   "src": [
+    "faqs"
+   ]
+  },
+  {
+   "text": "Community diagnostic centre (CDC) waits and activity are reported by the responsible or host trust. A separate CDC activity return stopped in June 2025.",
+   "src": [
+    "guide",
+    "report"
+   ]
+  },
+  {
+   "text": "No suspensions are allowed. The only clock adjustments are resets after missed appointments or declined reasonable offers.",
+   "src": [
+    "faqs"
+   ]
+  },
+  {
+   "text": "Welsh and Scottish residents can be reported under code NONC but are left out of provider and commissioner totals.",
+   "src": [
+    "faqs",
+    "extract"
+   ]
+  },
+  {
+   "text": "Published about 6 weeks after month end, with a CSV of every provider-commissioner-test row. Revisions are released annually; the last covered September 2025 to March 2026.",
+   "src": [
+    "report",
+    "page",
+    "dq"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "Somerset FT (RH5) reported 20.5% waiting 6+ weeks; Bristol (RA7) 6.4%. Within RH5, 44.9% of gastroscopy patients had waited 6+ weeks.",
+   "src": [
+    "extract"
+   ],
+   "evidence": {
+    "label": "RH5 gastroscopy, 6+ weeks",
+    "raw": {
+     "file": "raw/diagnostics/diagnostics_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Provider Org Code": "RH5",
+      "Diagnostic Tests": "GASTROSCOPY"
+     },
+     "columns": [
+      "06 < 07 Weeks",
+      "07 < 08 Weeks",
+      "08 < 09 Weeks",
+      "09 < 10 Weeks",
+      "10 < 11 Weeks",
+      "11 < 12 Weeks",
+      "12 < 13 Weeks",
+      "13+ Weeks",
+      "Total WL"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "06 < 07 Weeks",
+      "07 < 08 Weeks",
+      "08 < 09 Weeks",
+      "09 < 10 Weeks",
+      "10 < 11 Weeks",
+      "11 < 12 Weeks",
+      "12 < 13 Weeks",
+      "13+ Weeks"
+     ],
+     "den": [
+      "Total WL"
+     ],
+     "dp": 1,
+     "expect": 44.9
+    }
+   }
+  },
+  {
+   "text": "Small lists swing hard. At RUH Bath (RD1), 49 of 94 people waiting for peripheral neurophysiology had waited 6+ weeks: 52.1%.",
+   "src": [
+    "extract"
+   ],
+   "evidence": {
+    "label": "RD1 peripheral neurophysiology, 6+ weeks",
+    "raw": {
+     "file": "raw/diagnostics/diagnostics_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Provider Org Code": "RD1",
+      "Diagnostic Tests": "PERIPHERAL_NEUROPHYS"
+     },
+     "columns": [
+      "06 < 07 Weeks",
+      "07 < 08 Weeks",
+      "08 < 09 Weeks",
+      "09 < 10 Weeks",
+      "10 < 11 Weeks",
+      "11 < 12 Weeks",
+      "12 < 13 Weeks",
+      "13+ Weeks",
+      "Total WL"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "06 < 07 Weeks",
+      "07 < 08 Weeks",
+      "08 < 09 Weeks",
+      "09 < 10 Weeks",
+      "10 < 11 Weeks",
+      "11 < 12 Weeks",
+      "12 < 13 Weeks",
+      "13+ Weeks"
+     ],
+     "den": [
+      "Total WL"
+     ],
+     "dp": 1,
+     "expect": 52.1
+    }
+   }
+  },
+  {
+   "text": "Activity is not the same as the waiting list. At RD1, 46.3% of September's tests were planned or unscheduled, so those patients never had a reportable wait.",
+   "src": [
+    "extract",
+    "guide"
+   ],
+   "evidence": {
+    "label": "RD1 planned + unscheduled share of activity",
+    "raw": {
+     "file": "raw/diagnostics/diagnostics_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "Provider Org Code": "RD1",
+      "Diagnostic Tests": "TOTAL"
+     },
+     "columns": [
+      "Waiting List Activity",
+      "Planned Activity",
+      "Unscheduled Activity",
+      "Total Activity"
+     ]
+    },
+    "check": {
+     "type": "ratio_pct",
+     "num": [
+      "Planned Activity",
+      "Unscheduled Activity"
+     ],
+     "den": [
+      "Total Activity"
+     ],
+     "dp": 1,
+     "expect": 46.3
+    }
+   }
+  },
+  {
+   "text": "A trust's overall figure depends on its test mix. Endoscopy and audiology wait longer than CT nationally, so trusts doing more of them look worse.",
+   "src": [
+    "report",
+    "nuffield"
+   ]
+  },
+  {
+   "text": "NHS England found widespread variation in how echo services record planned waits, and significant inconsistency in audiology reporting. Both led to extra guidance.",
+   "src": [
+    "echo",
+    "aud"
+   ]
+  },
+  {
+   "text": "The data are aggregate, so NHS England says there is no way to check whether providers apply the clock reset and stop rules correctly.",
+   "src": [
+    "dq"
+   ]
+  },
+  {
+   "text": "Coverage of small independent providers is not guaranteed. In our area Bath Clinic and Nuffield Taunton reported 3 and 1 people waiting.",
+   "src": [
+    "dq",
+    "extract"
+   ]
+  },
+  {
+   "text": "England figures are commissioner based and exclude non-English residents. Totals from the CSV only match the report when NONC rows are dropped.",
+   "src": [
+    "report",
+    "faqs",
+    "extract"
+   ]
+  },
+  {
+   "text": "Only 15 tests are covered. The quarterly census of long waits for all other tests was stopped after a 2018 consultation.",
+   "src": [
+    "consult",
+    "report",
+    "dq"
+   ]
+  },
+  {
+   "text": "Scotland, Wales and Northern Ireland use different test lists, standards and clock definitions, so UK comparisons do not work.",
+   "src": [
+    "dq"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "Publish completed waits as well as the snapshot. The DQ statement notes the monthly figures count people still waiting, not how long finished waits took.",
+   "src": [
+    "dq"
+   ]
+  },
+  {
+   "text": "Show the median wait beside the 6-week share. NHS England publishes it: 2.7 weeks nationally in September 2026.",
+   "src": [
+    "report"
+   ]
+  },
+  {
+   "text": "The Richards review called for separating acute and elective diagnostics and building community diagnostic hubs to cut delays.",
+   "src": [
+    "richards"
+   ]
+  },
+  {
+   "text": "RCR calls for workforce growth and wider use of its iRefer imaging guidelines to manage demand for scans.",
+   "src": [
+    "rcr"
+   ]
+  },
+  {
+   "text": "Book planned tests for their due date. The guidance says a patient should not reach the date and then wait again.",
+   "src": [
+    "guide",
+    "faqs"
+   ]
+  },
+  {
+   "text": "Where over half of a list has waited 6+ weeks, May 2021 guidance said to prioritise by clinical need rather than waiting time.",
+   "src": [
+    "nuffield"
+   ]
+  },
+  {
+   "text": "On this site: show the test-by-test split and the list size beside each trust's figure, so test mix and small lists are visible.",
+   "src": [
+    "extract"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "Could patients stay on a planned list past their due date, outside the count? The guidance says this is not an acceptable use of a planned list.",
+   "kind": "possible",
+   "src": [
+    "guide",
+    "echo"
+   ]
+  },
+  {
+   "text": "Could clocks be reset after short-notice offers? The rules forbid it, and NHS England says aggregate data cannot show whether resets are applied correctly.",
+   "kind": "possible",
+   "src": [
+    "faqs",
+    "dq"
+   ]
+  },
+  {
+   "text": "Once someone passes 6 weeks, the measure gains nothing from seeing them sooner. Could lists be ordered to stop new breaches rather than by need?",
+   "kind": "possible",
+   "src": [
+    "report",
+    "nuffield"
+   ]
+  },
+  {
+   "text": "The definitions would allow a submitter to pick which test line carries a combined wait. Could that shift waits to a test with a better figure?",
+   "kind": "possible",
+   "src": [
+    "guide",
+    "faqs"
+   ]
+  },
+  {
+   "text": "Could unclear audiology or echo recording hide waits? NHS England found inconsistent recording but did not say it was deliberate.",
+   "kind": "possible",
+   "src": [
+    "aud",
+    "echo"
+   ]
+  }
+ ]
+}

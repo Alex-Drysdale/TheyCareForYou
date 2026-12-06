@@ -1,0 +1,388 @@
+{
+ "_meta": {
+  "period": "September 2026",
+  "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Community-health-services-waiting-lists-2026-27-September.xlsx",
+  "landing_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/community-health-services-waiting-lists/",
+  "published": "2026-11-12",
+  "processed": "2026-12-06T22:03:05",
+  "england": {
+   "community_18w": 76.1,
+   "community_52w": 7.0
+  },
+  "ipr_england": {
+   "community_18w": 76.1,
+   "community_52w": 7.0
+  },
+  "method": {
+   "community_18w": "Sum of the five week bands up to 18 weeks divided by the total waiting list (not the band sum), over all service lines; England from the Table 3 England row.",
+   "community_52w": "Waiting >52-104 weeks plus >104 weeks divided by the total waiting list (not the band sum), over all service lines; England from the Table 3 England row."
+  },
+  "raw": [
+   {
+    "file": "raw/community/community_local_rows.csv",
+    "label": "NHS England CHS waiting lists, September 2026: Table 3 national rows and Tables 4-4h rows for the local organisations, values unchanged, reshaped to one row per organisation and service line"
+   }
+  ],
+  "england_raw": {
+   "file": "raw/community/community_local_rows.csv",
+   "format": "csv",
+   "find": {
+    "Table": "Table 3",
+    "Service": "England"
+   }
+  },
+  "no_data": {
+   "QOX": "NHS Bath and North East Somerset, Swindon and Wiltshire ICB: row present in the publication but blank for every service line"
+  },
+  "notes": [
+   "ICB rows appear to be sums of providers assigned to the ICB: QSL equals RH5 and QUY equals NLX in every cell.",
+   "Providers report once, irrespective of how many ICBs they serve; the BSW ICB (QOX) row is blank."
+  ]
+ },
+ "NDA": {
+  "name": "HCRG Care Services Ltd",
+  "scope": "One national return for all HCRG Care Services contracts in England; it is not in any South West ICB total and the file cannot show the BSW share.",
+  "community_18w": {
+   "value": 75.2,
+   "num": 30403,
+   "den": 40451,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "NDA"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 75.2
+   }
+  },
+  "community_52w": {
+   "value": 3.8,
+   "num": 1520,
+   "den": 40451,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "NDA"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 3.8
+   }
+  }
+ },
+ "NLX": {
+  "name": "Sirona care & health",
+  "community_18w": {
+   "value": 63.1,
+   "num": 15497,
+   "den": 24544,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "NLX"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 63.1
+   }
+  },
+  "community_52w": {
+   "value": 17.5,
+   "num": 4287,
+   "den": 24544,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "NLX"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 17.5
+   }
+  }
+ },
+ "QSL": {
+  "name": "NHS Somerset ICB",
+  "community_18w": {
+   "value": 91.2,
+   "num": 12913,
+   "den": 14158,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "QSL"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 91.2
+   }
+  },
+  "community_52w": {
+   "value": 0.0,
+   "num": 0,
+   "den": 14158,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "QSL"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 0.0
+   }
+  }
+ },
+ "QUY": {
+  "name": "NHS Bristol, North Somerset and South Gloucestershire ICB",
+  "community_18w": {
+   "value": 63.1,
+   "num": 15497,
+   "den": 24544,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "QUY"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 63.1
+   }
+  },
+  "community_52w": {
+   "value": 17.5,
+   "num": 4287,
+   "den": 24544,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "QUY"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 17.5
+   }
+  }
+ },
+ "RH5": {
+  "name": "Somerset NHS Foundation Trust",
+  "community_18w": {
+   "value": 91.2,
+   "num": 12913,
+   "den": 14158,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "RH5"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting 0-1 weeks",
+     "Waiting >1-2 weeks",
+     "Waiting >2-4 weeks",
+     "Waiting >4-12 weeks",
+     "Waiting >12-18 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 91.2
+   }
+  },
+  "community_52w": {
+   "value": 0.0,
+   "num": 0,
+   "den": 14158,
+   "period": "September 2026",
+   "raw": {
+    "file": "raw/community/community_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "RH5"
+    },
+    "columns": [
+     "Total waiting list",
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Waiting >52-104 weeks",
+     "Waiting >104 weeks"
+    ],
+    "den": [
+     "Total waiting list"
+    ],
+    "dp": 1,
+    "expect": 0.0
+   }
+  }
+ }
+}

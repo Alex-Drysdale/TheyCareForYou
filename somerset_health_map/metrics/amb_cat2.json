@@ -1,0 +1,73 @@
+{
+ "id": "amb_cat2",
+ "title": "Ambulance: Category 2 mean response time",
+ "one_line": "Average time from clock start to the arrival of a suitable vehicle for Category 2 (emergency) 999 incidents.",
+ "published": "Monthly, NHS England, Ambulance Quality Indicators: Systems Indicators (AmbSYS)",
+ "sources": [
+  {"id": "spec", "label": "NHS England: AmbSYS specification, 30 January 2026", "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/20260130-AmbSYS-specification.pdf", "publisher": "NHS England", "date": "2026-01-30"},
+  {"id": "note", "label": "NHS England: AQI Statistical Note, 12 November 2026", "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/20261112-AQI-Stats-Note-dgf7k.pdf", "publisher": "NHS England", "date": "2026-11-12"},
+  {"id": "csv", "label": "NHS England: AmbSYS October 2018 to October 2026 (CSV)", "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/AmbSYS-to-Oct-2026-b34sa.csv", "publisher": "NHS England", "date": "2026-11-12"},
+  {"id": "uec2526", "label": "NHS England: Urgent and emergency care plan 2025/26", "url": "https://www.england.nhs.uk/wp-content/uploads/2025/06/Urgent-and-emergency-care-plan-2025-26.pdf", "publisher": "NHS England", "date": "2025-06"},
+  {"id": "mtpf", "label": "NHS England: Medium term planning framework, delivering change together 2026/27 to 2028/29", "url": "https://www.england.nhs.uk/wp-content/uploads/2025/10/medium-term-planning-framework-delivering-change-together-2026-27-to-2028-29.pdf", "publisher": "NHS England", "date": "2025-10"},
+  {"id": "nao2026", "label": "NAO: Managing the flow of patients through hospital from A&E (full report)", "url": "https://www.nao.org.uk/wp-content/uploads/2026/09/Managing-the-flow-of-patients-through-hospital-from-AE.pdf", "publisher": "National Audit Office", "date": "2026-09-09"},
+  {"id": "arp2017", "label": "Turner J et al. Ambulance Response Programme: Evaluation of Phase 1 and Phase 2, final report (University of Sheffield)", "url": "https://www.england.nhs.uk/wp-content/uploads/2017/07/ARPReport_Final.pdf", "publisher": "NHS England / University of Sheffield", "date": "2017-07"},
+  {"id": "arp2018", "label": "NHS England: Ambulance Response Programme review", "url": "https://www.england.nhs.uk/wp-content/uploads/2018/10/ambulance-response-programme-review.pdf", "publisher": "NHS England", "date": "2018-10"},
+  {"id": "bevan2009", "label": "Bevan G, Hamblin R. Hitting and missing targets by ambulance services for emergency calls. JRSS A 2009;172(1):161-90", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2667302", "publisher": "Royal Statistical Society", "date": "2009"}
+ ],
+ "what": [
+  {"text": "Total Category 2 response time divided by Category 2 incidents with a response on scene (AmbSYS A30 / A10), rounded to the nearest second.", "src": ["spec"]},
+  {"text": "England October 2026: 1,965 seconds, 00:32:45. The 90th centile was 1:07:14; both were slower than the previous 8 months.", "src": ["note", "csv"]},
+  {"text": "Category 2 covers emergencies such as stroke, heart attack, sepsis or major trauma.", "src": ["uec2526"]},
+  {"text": "The constitutional standard is an 18-minute mean, with 90% within 40 minutes. It has not been met for over 5 years.", "src": ["mtpf", "arp2018"]},
+  {"text": "Targets: a 30-minute mean in 2025/26, 25 minutes in 2026/27, and 18 minutes by the end of 2028/29.", "src": ["uec2526", "mtpf"]},
+  {"text": "The NAO reports the mean peaked at 50:00 in 2022-23 and was 30:04 in 2025-26, against 23:49 in 2017-18 to 2019-20.", "src": ["nao2026"]}
+ ],
+ "counts": [
+  {"case": "999 call coded Category 2 after 3 minutes; ambulance arrives 40 minutes later", "verdict": "counts", "why": "The clock starts at the earliest of coding, first resource assigned, or 240 seconds after call connect. Here, at coding.", "src": ["spec"]},
+  {"case": "Triage takes 6 minutes before the call is coded", "verdict": "counts", "why": "The clock starts at 240 seconds after call connect, so the first 4 minutes of the call are never in the figure.", "src": ["spec", "arp2018"]},
+  {"case": "Rapid response car arrives at 10 minutes; the patient is taken to hospital by an ambulance arriving at 50 minutes", "verdict": "counts", "why": "When the patient is conveyed, the clock stops at the arrival of the vehicle type that conveys. Recorded as 50 minutes.", "src": ["spec"]},
+  {"case": "Rapid response car arrives at 10 minutes and the patient stays at home", "verdict": "counts", "why": "With no conveyance, the clock stops at the first suitable vehicle on scene.", "src": ["spec"]},
+  {"case": "Only a community first responder attends; a control room clinician confirms no conveyance is needed", "verdict": "counts", "why": "The clock stops at the first responder's arrival. A first responder alone does not start the clock.", "src": ["spec"]},
+  {"case": "Category 2 call validated by a clinician by phone and closed without a vehicle", "verdict": "does not count", "why": "The measure only includes incidents with a response on scene.", "src": ["spec"]},
+  {"case": "Patient deteriorates during the call and is recoded Category 1", "verdict": "does not count", "why": "Reported as Category 1, with the clock restarting at the recode.", "src": ["spec"]},
+  {"case": "Crew finds the patient less unwell than the Category 2 code suggested", "verdict": "counts", "why": "Reporting uses the code just before arrival on scene; it must not be changed afterwards.", "src": ["spec"]},
+  {"case": "A GP asks for an urgent Level 2 ambulance for a patient", "verdict": "counts", "why": "Category 2 incidents include Level 2 healthcare professional and inter-facility transfer requests.", "src": ["spec"]}
+ ],
+ "recorded": [
+  {"text": "Trusts send monthly totals in seconds plus incident counts. NHS England divides and rounds; trust totals are added before dividing for England.", "src": ["spec"]},
+  {"text": "Arrival is a vehicle within a 200-metre geo-fence, or an on-scene status message or verbal confirmation to control.", "src": ["spec"]},
+  {"text": "C2 calls approved as suitable can be held from dispatch up to 15 minutes for clinical validation, or up to 40 minutes under extreme pressure.", "src": ["spec"]},
+  {"text": "Cross-border incidents are reported by the service where the incident happens. Incidents are reported on the day of the 999 call.", "src": ["spec"]},
+  {"text": "The England 90th centile is an incident-weighted average of trust centiles, not a centile of national records.", "src": ["note", "spec"]}
+ ],
+ "differs": [
+  {"text": "South Western Ambulance Service (RYF), October 2026: mean 2,536 seconds, 00:42:16, almost ten minutes slower than England's 00:32:45.", "src": ["csv"],
+   "evidence": {"label": "RYF Cat 2 mean (A31)",
+    "raw": {"file": "raw/ambulance/ambulance_local_rows.csv", "format": "csv", "find": {"Org Code": "RYF", "Year": "2026", "Month": "10"}, "columns": ["A10", "A30", "A31"]},
+    "check": {"type": "equals", "column": "A31", "expect": 2536}}},
+  {"text": "SWAST's 90th centile was 5,305 seconds, 1:28:25: one in ten Category 2 patients waited longer than that.", "src": ["csv"],
+   "evidence": {"label": "RYF Cat 2 90th centile (A32)",
+    "raw": {"file": "raw/ambulance/ambulance_local_rows.csv", "format": "csv", "find": {"Org Code": "RYF", "Year": "2026", "Month": "10"}, "columns": ["A32"]},
+    "check": {"type": "equals", "column": "A32", "expect": 5305}}},
+  {"text": "8.6% of SWAST's Category 2 incidents were Level 2 healthcare professional or inter-facility transfer requests, which are included in the mean.", "src": ["csv", "spec"],
+   "evidence": {"label": "RYF HCP + IFT Level 2 share of C2",
+    "raw": {"file": "raw/ambulance/ambulance_local_rows.csv", "format": "csv", "find": {"Org Code": "RYF", "Year": "2026", "Month": "10"}, "columns": ["A75", "A79", "A10"]},
+    "check": {"type": "ratio_pct", "num": ["A75", "A79"], "den": ["A10"], "dp": 1, "expect": 8.6}}},
+  {"text": "SWAST told NHS England its October 2026 response times may need correcting, which could add a few seconds to England's figures.", "src": ["note"]},
+  {"text": "The 2018 programme review found Category 2 means from call connect ranging from 7:52 to 34:52 across the ten services it studied.", "src": ["arp2018"]}
+ ],
+ "improve": [
+  {"text": "The response programme added more time to triage non-urgent calls so the right vehicle is sent, rather than several vehicles to stop the clock.", "src": ["arp2017"]},
+  {"text": "When a Category 2 patient is conveyed, only the conveying vehicle stops the clock, so a solo responder cannot stop it without transport.", "src": ["spec"]},
+  {"text": "Bevan and Hamblin argue for independent scrutiny of reported times and outcome measures alongside response times, to counter gaming.", "src": ["bevan2009"]},
+  {"text": "On this site: show the 90th centile next to the mean; the mean hides the longest waits.", "src": ["csv", "note"]}
+ ],
+ "gaming": [
+  {"text": "Under the old 8-minute Category A target, the Commission for Health Improvement found manual 'corrections' of response times in about a third of English ambulance trusts.", "kind": "documented", "src": ["bevan2009"]},
+  {"text": "A 2006 Department of Health audit found 6 of 31 trusts did not record response times accurately; some recategorised calls after the job to fit the time achieved.", "kind": "documented", "src": ["bevan2009"]},
+  {"text": "The Audit Commission found control room staff at the former Wiltshire Ambulance Service changed response times for nearly 600 Category A calls in 2005-06.", "kind": "documented", "src": ["bevan2009"]},
+  {"text": "The 2017 evaluation describes sending several vehicles to one call to 'stop the clock', before urgency was established, as a practice the new rules aimed to reduce.", "kind": "documented", "src": ["arp2017"]},
+  {"text": "Calls closed after clinical validation leave the measure. Could validation be used more for calls likely to wait longest?", "kind": "possible", "src": ["spec"]},
+  {"text": "The clock can start up to 240 seconds after the call connects. Could slow coding hide part of the patient's real wait?", "kind": "possible", "src": ["spec", "arp2018"]}
+ ]
+}

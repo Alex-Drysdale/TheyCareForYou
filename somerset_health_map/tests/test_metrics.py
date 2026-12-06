@@ -10,7 +10,7 @@ SECTIONS = ("what", "counts", "recorded", "differs", "improve", "gaming")
 
 
 def _metrics():
-    return [json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "metrics").glob("*.json")) if not f.name.startswith("research_")]
+    return [json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "metrics").glob("*.json")) if not f.name.startswith("research_") and f.stem != "registry"]
 
 
 METRICS = _metrics()

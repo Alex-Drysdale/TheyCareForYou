@@ -1,0 +1,143 @@
+{
+ "_meta": {
+  "period": "October 2026",
+  "status": "Provisional",
+  "source_url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+  "landing_page": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2026-27/",
+  "published": "2026-11-12",
+  "processed": "2026-12-06T21:53:52",
+  "source_file": "raw/ed12h/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+  "sheet": "12 Hour Performance",
+  "england": {
+   "ed_12h": 10.7
+  },
+  "ipr_england": {
+   "ed_12h": 10.7
+  },
+  "england_counts": {
+   "ed_12h": {
+    "num": 171680,
+    "den": 1604647
+   },
+   "all_types_pct": 7.5
+  },
+  "method": {
+   "ed_12h": "Type 1 & 2 attendances over 12 hours from arrival to admission, transfer or discharge, divided by all type 1 & 2 attendances (ECDS, provisional), as a percentage to 1 dp."
+  },
+  "raw": [
+   {
+    "file": "raw/ed12h/ed12h_local_rows.csv",
+    "label": "ECDS 12-hour performance October 2026: England, RA7, RD1, RH5 and their sites; header flattened"
+   },
+   {
+    "file": "raw/ed12h/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+    "label": "ECDS Performance workbook October 2026 (Provisional) as downloaded"
+   }
+  ]
+ },
+ "RA7": {
+  "name": "Bristol NHS Foundation Trust",
+  "publisher_name": "University Hospitals Bristol and Weston NHS Foundation Trust",
+  "ed_12h": {
+   "value": 4.3,
+   "num": 1305,
+   "den": 30480,
+   "period": "October 2026",
+   "note": "all A&E types incl. UTCs/MIUs: 4.3%; counts rounded to nearest 5; provisional; published under the old name University Hospitals Bristol and Weston, includes Southmead",
+   "raw": {
+    "file": "raw/ed12h/ed12h_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "RA7"
+    },
+    "columns": [
+     "Organisation Code",
+     "Type 1 & 2 Attendances: Total",
+     "Type 1 & 2 Attendances: Over 12 Hours",
+     "Type 1 & 2 Attendances: Percentage Over 12 Hours"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Type 1 & 2 Attendances: Over 12 Hours"
+    ],
+    "den": [
+     "Type 1 & 2 Attendances: Total"
+    ],
+    "dp": 1,
+    "expect": 4.3
+   }
+  }
+ },
+ "RD1": {
+  "name": "Royal United Hospitals Bath NHS Foundation Trust",
+  "publisher_name": "Royal United Hospitals Bath NHS Foundation Trust",
+  "ed_12h": {
+   "value": 14.6,
+   "num": 1455,
+   "den": 9950,
+   "period": "October 2026",
+   "note": "all A&E types incl. UTCs/MIUs: 14.6%; counts rounded to nearest 5; provisional",
+   "raw": {
+    "file": "raw/ed12h/ed12h_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "RD1"
+    },
+    "columns": [
+     "Organisation Code",
+     "Type 1 & 2 Attendances: Total",
+     "Type 1 & 2 Attendances: Over 12 Hours",
+     "Type 1 & 2 Attendances: Percentage Over 12 Hours"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Type 1 & 2 Attendances: Over 12 Hours"
+    ],
+    "den": [
+     "Type 1 & 2 Attendances: Total"
+    ],
+    "dp": 1,
+    "expect": 14.6
+   }
+  }
+ },
+ "RH5": {
+  "name": "Somerset NHS Foundation Trust",
+  "publisher_name": "Somerset NHS Foundation Trust",
+  "ed_12h": {
+   "value": 3.6,
+   "num": 455,
+   "den": 12555,
+   "period": "October 2026",
+   "note": "all A&E types incl. UTCs/MIUs: 2.1%; counts rounded to nearest 5; provisional",
+   "raw": {
+    "file": "raw/ed12h/ed12h_local_rows.csv",
+    "format": "csv",
+    "find": {
+     "Organisation Code": "RH5"
+    },
+    "columns": [
+     "Organisation Code",
+     "Type 1 & 2 Attendances: Total",
+     "Type 1 & 2 Attendances: Over 12 Hours",
+     "Type 1 & 2 Attendances: Percentage Over 12 Hours"
+    ]
+   },
+   "check": {
+    "type": "ratio_pct",
+    "num": [
+     "Type 1 & 2 Attendances: Over 12 Hours"
+    ],
+    "den": [
+     "Type 1 & 2 Attendances: Total"
+    ],
+    "dp": 1,
+    "expect": 3.6
+   }
+  }
+ }
+}

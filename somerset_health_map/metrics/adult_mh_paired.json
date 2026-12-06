@@ -1,0 +1,406 @@
+{
+ "id": "adult_mh_paired",
+ "title": "Adult mental health: discharges with a paired outcome score",
+ "one_line": "Share of adults discharged from community mental health services, after at least two contacts, who have an outcome score recorded at two points.",
+ "published": "Monthly (rolling quarter), NHS England Digital, Mental Health Services Monthly Statistics (MHSDS measure MHS162)",
+ "sources": [
+  {
+   "id": "ipr",
+   "label": "NHS England Board: Integrated Performance Report, November 2026",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2026/11/board-paper-item-4-integrated-performance-report-november-2026.pdf",
+   "publisher": "NHS England",
+   "date": "2026-11"
+  },
+  {
+   "id": "pub",
+   "label": "NHS England Digital: Mental Health Services Monthly Statistics, Performance September 2026",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026",
+   "publisher": "NHS England Digital",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "meta",
+   "label": "NHS England Digital: MHSDS combined metadata (11 November 2026)",
+   "url": "https://digital.nhs.uk/binaries/content/assets/website-assets/data-and-information/datasets/mhsds/statistics-and-reports/mhsds-combined-metadata-11112026.xlsx",
+   "publisher": "NHS England Digital",
+   "date": "2026-11-11"
+  },
+  {
+   "id": "code",
+   "label": "NHS England Digital (GitHub): cmh_proms_prep.py, community mental health outcomes code used for the publication",
+   "url": "https://github.com/NHSDigital/mental-health-monthly-statistics/blob/main/Mental_Health_Monthly_Statistics/menh_bbrb/notebooks/02_Specific_Prepare/11_cmh_outcomes/cmh_proms_prep.py",
+   "publisher": "NHS England Digital",
+   "date": "2026"
+  },
+  {
+   "id": "dq",
+   "label": "NHS England Digital: MHSDS Performance September 2026, data quality statement",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026/data-quality",
+   "publisher": "NHS England Digital",
+   "date": "2026-11-12"
+  },
+  {
+   "id": "nccmh",
+   "label": "NCCMH: Patient Reported Outcome Measures for people with severe mental illness in community mental health settings, implementation guidance",
+   "url": "https://www.rcpsych.ac.uk/docs/default-source/improving-care/proms-in-cmh/proms-for-people-with-smi-in-cmh-settings.-implementation-guidance.pdf?sfvrsn=c393820b_11",
+   "publisher": "National Collaborating Centre for Mental Health (Royal College of Psychiatrists), commissioned by NHS England",
+   "date": "2023 (updated May 2024)"
+  },
+  {
+   "id": "nof",
+   "label": "NHS England: NHS Oversight Framework 2026/27",
+   "url": "https://www.england.nhs.uk/long-read/nhs-oversight-framework-2026-27/",
+   "publisher": "NHS England",
+   "date": "2026-06-11"
+  },
+  {
+   "id": "code_meas",
+   "label": "NHS England Digital (GitHub): measure_metadata.py, measure definitions (MHS110-112a, MHS160-162)",
+   "url": "https://github.com/NHSDigital/mental-health-monthly-statistics/blob/main/Mental_Health_Monthly_Statistics/menh_bbrb/notebooks/measure_metadata.py",
+   "publisher": "NHS England Digital",
+   "date": "2026"
+  },
+  {
+   "id": "code_pair",
+   "label": "NHS England Digital (GitHub): 02_nhse_pre_processing_tables.py, ordering of valid outcome scores",
+   "url": "https://github.com/NHSDigital/mental-health-monthly-statistics/blob/main/Mental_Health_Monthly_Statistics/menh_bbrb/notebooks/01_Generic_Prepare/02_nhse_pre_processing_tables.py",
+   "publisher": "NHS England Digital",
+   "date": "2026"
+  },
+  {
+   "id": "code_list",
+   "label": "NHS England Digital (GitHub): 04_mhsds_ref_tables.py, list of outcome tools in scope (cmh_proms_ass)",
+   "url": "https://github.com/NHSDigital/mental-health-monthly-statistics/blob/main/Mental_Health_Monthly_Statistics/menh_bbrb/notebooks/01_Generic_Prepare/04_mhsds_ref_tables.py",
+   "publisher": "NHS England Digital",
+   "date": "2026"
+  },
+  {
+   "id": "code_cyp",
+   "label": "NHS England Digital (GitHub): cyp_outcomes_prep.py, CYP outcomes code",
+   "url": "https://github.com/NHSDigital/mental-health-monthly-statistics/blob/main/Mental_Health_Monthly_Statistics/menh_bbrb/notebooks/02_Specific_Prepare/05_cyp_outcomes/cyp_outcomes_prep.py",
+   "publisher": "NHS England Digital",
+   "date": "2026"
+  }
+ ],
+ "what": [
+  {
+   "text": "Closed referrals from adult community mental health services with at least 2 contacts and a paired outcome score from any perspective (MHS161), as a percentage of closed referrals with at least 2 contacts (MHS160).",
+   "src": [
+    "meta"
+   ]
+  },
+  {
+   "text": "England was 15.2% in September 2026, up 0.9 points on August. The measure is new, so there is little history to compare.",
+   "src": [
+    "ipr"
+   ]
+  },
+  {
+   "text": "Each month's figure covers discharges over a rolling three months; September 2026 means July to September.",
+   "src": [
+    "meta",
+    "pub"
+   ]
+  },
+  {
+   "text": "It measures whether outcomes were recorded twice, not whether people got better.",
+   "src": [
+    "meta",
+    "nccmh"
+   ]
+  },
+  {
+   "text": "NHS England recommends three patient-reported measures for adult community mental health services: DIALOG, Goal Based Outcomes and ReQoL-10.",
+   "src": [
+    "nccmh"
+   ]
+  },
+  {
+   "text": "The Oversight Framework 2026/27 scores trusts on a paired outcome measure for people discharged from community mental health services, for all ages.",
+   "src": [
+    "nof"
+   ]
+  }
+ ],
+ "counts": [
+  {
+   "case": "Adult discharged from a community mental health team after 10 contacts, ReQoL-10 recorded at the start and before discharge",
+   "verdict": "counts",
+   "why": "Closed referral, 2 or more contacts, and a paired score: in both numerator and denominator.",
+   "src": [
+    "meta",
+    "code_meas"
+   ]
+  },
+  {
+   "case": "Discharged after 10 contacts with only one DIALOG at the first appointment",
+   "verdict": "does not count",
+   "why": "No paired score, so it sits in the denominator but not the numerator.",
+   "src": [
+    "meta"
+   ]
+  },
+  {
+   "case": "Discharged after a single contact",
+   "verdict": "does not count",
+   "why": "Needs at least two direct contacts to be in the measure at all.",
+   "src": [
+    "meta",
+    "code"
+   ]
+  },
+  {
+   "case": "Referral rejected by the team",
+   "verdict": "does not count",
+   "why": "Rejected referrals are filtered out.",
+   "src": [
+    "code"
+   ]
+  },
+  {
+   "case": "Discharged from an early intervention in psychosis team",
+   "verdict": "does not count",
+   "why": "Only listed community mental health team types are included; EIP is excluded.",
+   "src": [
+    "code"
+   ]
+  },
+  {
+   "case": "Adult admitted to a mental health ward during the referral",
+   "verdict": "does not count",
+   "why": "Referrals with a linked hospital spell are excluded.",
+   "src": [
+    "code"
+   ]
+  },
+  {
+   "case": "Referral with organic brain disorder (for example dementia) as the primary reason",
+   "verdict": "does not count",
+   "why": "Primary reason code 08 is excluded.",
+   "src": [
+    "code"
+   ]
+  },
+  {
+   "case": "Young person aged 17 when referred, discharged at 19",
+   "verdict": "does not count",
+   "why": "The adult measure needs age 18 or over at referral; children are in a separate measure (MHS112a).",
+   "src": [
+    "code",
+    "meta"
+   ]
+  },
+  {
+   "case": "Person stops attending and is discharged with only a first score",
+   "verdict": "does not count",
+   "why": "No second score, so no pair; people who drop out are likely to lack final scores.",
+   "src": [
+    "nccmh"
+   ]
+  },
+  {
+   "case": "Two clinician-rated HoNOS scores for an adult",
+   "verdict": "does not count",
+   "why": "Pairs come only from a list of about 50 patient-reported tools, such as DIALOG, GBO, ReQoL and CORE-10; adult HoNOS is not on it.",
+   "src": [
+    "code_list",
+    "code"
+   ]
+  }
+ ],
+ "recorded": [
+  {
+   "text": "Outcome scores go into monthly MHSDS returns as SNOMED-coded scored assessments, under information standard DCB001.",
+   "src": [
+    "nccmh",
+    "meta"
+   ]
+  },
+  {
+   "text": "NHS England Digital derives the measure: discharged referrals in the quarter, adult at referral, received since April 2019, English residents, core community team types.",
+   "src": [
+    "code"
+   ]
+  },
+  {
+   "text": "Contacts are direct contacts linked to the referral; the second contact is identified for each referral.",
+   "src": [
+    "code"
+   ]
+  },
+  {
+   "text": "A pair means two or more valid scores on the same scored item for the same referral. Nothing in the code requires the second score to be near discharge. DIALOG 'not known' answers are invalid.",
+   "src": [
+    "code_meas",
+    "code_pair"
+   ]
+  },
+  {
+   "text": "Published for England, region, ICB, sub-ICB and provider. New from April 2026 reporting.",
+   "src": [
+    "meta"
+   ]
+  },
+  {
+   "text": "Sub-national counts are rounded to the nearest 5 and percentages to whole numbers; counts under 5 are suppressed.",
+   "src": [
+    "dq"
+   ]
+  }
+ ],
+ "differs": [
+  {
+   "text": "Somerset NHS FT reached 27% for July to September 2026, well above England's 15.2%.",
+   "src": [
+    "pub"
+   ],
+   "evidence": {
+    "label": "RH5 MHS162",
+    "raw": {
+     "file": "raw/mhaccess/mhaccess_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "BREAKDOWN": "Provider",
+      "PRIMARY_LEVEL": "RH5",
+      "SECONDARY_LEVEL": "NONE",
+      "MEASURE_ID": "MHS162"
+     },
+     "columns": [
+      "REPORTING_PERIOD_START",
+      "REPORTING_PERIOD_END",
+      "PRIMARY_LEVEL",
+      "MEASURE_ID",
+      "MEASURE_VALUE"
+     ]
+    },
+    "check": {
+     "type": "equals",
+     "column": "MEASURE_VALUE",
+     "expect": "27"
+    }
+   }
+  },
+  {
+   "text": "Avon and Wiltshire Mental Health Partnership was 5%, and the BSW and BNSSG ICBs 5% and 6%. Is that less recording, or scores not reaching MHSDS?",
+   "src": [
+    "pub"
+   ],
+   "evidence": {
+    "label": "RVN MHS162",
+    "raw": {
+     "file": "raw/mhaccess/mhaccess_local_rows.csv",
+     "format": "csv",
+     "find": {
+      "BREAKDOWN": "Provider",
+      "PRIMARY_LEVEL": "RVN",
+      "SECONDARY_LEVEL": "NONE",
+      "MEASURE_ID": "MHS162"
+     },
+     "columns": [
+      "REPORTING_PERIOD_START",
+      "REPORTING_PERIOD_END",
+      "PRIMARY_LEVEL",
+      "MEASURE_ID",
+      "MEASURE_VALUE"
+     ]
+    },
+    "check": {
+     "type": "equals",
+     "column": "MEASURE_VALUE",
+     "expect": "5"
+    }
+   }
+  },
+  {
+   "text": "Published local counts are rounded: Somerset NHS FT's 535 of 2,020 gives 26.5%, while the published 27% comes from unrounded counts.",
+   "src": [
+    "dq"
+   ]
+  },
+  {
+   "text": "The IPR reports adults (15.2%) and children (25.2%) separately; the Oversight Framework metric covers all ages.",
+   "src": [
+    "ipr",
+    "nof"
+   ]
+  },
+  {
+   "text": "The children's measure counts discharges in the single month (the metadata says 12 months; the code reports one month). The adult one uses a rolling quarter.",
+   "src": [
+    "meta",
+    "code_cyp",
+    "code_meas"
+   ]
+  },
+  {
+   "text": "People who drop out are less likely to have a final score, so figures based only on paired scores can overstate how well services work.",
+   "src": [
+    "nccmh"
+   ]
+  }
+ ],
+ "improve": [
+  {
+   "text": "Use ReQoL-10 and Goal Based Outcomes at assessment and at every care meeting, and DIALOG at care planning and formal reviews, so a second score already exists at discharge.",
+   "src": [
+    "nccmh"
+   ]
+  },
+  {
+   "text": "Build the measures into electronic records so scores are captured once and flow to MHSDS, keeping the admin burden low.",
+   "src": [
+    "nccmh"
+   ]
+  },
+  {
+   "text": "Discuss results with patients so the measures are not a tick-box exercise.",
+   "src": [
+    "nccmh"
+   ]
+  },
+  {
+   "text": "NHS England supports trusts through a CMH PROMs dashboard on NHS Futures and national networks; outcome guidance for further services is due within 12 months.",
+   "src": [
+    "ipr"
+   ]
+  },
+  {
+   "text": "Reporting outcomes against all referrals, not only paired ones, has improved data completeness in other services.",
+   "src": [
+    "nccmh"
+   ]
+  }
+ ],
+ "gaming": [
+  {
+   "text": "A second questionnaire completed just before discharge creates a pair. Could scores be collected to hit the measure rather than to guide care?",
+   "kind": "possible",
+   "src": [
+    "nccmh",
+    "meta"
+   ]
+  },
+  {
+   "text": "Only discharged referrals are counted. Could referrals without a pair be left open so they stay out of the denominator?",
+   "kind": "possible",
+   "src": [
+    "code"
+   ]
+  },
+  {
+   "text": "Two scores on the same item at any point in the referral make a pair. Could two early scores count without measuring change by discharge?",
+   "kind": "possible",
+   "src": [
+    "code_meas",
+    "code_pair"
+   ]
+  },
+  {
+   "text": "Only certain team types are included. Could recording a different team type take hard-to-score caseloads out of scope?",
+   "kind": "possible",
+   "src": [
+    "code"
+   ]
+  }
+ ]
+}

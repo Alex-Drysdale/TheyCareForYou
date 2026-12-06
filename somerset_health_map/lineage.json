@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:21:39",
+ "generated": "2026-12-06T22:13:27",
  "nodes": [
   {
    "id": "src:ods-api",
@@ -35,6 +35,55 @@
    "label": "NHS England corridor care (UEC SitRep)",
    "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/corridor-care-urgent-and-emergency-care-daily-situation-reports/",
    "card": "corridor"
+  },
+  {
+   "id": "src:diagnostics",
+   "type": "source",
+   "label": "NHS England diagnostic waiting times (DM01)",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/diagnostics-waiting-times-and-activity/monthly-diagnostics-waiting-times-and-activity/monthly-diagnostics-data-2026-27/",
+   "card": "diagnostics"
+  },
+  {
+   "id": "src:cancer",
+   "type": "source",
+   "label": "NHS England cancer waiting times",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/cancer-waiting-times/monthly-data-and-summaries/2026-27-monthly-cancer-waiting-times-statistics/",
+   "card": "cancer"
+  },
+  {
+   "id": "src:community",
+   "type": "source",
+   "label": "NHS England community health services waiting lists",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/community-health-services-waiting-lists/",
+   "card": "community"
+  },
+  {
+   "id": "src:ed12h",
+   "type": "source",
+   "label": "NHS England ECDS 12 hours in A&E",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/ae-attendances-and-emergency-admissions-2026-27/",
+   "card": "ed12h"
+  },
+  {
+   "id": "src:ambulance",
+   "type": "source",
+   "label": "NHS England ambulance quality indicators",
+   "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ambulance-quality-indicators/",
+   "card": "ambulance"
+  },
+  {
+   "id": "src:mhaccess",
+   "type": "source",
+   "label": "NHS England Digital MHSDS referral waits",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/mental-health-services-monthly-statistics/performance-september-2026",
+   "card": "mhaccess"
+  },
+  {
+   "id": "src:lda",
+   "type": "source",
+   "label": "NHS England Digital learning disability services (Assuring Transformation)",
+   "url": "https://digital.nhs.uk/data-and-information/publications/statistical/learning-disability-services-statistics/at-september-2026-mhsds-august-2026",
+   "card": "lda"
   },
   {
    "id": "src:complaints",
@@ -123,6 +172,92 @@
    "bytes": 162655,
    "modified": "2026-12-06T21:13:31",
    "sha256": "658b432c2ae6"
+  },
+  {
+   "id": "file:raw/diagnostics/DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip",
+   "type": "raw",
+   "label": "DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip",
+   "path": "raw/diagnostics/DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip",
+   "exists": true,
+   "bytes": 1296942,
+   "modified": "2026-12-06T21:51:17",
+   "sha256": "d5604c7244be",
+   "contains": [
+    {
+     "name": "DM01-SEPTEMBER-2026-full-extract.csv",
+     "bytes": 47907153
+    }
+   ]
+  },
+  {
+   "id": "file:raw/cancer/September-2026-Monthly-Combined-CSV-Provisional.csv",
+   "type": "raw",
+   "label": "September-2026-Monthly-Combined-CSV-Provisional.csv",
+   "path": "raw/cancer/September-2026-Monthly-Combined-CSV-Provisional.csv",
+   "exists": true,
+   "bytes": 4650274,
+   "modified": "2026-12-06T21:46:28",
+   "sha256": "1c36158986df",
+   "rows": 25988,
+   "columns": 29
+  },
+  {
+   "id": "file:raw/community/Community-health-services-waiting-lists-2026-27-September.xlsx",
+   "type": "raw",
+   "label": "Community-health-services-waiting-lists-2026-27-September.xlsx",
+   "path": "raw/community/Community-health-services-waiting-lists-2026-27-September.xlsx",
+   "exists": true,
+   "bytes": 1429665,
+   "modified": "2026-12-06T21:53:08",
+   "sha256": "a1eeaa03a3c1"
+  },
+  {
+   "id": "file:raw/ed12h/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+   "type": "raw",
+   "label": "ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+   "path": "raw/ed12h/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+   "exists": true,
+   "bytes": 187729,
+   "modified": "2026-12-06T21:53:10",
+   "sha256": "f5a267b13726"
+  },
+  {
+   "id": "file:raw/ambulance/AmbSYS-to-Oct-2026-b34sa.csv",
+   "type": "raw",
+   "label": "AmbSYS-to-Oct-2026-b34sa.csv",
+   "path": "raw/ambulance/AmbSYS-to-Oct-2026-b34sa.csv",
+   "exists": true,
+   "bytes": 1470678,
+   "modified": "2026-12-06T21:53:10",
+   "sha256": "3e42f6173174",
+   "rows": 2109,
+   "columns": 153
+  },
+  {
+   "id": "file:raw/mhaccess/MHSDS Data_4WW_SepPerf_2026.zip",
+   "type": "raw",
+   "label": "MHSDS Data_4WW_SepPerf_2026.zip",
+   "path": "raw/mhaccess/MHSDS Data_4WW_SepPerf_2026.zip",
+   "exists": true,
+   "bytes": 808184,
+   "modified": "2026-12-06T21:47:08",
+   "sha256": "0b10391159f5",
+   "contains": [
+    {
+     "name": "MHSDS Data_4WW_SepPerf_2026/MHSDS Data_4WW_SepPerf_2026.csv",
+     "bytes": 37267061
+    }
+   ]
+  },
+  {
+   "id": "file:raw/lda/LD_AT_DataTables_Sep2026.xlsx",
+   "type": "raw",
+   "label": "LD_AT_DataTables_Sep2026.xlsx",
+   "path": "raw/lda/LD_AT_DataTables_Sep2026.xlsx",
+   "exists": true,
+   "bytes": 11205878,
+   "modified": "2026-12-06T21:53:03",
+   "sha256": "c4f1b171fdd0"
   },
   {
    "id": "file:raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip",
@@ -406,6 +541,293 @@
    "rows": 4
   },
   {
+   "id": "step:diagnostics",
+   "type": "step",
+   "label": "diagnostics.py",
+   "does": "DM01 September 2026: % of patients waiting 6+ weeks for a key diagnostic test, England and local providers",
+   "script": "diagnostics.py",
+   "line": 26
+  },
+  {
+   "id": "rule:diagnostics.py:ORGS",
+   "type": "rule",
+   "label": "diagnostics.py:ORGS",
+   "script": "diagnostics.py",
+   "variable": "ORGS",
+   "line": 30,
+   "entries": 7,
+   "preview": "[\"G3Z1Q\", \"NT238\", \"NT402\", \"NTPH1\", \"RA7\", \"RD1\", \"RH5\"]"
+  },
+  {
+   "id": "file:raw/diagnostics/diagnostics_local_rows.csv",
+   "type": "raw",
+   "label": "diagnostics_local_rows.csv",
+   "path": "raw/diagnostics/diagnostics_local_rows.csv",
+   "exists": true,
+   "bytes": 3938039,
+   "modified": "2026-12-06T21:51:47",
+   "sha256": "716932585c6d",
+   "rows": 12171,
+   "columns": 30
+  },
+  {
+   "id": "file:diagnostics.json",
+   "type": "table",
+   "label": "diagnostics.json",
+   "path": "diagnostics.json",
+   "exists": true,
+   "bytes": 8377,
+   "modified": "2026-12-06T21:51:48",
+   "sha256": "3fb2e5e81a3e",
+   "rows": 8
+  },
+  {
+   "id": "step:cancer",
+   "type": "step",
+   "label": "cancer.py",
+   "does": "Keep local trusts' and ICBs' cancer waiting times rows; 28-day FDS and 62-day combined % = Within / Total",
+   "script": "cancer.py",
+   "line": 23
+  },
+  {
+   "id": "rule:cancer.py:ORGS",
+   "type": "rule",
+   "label": "cancer.py:ORGS",
+   "script": "cancer.py",
+   "variable": "ORGS",
+   "line": 29,
+   "entries": 6,
+   "preview": "{\"RH5\": \"Provider\", \"RD1\": \"Provider\", \"RA7\": \"Provider\", \"QSL\": \"Commissioner\", \"QOX\": \"Commissioner\", \"QUY\": \"Commissioner\"}"
+  },
+  {
+   "id": "file:raw/cancer/cancer_local_rows.csv",
+   "type": "raw",
+   "label": "cancer_local_rows.csv",
+   "path": "raw/cancer/cancer_local_rows.csv",
+   "exists": true,
+   "bytes": 220239,
+   "modified": "2026-12-06T21:50:55",
+   "sha256": "a424eaa5ea2b",
+   "rows": 1233,
+   "columns": 29
+  },
+  {
+   "id": "file:cancer.json",
+   "type": "table",
+   "label": "cancer.json",
+   "path": "cancer.json",
+   "exists": true,
+   "bytes": 9214,
+   "modified": "2026-12-06T21:50:55",
+   "sha256": "5a3f8ae59c1c",
+   "rows": 7
+  },
+  {
+   "id": "step:community",
+   "type": "step",
+   "label": "community.py",
+   "does": "Keep the local community providers' and ICBs' rows (all service lines, total and week bands) plus the England overview; compute % waiting under 18 weeks and over 52 weeks",
+   "script": "community.py",
+   "line": 28
+  },
+  {
+   "id": "rule:community.py:ORGS",
+   "type": "rule",
+   "label": "community.py:ORGS",
+   "script": "community.py",
+   "variable": "ORGS",
+   "line": 33,
+   "entries": 6,
+   "preview": "{\"RH5\": \"Somerset NHS Foundation Trust\", \"NLX\": \"Sirona care & health\", \"NDA\": \"HCRG Care Services Ltd\", \"QSL\": \"NHS Somerset ICB\", \"QUY\": \"NHS Bristol, North Somerset and South Gloucestershire ICB\", \"QOX\": \"NHS Bath and North East Somerset, Swindon and Wiltshire ICB\"}"
+  },
+  {
+   "id": "file:raw/community/community_local_rows.csv",
+   "type": "raw",
+   "label": "community_local_rows.csv",
+   "path": "raw/community/community_local_rows.csv",
+   "exists": true,
+   "bytes": 37362,
+   "modified": "2026-12-06T22:03:05",
+   "sha256": "6e09ff9284a2",
+   "rows": 332,
+   "columns": 14
+  },
+  {
+   "id": "file:community.json",
+   "type": "table",
+   "label": "community.json",
+   "path": "community.json",
+   "exists": true,
+   "bytes": 8955,
+   "modified": "2026-12-06T22:03:05",
+   "sha256": "6410e7726917",
+   "rows": 6
+  },
+  {
+   "id": "step:ed12h",
+   "type": "step",
+   "label": "ed12h.py",
+   "does": "12 Hour Performance sheet: keep England, the local trusts and their sites; two-tier header flattened to unique names ('Type 1 & 2 Attendances: Over 12 Hours'); % of type 1 & 2 attendances over 12 hours from arrival",
+   "script": "ed12h.py",
+   "line": 26
+  },
+  {
+   "id": "rule:ed12h.py:ORGS",
+   "type": "rule",
+   "label": "ed12h.py:ORGS",
+   "script": "ed12h.py",
+   "variable": "ORGS",
+   "line": 32,
+   "entries": 3,
+   "preview": "{\"RH5\": \"Somerset NHS Foundation Trust\", \"RD1\": \"Royal United Hospitals Bath NHS Foundation Trust\", \"RA7\": \"Bristol NHS Foundation Trust\"}"
+  },
+  {
+   "id": "file:raw/ed12h/ed12h_local_rows.csv",
+   "type": "raw",
+   "label": "ed12h_local_rows.csv",
+   "path": "raw/ed12h/ed12h_local_rows.csv",
+   "exists": true,
+   "bytes": 2418,
+   "modified": "2026-12-06T21:53:52",
+   "sha256": "7ec5f8a77bed",
+   "rows": 19,
+   "columns": 9
+  },
+  {
+   "id": "file:ed12h.json",
+   "type": "table",
+   "label": "ed12h.json",
+   "path": "ed12h.json",
+   "exists": true,
+   "bytes": 4111,
+   "modified": "2026-12-06T21:53:52",
+   "sha256": "4426d643ece5",
+   "rows": 4
+  },
+  {
+   "id": "step:ambulance",
+   "type": "step",
+   "label": "ambulance.py",
+   "does": "Keep October 2026 AmbSYS rows for SWAST and England; Cat 2 mean response = A30/A10 (A31), mean 999 call answer = A2/A1 (A3), seconds",
+   "script": "ambulance.py",
+   "line": 22
+  },
+  {
+   "id": "rule:ambulance.py:ORGS",
+   "type": "rule",
+   "label": "ambulance.py:ORGS",
+   "script": "ambulance.py",
+   "variable": "ORGS",
+   "line": 27,
+   "entries": 1,
+   "preview": "{\"RYF\": \"South Western Ambulance Service NHS Foundation Trust\"}"
+  },
+  {
+   "id": "file:raw/ambulance/ambulance_local_rows.csv",
+   "type": "raw",
+   "label": "ambulance_local_rows.csv",
+   "path": "raw/ambulance/ambulance_local_rows.csv",
+   "exists": true,
+   "bytes": 2299,
+   "modified": "2026-12-06T21:54:25",
+   "sha256": "955625bed730",
+   "rows": 2,
+   "columns": 153
+  },
+  {
+   "id": "file:ambulance.json",
+   "type": "table",
+   "label": "ambulance.json",
+   "path": "ambulance.json",
+   "exists": true,
+   "bytes": 2651,
+   "modified": "2026-12-06T21:54:25",
+   "sha256": "68bc98d02bbd",
+   "rows": 2
+  },
+  {
+   "id": "step:mhaccess",
+   "type": "step",
+   "label": "mhaccess.py",
+   "does": "Keep the local and England rows for CYP 104-week waits (pathway d) and adult / CYP paired outcome scores",
+   "script": "mhaccess.py",
+   "line": 29
+  },
+  {
+   "id": "rule:mhaccess.py:ORGS",
+   "type": "rule",
+   "label": "mhaccess.py:ORGS",
+   "script": "mhaccess.py",
+   "variable": "ORGS",
+   "line": 33,
+   "entries": 5,
+   "preview": "{\"QSL\": \"NHS Somerset ICB\", \"QOX\": \"NHS Bath and North East Somerset, Swindon and Wiltshire ICB\", \"QUY\": \"NHS Bristol, North Somerset and South Gloucestershire ICB\", \"RH5\": \"Somerset NHS Foundation Trust\", \"RVN\": \"Avon and Wiltshire Mental Health Partnership NHS Trust\"}"
+  },
+  {
+   "id": "file:raw/mhaccess/mhaccess_local_rows.csv",
+   "type": "raw",
+   "label": "mhaccess_local_rows.csv",
+   "path": "raw/mhaccess/mhaccess_local_rows.csv",
+   "exists": true,
+   "bytes": 99332,
+   "modified": "2026-12-06T22:12:30",
+   "sha256": "733b7d532bb6",
+   "rows": 281,
+   "columns": 11
+  },
+  {
+   "id": "file:mhaccess.json",
+   "type": "table",
+   "label": "mhaccess.json",
+   "path": "mhaccess.json",
+   "exists": true,
+   "bytes": 12973,
+   "modified": "2026-12-06T22:12:30",
+   "sha256": "0b00773fa100",
+   "rows": 6
+  },
+  {
+   "id": "step:lda",
+   "type": "step",
+   "label": "lda.py",
+   "does": "Flatten AT table 5.7 (longest lengths of stay) for England and the three local ICBs",
+   "script": "lda.py",
+   "line": 30
+  },
+  {
+   "id": "rule:lda.py:ORGS",
+   "type": "rule",
+   "label": "lda.py:ORGS",
+   "script": "lda.py",
+   "variable": "ORGS",
+   "line": 34,
+   "entries": 3,
+   "preview": "{\"QSL\": \"NHS Somerset ICB\", \"QOX\": \"NHS Bath and North East Somerset, Swindon and Wiltshire ICB\", \"QUY\": \"NHS Bristol, North Somerset and South Gloucestershire ICB\"}"
+  },
+  {
+   "id": "file:raw/lda/lda_local_rows.csv",
+   "type": "raw",
+   "label": "lda_local_rows.csv",
+   "path": "raw/lda/lda_local_rows.csv",
+   "exists": true,
+   "bytes": 11598,
+   "modified": "2026-12-06T21:54:59",
+   "sha256": "a7a5b4ffa8b6",
+   "rows": 96,
+   "columns": 7
+  },
+  {
+   "id": "file:lda.json",
+   "type": "table",
+   "label": "lda.json",
+   "path": "lda.json",
+   "exists": true,
+   "bytes": 4721,
+   "modified": "2026-12-06T21:54:59",
+   "sha256": "042803b97679",
+   "rows": 4
+  },
+  {
    "id": "step:complaints",
    "type": "step",
    "label": "complaints.py",
@@ -524,9 +946,9 @@
    "label": "provenance.json",
    "path": "provenance.json",
    "exists": true,
-   "bytes": 25023,
-   "modified": "2026-12-06T21:21:38",
-   "sha256": "ac16998f07dc",
+   "bytes": 25345,
+   "modified": "2026-12-06T22:13:26",
+   "sha256": "71181972dfa6",
    "rows": 3
   },
   {
@@ -576,7 +998,7 @@
    "path": "raw/postcodes.json",
    "exists": true,
    "bytes": 782154,
-   "modified": "2026-12-06T21:21:38",
+   "modified": "2026-12-06T22:13:26",
    "sha256": "f83217aa3e6f",
    "rows": 326
   },
@@ -587,7 +1009,7 @@
    "path": "raw/hospitals_curated.json",
    "exists": true,
    "bytes": 5912,
-   "modified": "2026-12-06T21:21:38",
+   "modified": "2026-12-06T22:13:25",
    "sha256": "9fff92334893",
    "rows": 26
   },
@@ -598,7 +1020,7 @@
    "path": "raw/ods_gp_records.json",
    "exists": true,
    "bytes": 614887,
-   "modified": "2026-12-06T21:21:37",
+   "modified": "2026-12-06T22:13:24",
    "sha256": "df2f81942eaf",
    "rows": 164
   },
@@ -624,7 +1046,7 @@
    "path": "places.json",
    "exists": true,
    "bytes": 81479,
-   "modified": "2026-12-06T21:21:38",
+   "modified": "2026-12-06T22:13:26",
    "sha256": "10b046983f34",
    "rows": 120
   },
@@ -634,9 +1056,9 @@
    "label": "index.html",
    "path": "index.html",
    "exists": true,
-   "bytes": 1021529,
-   "modified": "2026-12-06T21:17:58",
-   "sha256": "a60fb1b5a15b"
+   "bytes": 1068402,
+   "modified": "2026-12-06T21:49:14",
+   "sha256": "b65016fae6ba"
   },
   {
    "id": "step:chat",
@@ -645,6 +1067,17 @@
    "does": "Load the tables for the Ask the data tab; the AI queries them with read-only tools",
    "script": "chat_server.py",
    "line": 40
+  },
+  {
+   "id": "file:metrics/registry.json",
+   "type": "table",
+   "label": "registry.json",
+   "path": "metrics/registry.json",
+   "exists": true,
+   "bytes": 4882,
+   "modified": "2026-12-06T21:46:41",
+   "sha256": "6d88b50793a8",
+   "rows": 3
   },
   {
    "id": "view:Ask the data",
@@ -681,6 +1114,41 @@
   {
    "from": "src:corridor",
    "to": "file:raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1.xlsx",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:diagnostics",
+   "to": "file:raw/diagnostics/DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:cancer",
+   "to": "file:raw/cancer/September-2026-Monthly-Combined-CSV-Provisional.csv",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:community",
+   "to": "file:raw/community/Community-health-services-waiting-lists-2026-27-September.xlsx",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:ed12h",
+   "to": "file:raw/ed12h/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:ambulance",
+   "to": "file:raw/ambulance/AmbSYS-to-Oct-2026-b34sa.csv",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:mhaccess",
+   "to": "file:raw/mhaccess/MHSDS Data_4WW_SepPerf_2026.zip",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:lda",
+   "to": "file:raw/lda/LD_AT_DataTables_Sep2026.xlsx",
    "how": "downloaded by hand"
   },
   {
@@ -821,6 +1289,151 @@
   {
    "from": "step:corridor",
    "to": "file:corridor.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/diagnostics/DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip",
+   "to": "step:diagnostics",
+   "how": "read"
+  },
+  {
+   "from": "rule:diagnostics.py:ORGS",
+   "to": "step:diagnostics",
+   "how": "rule"
+  },
+  {
+   "from": "step:diagnostics",
+   "to": "file:raw/diagnostics/diagnostics_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:diagnostics",
+   "to": "file:diagnostics.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/cancer/September-2026-Monthly-Combined-CSV-Provisional.csv",
+   "to": "step:cancer",
+   "how": "read"
+  },
+  {
+   "from": "rule:cancer.py:ORGS",
+   "to": "step:cancer",
+   "how": "rule"
+  },
+  {
+   "from": "step:cancer",
+   "to": "file:raw/cancer/cancer_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:cancer",
+   "to": "file:cancer.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/community/Community-health-services-waiting-lists-2026-27-September.xlsx",
+   "to": "step:community",
+   "how": "read"
+  },
+  {
+   "from": "rule:community.py:ORGS",
+   "to": "step:community",
+   "how": "rule"
+  },
+  {
+   "from": "step:community",
+   "to": "file:raw/community/community_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:community",
+   "to": "file:community.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/ed12h/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
+   "to": "step:ed12h",
+   "how": "read"
+  },
+  {
+   "from": "rule:ed12h.py:ORGS",
+   "to": "step:ed12h",
+   "how": "rule"
+  },
+  {
+   "from": "step:ed12h",
+   "to": "file:raw/ed12h/ed12h_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:ed12h",
+   "to": "file:ed12h.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/ambulance/AmbSYS-to-Oct-2026-b34sa.csv",
+   "to": "step:ambulance",
+   "how": "read"
+  },
+  {
+   "from": "rule:ambulance.py:ORGS",
+   "to": "step:ambulance",
+   "how": "rule"
+  },
+  {
+   "from": "step:ambulance",
+   "to": "file:raw/ambulance/ambulance_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:ambulance",
+   "to": "file:ambulance.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/mhaccess/MHSDS Data_4WW_SepPerf_2026.zip",
+   "to": "step:mhaccess",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/mh/mhsds_sep26_performance.zip",
+   "to": "step:mhaccess",
+   "how": "read"
+  },
+  {
+   "from": "rule:mhaccess.py:ORGS",
+   "to": "step:mhaccess",
+   "how": "rule"
+  },
+  {
+   "from": "step:mhaccess",
+   "to": "file:raw/mhaccess/mhaccess_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:mhaccess",
+   "to": "file:mhaccess.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/lda/LD_AT_DataTables_Sep2026.xlsx",
+   "to": "step:lda",
+   "how": "read"
+  },
+  {
+   "from": "rule:lda.py:ORGS",
+   "to": "step:lda",
+   "how": "rule"
+  },
+  {
+   "from": "step:lda",
+   "to": "file:raw/lda/lda_local_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:lda",
+   "to": "file:lda.json",
    "how": "wrote"
   },
   {
@@ -972,6 +1585,46 @@
    "from": "step:build",
    "to": "file:index.html",
    "how": "wrote"
+  },
+  {
+   "from": "file:metrics/registry.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:diagnostics.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:cancer.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:community.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:ed12h.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:ambulance.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:mhaccess.json",
+   "to": "step:chat",
+   "how": "read"
+  },
+  {
+   "from": "file:lda.json",
+   "to": "step:chat",
+   "how": "read"
   },
   {
    "from": "file:raw/rtt_full_extract_sep26.zip",
