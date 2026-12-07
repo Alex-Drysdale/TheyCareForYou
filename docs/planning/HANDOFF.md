@@ -1,6 +1,32 @@
 # TheyCareForYou: planning handoff
 
-For a planning conversation in Claude desktop. Attach this file, plus `00-decisions.md` to `04-legal-and-trust.md` from the same folder, for the detail. Nothing here has been built yet. Written 2026-12-07.
+For a planning conversation in Claude desktop, which has access to the project folder. Nothing here has been built yet. Written 2026-12-07.
+
+## Where to look
+The project root is the folder containing `CLAUDE.md`.
+- **Read first:** this file, then `docs/planning/00-decisions.md` (Alex's answers).
+- **For detail, read when needed:** `docs/planning/01` to `04`. They're long (5,000–9,000 words each).
+- **The project's current rules and plan:** `CLAUDE.md`, `docs/plan.md`. Both predate the public-site idea.
+- **The code,** in `somerset_health_map/`:
+  - `chat_server.py`: the chat agent and its tools;
+  - `scorecard.py`: hospital verdicts against England;
+  - `metrics/`: the explainer pages, with `SCHEMA.md` and `registry.json`;
+  - `agent/`: the agent's instructions and skills;
+  - one dataset script, such as `diagnostics.py`;
+  - `tests/`.
+- **Never open `.secrets/`.** It holds an API key.
+
+## How to work with Alex
+- This is a conversation to refine the plan, not to build. Don't edit code, run git or download data.
+- Ask Alex questions one topic at a time. Give a recommendation each time, not a neutral list.
+- **At the end,** write the agreed plan to `docs/planning/05-refined-plan.md`:
+  - the decisions, and any changes to `00-decisions.md`;
+  - what's in and out of the launch;
+  - a week-by-week timeline to launch, each week with a check that shows it's done;
+  - what comes after launch, in order;
+  - questions still open.
+
+  Claude Code builds from that file, so keep it short and concrete.
 
 ## What you're being asked to do
 Help Alex refine the plan for a public site and fit it to a timeline. Alex has asked to be challenged on:
