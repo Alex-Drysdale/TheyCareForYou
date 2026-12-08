@@ -1,0 +1,7 @@
+{
+  "_about": "One entry per dossier. dossier.py renders site/dossiers/<id>.html from this, the ontology nodes and dossiers/<id>_figures.json if it exists.",
+  "dossiers": [
+    {"id": "rtt_18w", "number": "01", "metric": "metric:rtt_18w", "title": "Waiting 18 weeks or less (RTT)",
+     "orgs": ["org:RH5", "org:RD1"]}
+  ]
+}

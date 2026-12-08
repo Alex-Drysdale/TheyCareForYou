@@ -12,6 +12,7 @@ pytestmark = pytest.mark.e2e
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 DESIGN_PAGES = [
     (ROOT / "docs" / "design" / "reference.html").as_uri(),
+    (ROOT / "somerset_health_map" / "site" / "dossiers" / "rtt_18w.html").as_uri(),
 ]
 WIDTHS = [360, 1280]
 

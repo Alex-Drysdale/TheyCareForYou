@@ -431,6 +431,8 @@ def main():
     for area in sorted({p["area"] for p in places}):
         n = lambda t: sum(p["type"] == t and p["area"] == area for p in places)
         print(f"{area}: {n('gp')} GP practices, {n('hospital')} hospitals")
+    import dossier
+    dossier.main()
 
 
 if __name__ == "__main__":

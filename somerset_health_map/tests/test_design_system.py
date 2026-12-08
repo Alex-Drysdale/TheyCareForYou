@@ -12,6 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 TOKENS = ROOT / "docs" / "design" / "tokens.css"
 DESIGN_PAGES = [
     ROOT / "docs" / "design" / "reference.html",
+    ROOT / "somerset_health_map" / "site" / "dossiers" / "rtt_18w.html",
     # add dossier and report pages here as they're built
 ]
 

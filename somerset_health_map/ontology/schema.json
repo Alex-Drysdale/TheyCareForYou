@@ -1,0 +1,35 @@
+{
+  "_about": "TheyCareForYou ontology: the one file that defines every node type and every allowed link. Nodes live in ontology/nodes/*.json and are checked against this by tests/test_ontology.py. Spec: docs/planning/05-refined-plan.md (Ontology).",
+  "node_fields": {
+    "required": ["id", "type", "label", "source"],
+    "source_required": ["url", "title"],
+    "source_optional": ["read", "section", "publisher"]
+  },
+  "types": {
+    "Metric": {"does": "A measured figure, e.g. the share of the RTT waiting list waiting 18 weeks or less", "fields": ["unit", "better"]},
+    "Rule": {"does": "A definition or rule the figure depends on: what counts, when the clock starts and stops", "fields": ["kind"], "kinds": ["definition", "clock_start", "clock_stop", "clock_pause", "removal", "standard"]},
+    "RecordingEvent": {"does": "Something that happens to a patient and gets recorded in the hospital's systems", "fields": ["recorded_in"]},
+    "Dataset": {"does": "A return or collection that trusts submit", "fields": ["frequency", "submitted_via"]},
+    "Publication": {"does": "A published statistic and the file that carries it", "fields": ["frequency", "file_pattern"]},
+    "Use": {"does": "A place the published figure is used: NHS England board report, Oversight Framework, a trust's board report", "fields": ["kind"], "kinds": ["nhse_board_report", "oversight_framework", "trust_board_report"]},
+    "Organisation": {"does": "An organisation that submits, publishes or uses the figure", "fields": ["code", "kind"], "kinds": ["trust", "national_body", "regulator"]},
+    "BoardClaim": {"does": "A performance figure stated in a trust's board paper. Agents may propose; only Alex approves", "fields": ["status", "value", "period", "page"], "statuses": ["pending", "approved", "rejected"]},
+    "Gap": {"does": "The difference between a board claim and the official statistic, with a reason from the fixed list", "fields": ["reason"], "reasons": ["different period", "provisional vs revised", "scope", "definition", "rounding", "not yet explained"]}
+  },
+  "links": {
+    "defines":      {"from": ["Rule"], "to": ["Metric"], "means": "this rule decides what the metric counts"},
+    "applies":      {"from": ["RecordingEvent"], "to": ["Rule"], "means": "this event is recorded because of this rule"},
+    "aggregates":   {"from": ["Dataset"], "to": ["RecordingEvent"], "means": "this return counts these recorded events"},
+    "submitted_by": {"from": ["Dataset"], "to": ["Organisation"], "means": "who sends the return"},
+    "publishes":    {"from": ["Publication"], "to": ["Dataset"], "means": "this publication is made from this return"},
+    "published_by": {"from": ["Publication"], "to": ["Organisation"], "means": "who publishes it"},
+    "reports":      {"from": ["Publication"], "to": ["Metric"], "means": "this publication carries this metric"},
+    "uses":         {"from": ["Use"], "to": ["Publication", "Metric"], "means": "this report or framework uses the figure"},
+    "made_by":      {"from": ["Use"], "to": ["Organisation"], "means": "who produces the report"},
+    "claimed_in":   {"from": ["BoardClaim"], "to": ["Use"], "means": "the board paper where the claim appears"},
+    "about":        {"from": ["BoardClaim", "Gap"], "to": ["Metric", "Organisation"], "means": "what the claim or gap is about"},
+    "compares":     {"from": ["Gap"], "to": ["BoardClaim", "Publication"], "means": "the two sides of the gap"}
+  },
+  "chain": ["Rule", "RecordingEvent", "Dataset", "Publication", "Use"],
+  "chain_labels": {"Rule": "Rule", "RecordingEvent": "Recording", "Dataset": "Submission", "Publication": "Publication", "Use": "Use"}
+}
