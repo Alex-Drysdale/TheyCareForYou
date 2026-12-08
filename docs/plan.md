@@ -1,29 +1,53 @@
 # Plan
 
-Check every feature against this before starting it. How it's built: `ontology-design.md`.
+Check every feature against this before starting it. Full detail: `docs/planning/05-refined-plan.md` (agreed 2026-12-07). Where this file and that one differ, 05 wins.
+
+## What it is
+
+**Follow the number.** TheyCareForYou tracks what the NHS says about its own performance. It covers one metric at a time, in depth, for **Somerset NHS FT (RH5)** and **Royal United Hospitals Bath (RD1)**.
+
+Each metric gets a **dossier** that follows the number through its chain: **rule → recording → submission → publication → use** (the NHS England board performance report, Oversight Framework league tables, each trust's board performance report). It shows where the story changes between steps. The **ontology** is the shared model behind every dossier, and grows with each one.
 
 ## Who it is for
 
-Alex, exploring how far open NHS data can go. Nobody else yet. (Change this line if that changes: a public user changes hosting, map tiles and testing.)
+Alex first. A dossier must answer:
+1. Does the trust's board-paper figure match the official statistic? If not, why?
+2. How is this number made, and which return and publication does it go into?
+3. What changed this month, and is it more than the usual variation?
+4. (Always shown) What can't open data tell you, and who holds the data that could?
 
-## The one job
+Then the public, through gap reports on Substack and LinkedIn, with the full-source version on the site.
 
-For each NHS hospital in Somerset, BaNES and North Somerset: show what open data says about it, and prove where every number came from (website → file → row → calculation).
+## In scope until launch (2027-01-07)
 
-## In scope
+- Dossiers: **RTT 18 weeks**, **A&E 4 hours with 12-hour waits**, **cancer 62 days**. Diagnostics is next.
+- RH5 and RD1 only. RA7 data may stay in the build, without a dossier.
+- A board-paper agent that extracts claims and drafts gap reports. Alex approves everything.
+- A static site on free hosting, in the "Index" design system (`docs/design-system.md`).
 
-- NHS hospitals and NHS-run sites (trust sites, CDCs, surgical hubs, HQs, ICB).
-- Open, published data only. No patient-level data.
+## Parked (see `docs/parking-lot.md`)
 
-## Out of scope (decided 2026-12-06)
+The chat agent (no sign-in, spend cap or server), GP practices, community and mental health trusts, the rest of the South West, the NHS organisation explainer, new metric pages outside dossiers.
 
-- Independent providers, NHS-contracted primary care (pharmacy, dental, optometry), non-NHS register entries.
-- GP practices stay as an off-by-default layer; no new GP work.
-- Photos, patient pathways (`ontology-design.md` phase 6), going public: stretch, behind everything else.
+## Milestones
 
-## Done looks like (end of month, ~2027-01-06)
+| # | Milestone | Done when |
+|---|---|---|
+| M0 | Overnight setup | A scheduled run does one queue task on a branch and writes a review pack |
+| M1 | Ontology + dossier template | Types and links in one file, checked by tests; an empty dossier page renders and passes both design tests |
+| M2 | RTT parts 1, 3, 4 | Chain fully sourced; unreported removals computed and pinned in a test |
+| M3 | Board-paper agent + RTT gap report | RTT claims extracted from 3 months of board papers for RH5 and RD1; Alex has approved or rejected each; report drafted |
+| M4 | Site public with RTT | Public URL, OSM tiles replaced, libraries self-hosted, footer, attributions, corrections link, no cookies |
+| M5 | A&E dossier | Definition of done met |
+| M6 | Cancer 62-day dossier | Definition of done met |
+| M7 | Ontology overview + launch | Overview live, every dossier passes the checklist, first report out |
 
-1. Every hospital card field traces to raw rows, with a live ✓ check, and the tests prove it.
-2. As many hospital-level open datasets as can be verified, each with one published figure pinned in a test.
-3. Alex can ask a question about a hospital and get an answer with its source, from the card or the chat.
-4. Discovery notes: what open data can and can't tell you about a hospital.
+**Date rule:** launch on 2027-01-07 with whatever has passed its check. If M6 isn't done by 2027-01-04, cancer moves to after launch. Nothing half-finished goes public.
+
+## Dossier: definition of done
+
+1. **Chain:** every step from rule to use, linked to its source document, with ontology entries.
+2. **Gap report:** latest board-paper figure for RH5 and RD1 against the published statistic, each gap given a reason from the fixed list (different period, provisional vs revised, scope, definition, rounding, not yet explained). Every figure links to its source row.
+3. **This month:** latest value against the previous 12 months' range.
+4. **Can't tell you:** what open data can't answer, and who holds it.
+5. Figures recomputed from raw rows, with at least one published figure pinned in a test.

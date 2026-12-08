@@ -1,0 +1,34 @@
+/* TheyCareForYou design tokens: "Index". The only place raw colour values may appear.
+   Checked by tests/test_design_system.py. */
+:root {
+  /* colour: two-tone, like a printed index */
+  --paper:      #F3EDEA;  /* page background */
+  --ink:        #111111;  /* text, 1px structural rules, solid bands */
+  --ink-muted:  #5F5853;  /* labels, captions, secondary text (6.0:1 on paper) */
+  --hair:       #D6CEC9;  /* row dividers and range tracks only, never text */
+  --on-ink:       #F3EDEA; /* text on an ink band */
+  --on-ink-muted: #CFC7C2; /* labels on an ink band */
+
+  /* type: one family, two weights */
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --w-regular: 400;
+  --w-medium: 500;
+  --t-label: 0.75rem;   /* 12px: labels, captions, tags */
+  --t-small: 0.875rem;  /* 14px: nav, tables, notes */
+  --t-body: 0.9375rem;  /* 15px: body */
+  --t-value: 1.875rem;  /* 30px: figures in columns */
+  --t-title: 2.125rem;  /* 34px: page title */
+  --t-hero: clamp(4rem, 9vw, 5.5rem); /* the one key figure */
+  --leading: 1.45;
+  --tight: -0.02em;     /* titles and figures only */
+
+  /* space: 4px scale */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 20px; --s6: 24px; --s8: 32px; --s12: 48px;
+  --page-max: 1040px;
+
+  /* shape and motion */
+  --radius: 0;          /* square everywhere */
+  --rule: 1px solid var(--ink);
+  --rule-soft: 1px solid var(--hair);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
