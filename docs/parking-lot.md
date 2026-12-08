@@ -12,3 +12,9 @@ New ideas go here, not into the build. Nothing here is built until the current m
 
 ## Added overnight
 - (see entries below, dated)
+- 2026-12-08: Show unreported removals as a rate (per 1,000 on the list), so RH5 and RD1 can be compared with each other and with England.
+- 2026-12-08: Check NHS England's RTT dashboard (https://data.england.nhs.uk/dashboard/rtt) for provider-level removals; NHS England gives regions an unpublished provider "toolkit".
+- 2026-12-08: The Sources table on a dossier is long (39 rows). Group it by organisation, or fold it, once the design system has a component for that.
+- 2026-12-08: Self-host the Inter font (M4). Pages fall back to system fonts until then.
+- 2026-12-08: England's raw September 2026 removals (377,813) are inflated by two trusts (RX1, RW5) that last submitted in August. A note on the page could explain why the "with estimates" figure is lower.
+- 2026-12-08: The map card's RTT figures (rtt.py) include rows with no commissioner (NONC); NHS England's provider summaries leave them out.

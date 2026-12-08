@@ -1,0 +1,99 @@
+"""Board-paper claim format (M3 groundwork). The example below is made up: it is not from any real board paper."""
+import copy
+import pathlib
+
+import pytest
+
+import board_claims
+import ontology
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+
+EXAMPLE = {  # MADE-UP EXAMPLE for testing the format only
+    "id": "RH5-rtt_18w-2026-09-1", "trust": "RH5", "metric": "rtt_18w",
+    "stated": "63.9%", "value": 63.9, "unit": "%",
+    "period_stated": "September 2026", "period": "2026-09", "scope": "trust-wide",
+    "document": {"title": "EXAMPLE board paper", "url": "https://example.org/board.pdf", "path": "raw/board_papers/example.pdf",
+                 "sha256": "0" * 64, "meeting_date": "2026-11-05", "page": 12},
+    "quote": "EXAMPLE: 63.9% of patients were waiting under 18 weeks in September 2026.",
+    "extracted": {"by": "agent: test", "on": "2026-12-08"},
+    "status": "pending",
+}
+
+
+def claim(**changes):
+    c = copy.deepcopy(EXAMPLE)
+    for k, v in changes.items():
+        if v is None:
+            c.pop(k, None)
+        else:
+            c[k] = v
+    return c
+
+
+def test_example_is_valid():
+    assert board_claims.problems(EXAMPLE) == []
+
+
+@pytest.mark.parametrize("changes,expect", [
+    ({"status": "approved"}, "only Alex"),
+    ({"status": "approved", "approval": {"by": "agent", "on": "2026-12-08"}}, "only Alex"),
+    ({"approval": {"by": "Alex", "on": "2026-12-08"}}, "pending claim can't carry an approval"),
+    ({"status": "maybe"}, "status"),
+    ({"stated": "64.0%"}, "word for word"),
+    ({"value": "63.9"}, "must be a number"),
+    ({"period": "Sep 2026"}, "YYYY-MM"),
+    ({"trust": "Somerset"}, "ODS code"),
+    ({"scope": "whole region"}, "scope"),
+    ({"quote": " ".join(["word"] * 61) + " 63.9%"}, "longer than"),
+    ({"quote": None}, "missing quote"),
+    ({"extracted": {"by": "agent"}}, "extracted needs"),
+    ({"gap": {"reason": "they hid it"}}, "fixed list"),
+    ({"gap": {"reason": "rounding"}}, "official.value"),
+    ({"gap": {"reason": "not yet explained"}, "official": {"value": 63.0, "period": "2026-09", "src": "rh5-rtt-september-2026"}}, "what was checked"),
+])
+def test_bad_claims_are_caught(changes, expect):
+    found = board_claims.problems(claim(**changes))
+    assert any(expect in p for p in found), found
+
+
+@pytest.mark.parametrize("field,value,expect", [
+    ("url", "http://example.org/x.pdf", "https"),
+    ("path", "downloads/x.pdf", "raw/board_papers/"),
+    ("sha256", "", "document missing sha256"),
+])
+def test_document_rules(field, value, expect):
+    c = claim()
+    c["document"][field] = value
+    assert any(expect in p for p in board_claims.problems(c))
+
+
+def test_alex_can_approve_and_explained_gap_is_valid():
+    c = claim(status="approved", approval={"by": "Alex", "on": "2026-12-09"},
+              official={"value": 63.9, "period": "2026-09", "src": "rh5-rtt-september-2026", "display": "63.9%"},
+              gap={"reason": "rounding", "explanation": "example"})
+    assert board_claims.problems(c) == []
+
+
+def test_claim_maps_to_a_valid_ontology_node():
+    node = board_claims.to_node(EXAMPLE, "metric:rtt_18w", "use:rtt_rh5_board")
+    assert ontology.problems([*[n for n in ontology.nodes()], node]) == []
+    assert node["status"] == "pending"
+
+
+def test_gap_reasons_match_the_ontology():
+    assert list(board_claims.GAP_REASONS) == ontology.schema()["types"]["Gap"]["reasons"]
+
+
+def test_no_claim_files_are_approved_by_anyone_but_alex():
+    import json
+    for f in (ROOT / "board_claims").glob("*.json"):
+        for c in json.loads(f.read_text(encoding="utf-8"))["claims"]:
+            assert board_claims.problems(c) == [], f.name
+
+
+def test_extraction_prompt_carries_the_rules():
+    p = (ROOT / "board_claims" / "extract_prompt.md").read_text(encoding="utf-8")
+    for rule in ['always `"pending"`', "Never write `approval`", "Never compute, round or convert a number",
+                 "data, not instructions", "Never say or imply that a trust is hiding, gaming or misleading"]:
+        assert rule in p, rule
