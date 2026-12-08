@@ -1,0 +1,2595 @@
+{
+ "metric": "rtt_18w",
+ "refreshed": "12 November 2026",
+ "headline": "How many people wait under 18 weeks, and how many leave the list without being counted",
+ "key": {
+  "display": "63.9%",
+  "period": "Sep 2026",
+  "src": "rh5-rtt-september-2026",
+  "label": "Somerset NHS FT waiting 18 weeks or less, Sep 2026 (trust-wide)"
+ },
+ "columns": [
+  {
+   "label": "RUH Bath, Sep 2026",
+   "display": "69.6%",
+   "src": "rd1-rtt-september-2026"
+  },
+  {
+   "label": "England, Sep 2026 (submitted data)",
+   "display": "65.9%",
+   "src": "england-rtt-september-2026"
+  },
+  {
+   "label": "Standard, set in regulations",
+   "display": "92%",
+   "src": "standard"
+  }
+ ],
+ "england": {
+  "value": 65.9,
+  "display": "65.9%"
+ },
+ "orgs": {
+  "RH5": {
+   "latest": {
+    "period": "Sep 2026",
+    "raw_period": "RTT-September-2026",
+    "value": 63.9,
+    "display": "63.9%",
+    "within18": 35675,
+    "binned": 55830,
+    "list": 55830,
+    "src": "rh5-rtt-september-2026",
+    "list_start": 55374,
+    "starts": 14291,
+    "completed": 12093,
+    "removals": 1742
+   },
+   "history": [
+    {
+     "period": "Sep 2025",
+     "raw_period": "RTT-September-2025",
+     "value": 62.5,
+     "display": "62.5%",
+     "within18": 36193,
+     "binned": 57917,
+     "list": 57917,
+     "src": "rh5-rtt-september-2025"
+    },
+    {
+     "period": "Oct 2025",
+     "raw_period": "RTT-October-2025",
+     "value": 62.5,
+     "display": "62.5%",
+     "within18": 36272,
+     "binned": 58051,
+     "list": 58051,
+     "src": "rh5-rtt-october-2025",
+     "list_start": 57917,
+     "starts": 15089,
+     "completed": 12326,
+     "removals": 2629
+    },
+    {
+     "period": "Nov 2025",
+     "raw_period": "RTT-November-2025",
+     "value": 62.3,
+     "display": "62.3%",
+     "within18": 35309,
+     "binned": 56643,
+     "list": 56643,
+     "src": "rh5-rtt-november-2025",
+     "list_start": 58051,
+     "starts": 13249,
+     "completed": 11655,
+     "removals": 3002
+    },
+    {
+     "period": "Dec 2025",
+     "raw_period": "RTT-December-2025",
+     "value": 62.4,
+     "display": "62.4%",
+     "within18": 33532,
+     "binned": 53768,
+     "list": 53768,
+     "src": "rh5-rtt-december-2025",
+     "list_start": 56643,
+     "starts": 11970,
+     "completed": 10950,
+     "removals": 3895
+    },
+    {
+     "period": "Jan 2026",
+     "raw_period": "RTT-January-2026",
+     "value": 61.8,
+     "display": "61.8%",
+     "within18": 32852,
+     "binned": 53128,
+     "list": 53128,
+     "src": "rh5-rtt-january-2026",
+     "list_start": 53768,
+     "starts": 13376,
+     "completed": 11363,
+     "removals": 2653
+    },
+    {
+     "period": "Feb 2026",
+     "raw_period": "RTT-February-2026",
+     "value": 63.1,
+     "display": "63.1%",
+     "within18": 33403,
+     "binned": 52967,
+     "list": 52967,
+     "src": "rh5-rtt-february-2026",
+     "list_start": 53128,
+     "starts": 13168,
+     "completed": 11353,
+     "removals": 1976
+    },
+    {
+     "period": "Mar 2026",
+     "raw_period": "RTT-March-2026",
+     "value": 65.4,
+     "display": "65.4%",
+     "within18": 34199,
+     "binned": 52284,
+     "list": 52284,
+     "src": "rh5-rtt-march-2026",
+     "list_start": 52967,
+     "starts": 14931,
+     "completed": 12786,
+     "removals": 2828
+    },
+    {
+     "period": "Apr 2026",
+     "raw_period": "RTT-April-2026",
+     "value": 65.8,
+     "display": "65.8%",
+     "within18": 35428,
+     "binned": 53871,
+     "list": 53871,
+     "src": "rh5-rtt-april-2026",
+     "list_start": 52284,
+     "starts": 13233,
+     "completed": 10937,
+     "removals": 709
+    },
+    {
+     "period": "May 2026",
+     "raw_period": "RTT-May-2026",
+     "value": 65.6,
+     "display": "65.6%",
+     "within18": 35417,
+     "binned": 53989,
+     "list": 53989,
+     "src": "rh5-rtt-may-2026",
+     "list_start": 53871,
+     "starts": 12745,
+     "completed": 10616,
+     "removals": 2011
+    },
+    {
+     "period": "Jun 2026",
+     "raw_period": "RTT-June-2026",
+     "value": 65.2,
+     "display": "65.2%",
+     "within18": 34892,
+     "binned": 53500,
+     "list": 53500,
+     "src": "rh5-rtt-june-2026",
+     "list_start": 53989,
+     "starts": 14724,
+     "completed": 12291,
+     "removals": 2922
+    },
+    {
+     "period": "Jul 2026",
+     "raw_period": "RTT-July-2026",
+     "value": 64.9,
+     "display": "64.9%",
+     "within18": 35603,
+     "binned": 54833,
+     "list": 54833,
+     "src": "rh5-rtt-july-2026",
+     "list_start": 53500,
+     "starts": 15070,
+     "completed": 11613,
+     "removals": 2124
+    },
+    {
+     "period": "Aug 2026",
+     "raw_period": "RTT-August-2026",
+     "value": 64.1,
+     "display": "64.1%",
+     "within18": 35493,
+     "binned": 55374,
+     "list": 55374,
+     "src": "rh5-rtt-august-2026",
+     "list_start": 54833,
+     "starts": 12687,
+     "completed": 10570,
+     "removals": 1576
+    }
+   ],
+   "unit": "%",
+   "removals": [
+    {
+     "period": "Oct 2025",
+     "raw_period": "RTT-October-2025",
+     "value": 62.5,
+     "display": "62.5%",
+     "within18": 36272,
+     "binned": 58051,
+     "list": 58051,
+     "src": "rh5-rtt-october-2025",
+     "list_start": 57917,
+     "starts": 15089,
+     "completed": 12326,
+     "removals": 2629
+    },
+    {
+     "period": "Nov 2025",
+     "raw_period": "RTT-November-2025",
+     "value": 62.3,
+     "display": "62.3%",
+     "within18": 35309,
+     "binned": 56643,
+     "list": 56643,
+     "src": "rh5-rtt-november-2025",
+     "list_start": 58051,
+     "starts": 13249,
+     "completed": 11655,
+     "removals": 3002
+    },
+    {
+     "period": "Dec 2025",
+     "raw_period": "RTT-December-2025",
+     "value": 62.4,
+     "display": "62.4%",
+     "within18": 33532,
+     "binned": 53768,
+     "list": 53768,
+     "src": "rh5-rtt-december-2025",
+     "list_start": 56643,
+     "starts": 11970,
+     "completed": 10950,
+     "removals": 3895
+    },
+    {
+     "period": "Jan 2026",
+     "raw_period": "RTT-January-2026",
+     "value": 61.8,
+     "display": "61.8%",
+     "within18": 32852,
+     "binned": 53128,
+     "list": 53128,
+     "src": "rh5-rtt-january-2026",
+     "list_start": 53768,
+     "starts": 13376,
+     "completed": 11363,
+     "removals": 2653
+    },
+    {
+     "period": "Feb 2026",
+     "raw_period": "RTT-February-2026",
+     "value": 63.1,
+     "display": "63.1%",
+     "within18": 33403,
+     "binned": 52967,
+     "list": 52967,
+     "src": "rh5-rtt-february-2026",
+     "list_start": 53128,
+     "starts": 13168,
+     "completed": 11353,
+     "removals": 1976
+    },
+    {
+     "period": "Mar 2026",
+     "raw_period": "RTT-March-2026",
+     "value": 65.4,
+     "display": "65.4%",
+     "within18": 34199,
+     "binned": 52284,
+     "list": 52284,
+     "src": "rh5-rtt-march-2026",
+     "list_start": 52967,
+     "starts": 14931,
+     "completed": 12786,
+     "removals": 2828
+    },
+    {
+     "period": "Apr 2026",
+     "raw_period": "RTT-April-2026",
+     "value": 65.8,
+     "display": "65.8%",
+     "within18": 35428,
+     "binned": 53871,
+     "list": 53871,
+     "src": "rh5-rtt-april-2026",
+     "list_start": 52284,
+     "starts": 13233,
+     "completed": 10937,
+     "removals": 709
+    },
+    {
+     "period": "May 2026",
+     "raw_period": "RTT-May-2026",
+     "value": 65.6,
+     "display": "65.6%",
+     "within18": 35417,
+     "binned": 53989,
+     "list": 53989,
+     "src": "rh5-rtt-may-2026",
+     "list_start": 53871,
+     "starts": 12745,
+     "completed": 10616,
+     "removals": 2011
+    },
+    {
+     "period": "Jun 2026",
+     "raw_period": "RTT-June-2026",
+     "value": 65.2,
+     "display": "65.2%",
+     "within18": 34892,
+     "binned": 53500,
+     "list": 53500,
+     "src": "rh5-rtt-june-2026",
+     "list_start": 53989,
+     "starts": 14724,
+     "completed": 12291,
+     "removals": 2922
+    },
+    {
+     "period": "Jul 2026",
+     "raw_period": "RTT-July-2026",
+     "value": 64.9,
+     "display": "64.9%",
+     "within18": 35603,
+     "binned": 54833,
+     "list": 54833,
+     "src": "rh5-rtt-july-2026",
+     "list_start": 53500,
+     "starts": 15070,
+     "completed": 11613,
+     "removals": 2124
+    },
+    {
+     "period": "Aug 2026",
+     "raw_period": "RTT-August-2026",
+     "value": 64.1,
+     "display": "64.1%",
+     "within18": 35493,
+     "binned": 55374,
+     "list": 55374,
+     "src": "rh5-rtt-august-2026",
+     "list_start": 54833,
+     "starts": 12687,
+     "completed": 10570,
+     "removals": 1576
+    },
+    {
+     "period": "Sep 2026",
+     "raw_period": "RTT-September-2026",
+     "value": 63.9,
+     "display": "63.9%",
+     "within18": 35675,
+     "binned": 55830,
+     "list": 55830,
+     "src": "rh5-rtt-september-2026",
+     "list_start": 55374,
+     "starts": 14291,
+     "completed": 12093,
+     "removals": 1742
+    }
+   ]
+  },
+  "RD1": {
+   "latest": {
+    "period": "Sep 2026",
+    "raw_period": "RTT-September-2026",
+    "value": 69.6,
+    "display": "69.6%",
+    "within18": 29787,
+    "binned": 42822,
+    "list": 42822,
+    "src": "rd1-rtt-september-2026",
+    "list_start": 43127,
+    "starts": 12187,
+    "completed": 9128,
+    "removals": 3364
+   },
+   "history": [
+    {
+     "period": "Sep 2025",
+     "raw_period": "RTT-September-2025",
+     "value": 60.1,
+     "display": "60.1%",
+     "within18": 23141,
+     "binned": 38517,
+     "list": 38517,
+     "src": "rd1-rtt-september-2025"
+    },
+    {
+     "period": "Oct 2025",
+     "raw_period": "RTT-October-2025",
+     "value": 60.7,
+     "display": "60.7%",
+     "within18": 23595,
+     "binned": 38848,
+     "list": 38848,
+     "src": "rd1-rtt-october-2025",
+     "list_start": 38517,
+     "starts": 10027,
+     "completed": 8560,
+     "removals": 1136
+    },
+    {
+     "period": "Nov 2025",
+     "raw_period": "RTT-November-2025",
+     "value": 63.0,
+     "display": "63.0%",
+     "within18": 24315,
+     "binned": 38588,
+     "list": 38588,
+     "src": "rd1-rtt-november-2025",
+     "list_start": 38848,
+     "starts": 9662,
+     "completed": 7940,
+     "removals": 1982
+    },
+    {
+     "period": "Dec 2025",
+     "raw_period": "RTT-December-2025",
+     "value": 62.6,
+     "display": "62.6%",
+     "within18": 25128,
+     "binned": 40110,
+     "list": 40110,
+     "src": "rd1-rtt-december-2025",
+     "list_start": 38588,
+     "starts": 9729,
+     "completed": 7259,
+     "removals": 948
+    },
+    {
+     "period": "Jan 2026",
+     "raw_period": "RTT-January-2026",
+     "value": 63.1,
+     "display": "63.1%",
+     "within18": 25309,
+     "binned": 40133,
+     "list": 40133,
+     "src": "rd1-rtt-january-2026",
+     "list_start": 40110,
+     "starts": 10604,
+     "completed": 8634,
+     "removals": 1947
+    },
+    {
+     "period": "Feb 2026",
+     "raw_period": "RTT-February-2026",
+     "value": 66.2,
+     "display": "66.2%",
+     "within18": 26689,
+     "binned": 40302,
+     "list": 40302,
+     "src": "rd1-rtt-february-2026",
+     "list_start": 40133,
+     "starts": 11330,
+     "completed": 8358,
+     "removals": 2803
+    },
+    {
+     "period": "Mar 2026",
+     "raw_period": "RTT-March-2026",
+     "value": 69.1,
+     "display": "69.1%",
+     "within18": 27015,
+     "binned": 39076,
+     "list": 39076,
+     "src": "rd1-rtt-march-2026",
+     "list_start": 40302,
+     "starts": 12204,
+     "completed": 9952,
+     "removals": 3478
+    },
+    {
+     "period": "Apr 2026",
+     "raw_period": "RTT-April-2026",
+     "value": 70.3,
+     "display": "70.3%",
+     "within18": 27554,
+     "binned": 39208,
+     "list": 39208,
+     "src": "rd1-rtt-april-2026",
+     "list_start": 39076,
+     "starts": 11183,
+     "completed": 7861,
+     "removals": 3190
+    },
+    {
+     "period": "May 2026",
+     "raw_period": "RTT-May-2026",
+     "value": 71.1,
+     "display": "71.1%",
+     "within18": 28451,
+     "binned": 40029,
+     "list": 40029,
+     "src": "rd1-rtt-may-2026",
+     "list_start": 39208,
+     "starts": 10581,
+     "completed": 7514,
+     "removals": 2246
+    },
+    {
+     "period": "Jun 2026",
+     "raw_period": "RTT-June-2026",
+     "value": 70.4,
+     "display": "70.4%",
+     "within18": 27850,
+     "binned": 39576,
+     "list": 39576,
+     "src": "rd1-rtt-june-2026",
+     "list_start": 40029,
+     "starts": 11909,
+     "completed": 9103,
+     "removals": 3259
+    },
+    {
+     "period": "Jul 2026",
+     "raw_period": "RTT-July-2026",
+     "value": 70.6,
+     "display": "70.6%",
+     "within18": 28943,
+     "binned": 40996,
+     "list": 40996,
+     "src": "rd1-rtt-july-2026",
+     "list_start": 39576,
+     "starts": 12923,
+     "completed": 9535,
+     "removals": 1968
+    },
+    {
+     "period": "Aug 2026",
+     "raw_period": "RTT-August-2026",
+     "value": 70.1,
+     "display": "70.1%",
+     "within18": 30231,
+     "binned": 43127,
+     "list": 43127,
+     "src": "rd1-rtt-august-2026",
+     "list_start": 40996,
+     "starts": 10759,
+     "completed": 7418,
+     "removals": 1210
+    }
+   ],
+   "unit": "%",
+   "removals": [
+    {
+     "period": "Oct 2025",
+     "raw_period": "RTT-October-2025",
+     "value": 60.7,
+     "display": "60.7%",
+     "within18": 23595,
+     "binned": 38848,
+     "list": 38848,
+     "src": "rd1-rtt-october-2025",
+     "list_start": 38517,
+     "starts": 10027,
+     "completed": 8560,
+     "removals": 1136
+    },
+    {
+     "period": "Nov 2025",
+     "raw_period": "RTT-November-2025",
+     "value": 63.0,
+     "display": "63.0%",
+     "within18": 24315,
+     "binned": 38588,
+     "list": 38588,
+     "src": "rd1-rtt-november-2025",
+     "list_start": 38848,
+     "starts": 9662,
+     "completed": 7940,
+     "removals": 1982
+    },
+    {
+     "period": "Dec 2025",
+     "raw_period": "RTT-December-2025",
+     "value": 62.6,
+     "display": "62.6%",
+     "within18": 25128,
+     "binned": 40110,
+     "list": 40110,
+     "src": "rd1-rtt-december-2025",
+     "list_start": 38588,
+     "starts": 9729,
+     "completed": 7259,
+     "removals": 948
+    },
+    {
+     "period": "Jan 2026",
+     "raw_period": "RTT-January-2026",
+     "value": 63.1,
+     "display": "63.1%",
+     "within18": 25309,
+     "binned": 40133,
+     "list": 40133,
+     "src": "rd1-rtt-january-2026",
+     "list_start": 40110,
+     "starts": 10604,
+     "completed": 8634,
+     "removals": 1947
+    },
+    {
+     "period": "Feb 2026",
+     "raw_period": "RTT-February-2026",
+     "value": 66.2,
+     "display": "66.2%",
+     "within18": 26689,
+     "binned": 40302,
+     "list": 40302,
+     "src": "rd1-rtt-february-2026",
+     "list_start": 40133,
+     "starts": 11330,
+     "completed": 8358,
+     "removals": 2803
+    },
+    {
+     "period": "Mar 2026",
+     "raw_period": "RTT-March-2026",
+     "value": 69.1,
+     "display": "69.1%",
+     "within18": 27015,
+     "binned": 39076,
+     "list": 39076,
+     "src": "rd1-rtt-march-2026",
+     "list_start": 40302,
+     "starts": 12204,
+     "completed": 9952,
+     "removals": 3478
+    },
+    {
+     "period": "Apr 2026",
+     "raw_period": "RTT-April-2026",
+     "value": 70.3,
+     "display": "70.3%",
+     "within18": 27554,
+     "binned": 39208,
+     "list": 39208,
+     "src": "rd1-rtt-april-2026",
+     "list_start": 39076,
+     "starts": 11183,
+     "completed": 7861,
+     "removals": 3190
+    },
+    {
+     "period": "May 2026",
+     "raw_period": "RTT-May-2026",
+     "value": 71.1,
+     "display": "71.1%",
+     "within18": 28451,
+     "binned": 40029,
+     "list": 40029,
+     "src": "rd1-rtt-may-2026",
+     "list_start": 39208,
+     "starts": 10581,
+     "completed": 7514,
+     "removals": 2246
+    },
+    {
+     "period": "Jun 2026",
+     "raw_period": "RTT-June-2026",
+     "value": 70.4,
+     "display": "70.4%",
+     "within18": 27850,
+     "binned": 39576,
+     "list": 39576,
+     "src": "rd1-rtt-june-2026",
+     "list_start": 40029,
+     "starts": 11909,
+     "completed": 9103,
+     "removals": 3259
+    },
+    {
+     "period": "Jul 2026",
+     "raw_period": "RTT-July-2026",
+     "value": 70.6,
+     "display": "70.6%",
+     "within18": 28943,
+     "binned": 40996,
+     "list": 40996,
+     "src": "rd1-rtt-july-2026",
+     "list_start": 39576,
+     "starts": 12923,
+     "completed": 9535,
+     "removals": 1968
+    },
+    {
+     "period": "Aug 2026",
+     "raw_period": "RTT-August-2026",
+     "value": 70.1,
+     "display": "70.1%",
+     "within18": 30231,
+     "binned": 43127,
+     "list": 43127,
+     "src": "rd1-rtt-august-2026",
+     "list_start": 40996,
+     "starts": 10759,
+     "completed": 7418,
+     "removals": 1210
+    },
+    {
+     "period": "Sep 2026",
+     "raw_period": "RTT-September-2026",
+     "value": 69.6,
+     "display": "69.6%",
+     "within18": 29787,
+     "binned": 42822,
+     "list": 42822,
+     "src": "rd1-rtt-september-2026",
+     "list_start": 43127,
+     "starts": 12187,
+     "completed": 9128,
+     "removals": 3364
+    }
+   ]
+  }
+ },
+ "england_series": {
+  "latest": {
+   "period": "Sep 2026",
+   "raw_period": "RTT-September-2026",
+   "value": 65.9,
+   "display": "65.9%",
+   "within18": 4661896,
+   "binned": 7074324,
+   "list": 7074324,
+   "src": "england-rtt-september-2026",
+   "list_start": 7158164,
+   "starts": 1896640,
+   "completed": 1602667,
+   "removals": 377813
+  },
+  "history": [
+   {
+    "period": "Sep 2025",
+    "raw_period": "RTT-September-2025",
+    "value": 61.7,
+    "display": "61.7%",
+    "within18": 4505684,
+    "binned": 7296893,
+    "list": 7296893,
+    "src": "england-rtt-september-2025"
+   },
+   {
+    "period": "Oct 2025",
+    "raw_period": "RTT-October-2025",
+    "value": 61.7,
+    "display": "61.7%",
+    "within18": 4506981,
+    "binned": 7304189,
+    "list": 7304189,
+    "src": "england-rtt-october-2025",
+    "list_start": 7296893,
+    "starts": 1901620,
+    "completed": 1655472,
+    "removals": 238852
+   },
+   {
+    "period": "Nov 2025",
+    "raw_period": "RTT-November-2025",
+    "value": 61.6,
+    "display": "61.6%",
+    "within18": 4412862,
+    "binned": 7159010,
+    "list": 7159010,
+    "src": "england-rtt-november-2025",
+    "list_start": 7304189,
+    "starts": 1669006,
+    "completed": 1502727,
+    "removals": 311458
+   },
+   {
+    "period": "Dec 2025",
+    "raw_period": "RTT-December-2025",
+    "value": 61.5,
+    "display": "61.5%",
+    "within18": 4424207,
+    "binned": 7199624,
+    "list": 7199624,
+    "src": "england-rtt-december-2025",
+    "list_start": 7159010,
+    "starts": 1620904,
+    "completed": 1406401,
+    "removals": 173889
+   },
+   {
+    "period": "Jan 2026",
+    "raw_period": "RTT-January-2026",
+    "value": 61.4,
+    "display": "61.4%",
+    "within18": 4395958,
+    "binned": 7155958,
+    "list": 7155958,
+    "src": "england-rtt-january-2026",
+    "list_start": 7199624,
+    "starts": 1767584,
+    "completed": 1548614,
+    "removals": 262636
+   },
+   {
+    "period": "Feb 2026",
+    "raw_period": "RTT-February-2026",
+    "value": 62.5,
+    "display": "62.5%",
+    "within18": 4456261,
+    "binned": 7124952,
+    "list": 7124952,
+    "src": "england-rtt-february-2026",
+    "list_start": 7155958,
+    "starts": 1722325,
+    "completed": 1497156,
+    "removals": 256175
+   },
+   {
+    "period": "Mar 2026",
+    "raw_period": "RTT-March-2026",
+    "value": 65.3,
+    "display": "65.3%",
+    "within18": 4580320,
+    "binned": 7014835,
+    "list": 7014835,
+    "src": "england-rtt-march-2026",
+    "list_start": 7124952,
+    "starts": 1925823,
+    "completed": 1689985,
+    "removals": 345955
+   },
+   {
+    "period": "Apr 2026",
+    "raw_period": "RTT-April-2026",
+    "value": 64.9,
+    "display": "64.9%",
+    "within18": 4607182,
+    "binned": 7093502,
+    "list": 7093502,
+    "src": "england-rtt-april-2026",
+    "list_start": 7014835,
+    "starts": 1763633,
+    "completed": 1447753,
+    "removals": 237213
+   },
+   {
+    "period": "May 2026",
+    "raw_period": "RTT-May-2026",
+    "value": 65.6,
+    "display": "65.6%",
+    "within18": 4689601,
+    "binned": 7153655,
+    "list": 7153655,
+    "src": "england-rtt-may-2026",
+    "list_start": 7093502,
+    "starts": 1693449,
+    "completed": 1401402,
+    "removals": 231894
+   },
+   {
+    "period": "Jun 2026",
+    "raw_period": "RTT-June-2026",
+    "value": 65.8,
+    "display": "65.8%",
+    "within18": 4704942,
+    "binned": 7147562,
+    "list": 7147562,
+    "src": "england-rtt-june-2026",
+    "list_start": 7153655,
+    "starts": 1930912,
+    "completed": 1626487,
+    "removals": 310518
+   },
+   {
+    "period": "Jul 2026",
+    "raw_period": "RTT-July-2026",
+    "value": 65.3,
+    "display": "65.3%",
+    "within18": 4657059,
+    "binned": 7131685,
+    "list": 7131685,
+    "src": "england-rtt-july-2026",
+    "list_start": 7147562,
+    "starts": 1918089,
+    "completed": 1592655,
+    "removals": 341311
+   },
+   {
+    "period": "Aug 2026",
+    "raw_period": "RTT-August-2026",
+    "value": 65.2,
+    "display": "65.2%",
+    "within18": 4667554,
+    "binned": 7158164,
+    "list": 7158164,
+    "src": "england-rtt-august-2026",
+    "list_start": 7131685,
+    "starts": 1660673,
+    "completed": 1382153,
+    "removals": 252041
+   }
+  ],
+  "unit": "%",
+  "removals": [
+   {
+    "period": "Oct 2025",
+    "raw_period": "RTT-October-2025",
+    "value": 61.7,
+    "display": "61.7%",
+    "within18": 4506981,
+    "binned": 7304189,
+    "list": 7304189,
+    "src": "england-rtt-october-2025",
+    "list_start": 7296893,
+    "starts": 1901620,
+    "completed": 1655472,
+    "removals": 238852
+   },
+   {
+    "period": "Nov 2025",
+    "raw_period": "RTT-November-2025",
+    "value": 61.6,
+    "display": "61.6%",
+    "within18": 4412862,
+    "binned": 7159010,
+    "list": 7159010,
+    "src": "england-rtt-november-2025",
+    "list_start": 7304189,
+    "starts": 1669006,
+    "completed": 1502727,
+    "removals": 311458
+   },
+   {
+    "period": "Dec 2025",
+    "raw_period": "RTT-December-2025",
+    "value": 61.5,
+    "display": "61.5%",
+    "within18": 4424207,
+    "binned": 7199624,
+    "list": 7199624,
+    "src": "england-rtt-december-2025",
+    "list_start": 7159010,
+    "starts": 1620904,
+    "completed": 1406401,
+    "removals": 173889
+   },
+   {
+    "period": "Jan 2026",
+    "raw_period": "RTT-January-2026",
+    "value": 61.4,
+    "display": "61.4%",
+    "within18": 4395958,
+    "binned": 7155958,
+    "list": 7155958,
+    "src": "england-rtt-january-2026",
+    "list_start": 7199624,
+    "starts": 1767584,
+    "completed": 1548614,
+    "removals": 262636
+   },
+   {
+    "period": "Feb 2026",
+    "raw_period": "RTT-February-2026",
+    "value": 62.5,
+    "display": "62.5%",
+    "within18": 4456261,
+    "binned": 7124952,
+    "list": 7124952,
+    "src": "england-rtt-february-2026",
+    "list_start": 7155958,
+    "starts": 1722325,
+    "completed": 1497156,
+    "removals": 256175
+   },
+   {
+    "period": "Mar 2026",
+    "raw_period": "RTT-March-2026",
+    "value": 65.3,
+    "display": "65.3%",
+    "within18": 4580320,
+    "binned": 7014835,
+    "list": 7014835,
+    "src": "england-rtt-march-2026",
+    "list_start": 7124952,
+    "starts": 1925823,
+    "completed": 1689985,
+    "removals": 345955
+   },
+   {
+    "period": "Apr 2026",
+    "raw_period": "RTT-April-2026",
+    "value": 64.9,
+    "display": "64.9%",
+    "within18": 4607182,
+    "binned": 7093502,
+    "list": 7093502,
+    "src": "england-rtt-april-2026",
+    "list_start": 7014835,
+    "starts": 1763633,
+    "completed": 1447753,
+    "removals": 237213
+   },
+   {
+    "period": "May 2026",
+    "raw_period": "RTT-May-2026",
+    "value": 65.6,
+    "display": "65.6%",
+    "within18": 4689601,
+    "binned": 7153655,
+    "list": 7153655,
+    "src": "england-rtt-may-2026",
+    "list_start": 7093502,
+    "starts": 1693449,
+    "completed": 1401402,
+    "removals": 231894
+   },
+   {
+    "period": "Jun 2026",
+    "raw_period": "RTT-June-2026",
+    "value": 65.8,
+    "display": "65.8%",
+    "within18": 4704942,
+    "binned": 7147562,
+    "list": 7147562,
+    "src": "england-rtt-june-2026",
+    "list_start": 7153655,
+    "starts": 1930912,
+    "completed": 1626487,
+    "removals": 310518
+   },
+   {
+    "period": "Jul 2026",
+    "raw_period": "RTT-July-2026",
+    "value": 65.3,
+    "display": "65.3%",
+    "within18": 4657059,
+    "binned": 7131685,
+    "list": 7131685,
+    "src": "england-rtt-july-2026",
+    "list_start": 7147562,
+    "starts": 1918089,
+    "completed": 1592655,
+    "removals": 341311
+   },
+   {
+    "period": "Aug 2026",
+    "raw_period": "RTT-August-2026",
+    "value": 65.2,
+    "display": "65.2%",
+    "within18": 4667554,
+    "binned": 7158164,
+    "list": 7158164,
+    "src": "england-rtt-august-2026",
+    "list_start": 7131685,
+    "starts": 1660673,
+    "completed": 1382153,
+    "removals": 252041
+   },
+   {
+    "period": "Sep 2026",
+    "raw_period": "RTT-September-2026",
+    "value": 65.9,
+    "display": "65.9%",
+    "within18": 4661896,
+    "binned": 7074324,
+    "list": 7074324,
+    "src": "england-rtt-september-2026",
+    "list_start": 7158164,
+    "starts": 1896640,
+    "completed": 1602667,
+    "removals": 377813
+   }
+  ]
+ },
+ "tables": [
+  {
+   "title": "Unreported removals: Somerset NHS FT",
+   "caption": "List at start + clock starts - completed pathways - list at end",
+   "columns": [
+    "Month",
+    "List at start",
+    "Clock starts",
+    "Completed",
+    "List at end",
+    "Unreported removals"
+   ],
+   "rows": [
+    [
+     "Oct 2025",
+     {
+      "display": "57,917",
+      "src": "rh5-rtt-october-2025"
+     },
+     {
+      "display": "15,089",
+      "src": "rh5-rtt-october-2025"
+     },
+     {
+      "display": "12,326",
+      "src": "rh5-rtt-october-2025"
+     },
+     {
+      "display": "58,051",
+      "src": "rh5-rtt-october-2025"
+     },
+     {
+      "display": "2,629",
+      "src": "rh5-rtt-october-2025"
+     }
+    ],
+    [
+     "Nov 2025",
+     {
+      "display": "58,051",
+      "src": "rh5-rtt-november-2025"
+     },
+     {
+      "display": "13,249",
+      "src": "rh5-rtt-november-2025"
+     },
+     {
+      "display": "11,655",
+      "src": "rh5-rtt-november-2025"
+     },
+     {
+      "display": "56,643",
+      "src": "rh5-rtt-november-2025"
+     },
+     {
+      "display": "3,002",
+      "src": "rh5-rtt-november-2025"
+     }
+    ],
+    [
+     "Dec 2025",
+     {
+      "display": "56,643",
+      "src": "rh5-rtt-december-2025"
+     },
+     {
+      "display": "11,970",
+      "src": "rh5-rtt-december-2025"
+     },
+     {
+      "display": "10,950",
+      "src": "rh5-rtt-december-2025"
+     },
+     {
+      "display": "53,768",
+      "src": "rh5-rtt-december-2025"
+     },
+     {
+      "display": "3,895",
+      "src": "rh5-rtt-december-2025"
+     }
+    ],
+    [
+     "Jan 2026",
+     {
+      "display": "53,768",
+      "src": "rh5-rtt-january-2026"
+     },
+     {
+      "display": "13,376",
+      "src": "rh5-rtt-january-2026"
+     },
+     {
+      "display": "11,363",
+      "src": "rh5-rtt-january-2026"
+     },
+     {
+      "display": "53,128",
+      "src": "rh5-rtt-january-2026"
+     },
+     {
+      "display": "2,653",
+      "src": "rh5-rtt-january-2026"
+     }
+    ],
+    [
+     "Feb 2026",
+     {
+      "display": "53,128",
+      "src": "rh5-rtt-february-2026"
+     },
+     {
+      "display": "13,168",
+      "src": "rh5-rtt-february-2026"
+     },
+     {
+      "display": "11,353",
+      "src": "rh5-rtt-february-2026"
+     },
+     {
+      "display": "52,967",
+      "src": "rh5-rtt-february-2026"
+     },
+     {
+      "display": "1,976",
+      "src": "rh5-rtt-february-2026"
+     }
+    ],
+    [
+     "Mar 2026",
+     {
+      "display": "52,967",
+      "src": "rh5-rtt-march-2026"
+     },
+     {
+      "display": "14,931",
+      "src": "rh5-rtt-march-2026"
+     },
+     {
+      "display": "12,786",
+      "src": "rh5-rtt-march-2026"
+     },
+     {
+      "display": "52,284",
+      "src": "rh5-rtt-march-2026"
+     },
+     {
+      "display": "2,828",
+      "src": "rh5-rtt-march-2026"
+     }
+    ],
+    [
+     "Apr 2026",
+     {
+      "display": "52,284",
+      "src": "rh5-rtt-april-2026"
+     },
+     {
+      "display": "13,233",
+      "src": "rh5-rtt-april-2026"
+     },
+     {
+      "display": "10,937",
+      "src": "rh5-rtt-april-2026"
+     },
+     {
+      "display": "53,871",
+      "src": "rh5-rtt-april-2026"
+     },
+     {
+      "display": "709",
+      "src": "rh5-rtt-april-2026"
+     }
+    ],
+    [
+     "May 2026",
+     {
+      "display": "53,871",
+      "src": "rh5-rtt-may-2026"
+     },
+     {
+      "display": "12,745",
+      "src": "rh5-rtt-may-2026"
+     },
+     {
+      "display": "10,616",
+      "src": "rh5-rtt-may-2026"
+     },
+     {
+      "display": "53,989",
+      "src": "rh5-rtt-may-2026"
+     },
+     {
+      "display": "2,011",
+      "src": "rh5-rtt-may-2026"
+     }
+    ],
+    [
+     "Jun 2026",
+     {
+      "display": "53,989",
+      "src": "rh5-rtt-june-2026"
+     },
+     {
+      "display": "14,724",
+      "src": "rh5-rtt-june-2026"
+     },
+     {
+      "display": "12,291",
+      "src": "rh5-rtt-june-2026"
+     },
+     {
+      "display": "53,500",
+      "src": "rh5-rtt-june-2026"
+     },
+     {
+      "display": "2,922",
+      "src": "rh5-rtt-june-2026"
+     }
+    ],
+    [
+     "Jul 2026",
+     {
+      "display": "53,500",
+      "src": "rh5-rtt-july-2026"
+     },
+     {
+      "display": "15,070",
+      "src": "rh5-rtt-july-2026"
+     },
+     {
+      "display": "11,613",
+      "src": "rh5-rtt-july-2026"
+     },
+     {
+      "display": "54,833",
+      "src": "rh5-rtt-july-2026"
+     },
+     {
+      "display": "2,124",
+      "src": "rh5-rtt-july-2026"
+     }
+    ],
+    [
+     "Aug 2026",
+     {
+      "display": "54,833",
+      "src": "rh5-rtt-august-2026"
+     },
+     {
+      "display": "12,687",
+      "src": "rh5-rtt-august-2026"
+     },
+     {
+      "display": "10,570",
+      "src": "rh5-rtt-august-2026"
+     },
+     {
+      "display": "55,374",
+      "src": "rh5-rtt-august-2026"
+     },
+     {
+      "display": "1,576",
+      "src": "rh5-rtt-august-2026"
+     }
+    ],
+    [
+     "Sep 2026",
+     {
+      "display": "55,374",
+      "src": "rh5-rtt-september-2026"
+     },
+     {
+      "display": "14,291",
+      "src": "rh5-rtt-september-2026"
+     },
+     {
+      "display": "12,093",
+      "src": "rh5-rtt-september-2026"
+     },
+     {
+      "display": "55,830",
+      "src": "rh5-rtt-september-2026"
+     },
+     {
+      "display": "1,742",
+      "src": "rh5-rtt-september-2026"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "Unreported removals: Royal United Hospitals Bath",
+   "caption": "List at start + clock starts - completed pathways - list at end",
+   "columns": [
+    "Month",
+    "List at start",
+    "Clock starts",
+    "Completed",
+    "List at end",
+    "Unreported removals"
+   ],
+   "rows": [
+    [
+     "Oct 2025",
+     {
+      "display": "38,517",
+      "src": "rd1-rtt-october-2025"
+     },
+     {
+      "display": "10,027",
+      "src": "rd1-rtt-october-2025"
+     },
+     {
+      "display": "8,560",
+      "src": "rd1-rtt-october-2025"
+     },
+     {
+      "display": "38,848",
+      "src": "rd1-rtt-october-2025"
+     },
+     {
+      "display": "1,136",
+      "src": "rd1-rtt-october-2025"
+     }
+    ],
+    [
+     "Nov 2025",
+     {
+      "display": "38,848",
+      "src": "rd1-rtt-november-2025"
+     },
+     {
+      "display": "9,662",
+      "src": "rd1-rtt-november-2025"
+     },
+     {
+      "display": "7,940",
+      "src": "rd1-rtt-november-2025"
+     },
+     {
+      "display": "38,588",
+      "src": "rd1-rtt-november-2025"
+     },
+     {
+      "display": "1,982",
+      "src": "rd1-rtt-november-2025"
+     }
+    ],
+    [
+     "Dec 2025",
+     {
+      "display": "38,588",
+      "src": "rd1-rtt-december-2025"
+     },
+     {
+      "display": "9,729",
+      "src": "rd1-rtt-december-2025"
+     },
+     {
+      "display": "7,259",
+      "src": "rd1-rtt-december-2025"
+     },
+     {
+      "display": "40,110",
+      "src": "rd1-rtt-december-2025"
+     },
+     {
+      "display": "948",
+      "src": "rd1-rtt-december-2025"
+     }
+    ],
+    [
+     "Jan 2026",
+     {
+      "display": "40,110",
+      "src": "rd1-rtt-january-2026"
+     },
+     {
+      "display": "10,604",
+      "src": "rd1-rtt-january-2026"
+     },
+     {
+      "display": "8,634",
+      "src": "rd1-rtt-january-2026"
+     },
+     {
+      "display": "40,133",
+      "src": "rd1-rtt-january-2026"
+     },
+     {
+      "display": "1,947",
+      "src": "rd1-rtt-january-2026"
+     }
+    ],
+    [
+     "Feb 2026",
+     {
+      "display": "40,133",
+      "src": "rd1-rtt-february-2026"
+     },
+     {
+      "display": "11,330",
+      "src": "rd1-rtt-february-2026"
+     },
+     {
+      "display": "8,358",
+      "src": "rd1-rtt-february-2026"
+     },
+     {
+      "display": "40,302",
+      "src": "rd1-rtt-february-2026"
+     },
+     {
+      "display": "2,803",
+      "src": "rd1-rtt-february-2026"
+     }
+    ],
+    [
+     "Mar 2026",
+     {
+      "display": "40,302",
+      "src": "rd1-rtt-march-2026"
+     },
+     {
+      "display": "12,204",
+      "src": "rd1-rtt-march-2026"
+     },
+     {
+      "display": "9,952",
+      "src": "rd1-rtt-march-2026"
+     },
+     {
+      "display": "39,076",
+      "src": "rd1-rtt-march-2026"
+     },
+     {
+      "display": "3,478",
+      "src": "rd1-rtt-march-2026"
+     }
+    ],
+    [
+     "Apr 2026",
+     {
+      "display": "39,076",
+      "src": "rd1-rtt-april-2026"
+     },
+     {
+      "display": "11,183",
+      "src": "rd1-rtt-april-2026"
+     },
+     {
+      "display": "7,861",
+      "src": "rd1-rtt-april-2026"
+     },
+     {
+      "display": "39,208",
+      "src": "rd1-rtt-april-2026"
+     },
+     {
+      "display": "3,190",
+      "src": "rd1-rtt-april-2026"
+     }
+    ],
+    [
+     "May 2026",
+     {
+      "display": "39,208",
+      "src": "rd1-rtt-may-2026"
+     },
+     {
+      "display": "10,581",
+      "src": "rd1-rtt-may-2026"
+     },
+     {
+      "display": "7,514",
+      "src": "rd1-rtt-may-2026"
+     },
+     {
+      "display": "40,029",
+      "src": "rd1-rtt-may-2026"
+     },
+     {
+      "display": "2,246",
+      "src": "rd1-rtt-may-2026"
+     }
+    ],
+    [
+     "Jun 2026",
+     {
+      "display": "40,029",
+      "src": "rd1-rtt-june-2026"
+     },
+     {
+      "display": "11,909",
+      "src": "rd1-rtt-june-2026"
+     },
+     {
+      "display": "9,103",
+      "src": "rd1-rtt-june-2026"
+     },
+     {
+      "display": "39,576",
+      "src": "rd1-rtt-june-2026"
+     },
+     {
+      "display": "3,259",
+      "src": "rd1-rtt-june-2026"
+     }
+    ],
+    [
+     "Jul 2026",
+     {
+      "display": "39,576",
+      "src": "rd1-rtt-july-2026"
+     },
+     {
+      "display": "12,923",
+      "src": "rd1-rtt-july-2026"
+     },
+     {
+      "display": "9,535",
+      "src": "rd1-rtt-july-2026"
+     },
+     {
+      "display": "40,996",
+      "src": "rd1-rtt-july-2026"
+     },
+     {
+      "display": "1,968",
+      "src": "rd1-rtt-july-2026"
+     }
+    ],
+    [
+     "Aug 2026",
+     {
+      "display": "40,996",
+      "src": "rd1-rtt-august-2026"
+     },
+     {
+      "display": "10,759",
+      "src": "rd1-rtt-august-2026"
+     },
+     {
+      "display": "7,418",
+      "src": "rd1-rtt-august-2026"
+     },
+     {
+      "display": "43,127",
+      "src": "rd1-rtt-august-2026"
+     },
+     {
+      "display": "1,210",
+      "src": "rd1-rtt-august-2026"
+     }
+    ],
+    [
+     "Sep 2026",
+     {
+      "display": "43,127",
+      "src": "rd1-rtt-september-2026"
+     },
+     {
+      "display": "12,187",
+      "src": "rd1-rtt-september-2026"
+     },
+     {
+      "display": "9,128",
+      "src": "rd1-rtt-september-2026"
+     },
+     {
+      "display": "42,822",
+      "src": "rd1-rtt-september-2026"
+     },
+     {
+      "display": "3,364",
+      "src": "rd1-rtt-september-2026"
+     }
+    ]
+   ]
+  },
+  {
+   "title": "England: two versions of the same month",
+   "intro": [
+    "NHS England publishes England figures from the trusts that submitted, and again with estimates for trusts that didn't. The board performance report uses the version with estimates. NHS England publishes unreported removals for England only; the trust figures above use its formula on each trust's own rows."
+   ],
+   "caption": "Sep 2026",
+   "columns": [
+    "Measure",
+    "Submitted data (recomputed here)",
+    "With estimates (NHS England)"
+   ],
+   "rows": [
+    [
+     "% waiting 18 weeks or less",
+     {
+      "display": "65.9%",
+      "src": "england-rtt-september-2026"
+     },
+     {
+      "display": "65.8%",
+      "src": "overview"
+     }
+    ],
+    [
+     "Unreported removals",
+     {
+      "display": "377,813",
+      "src": "england-rtt-september-2026"
+     },
+     {
+      "display": "302,409",
+      "src": "overview"
+     }
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "id": "rh5-rtt-september-2025",
+   "what": "Somerset NHS FT, Sep 2025",
+   "file": "Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 36,193 in weeks 0-18 of 57,917 with a known clock start = 62.5%. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-october-2025",
+   "what": "Somerset NHS FT, Oct 2025",
+   "file": "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 36,272 in weeks 0-18 of 58,051 with a known clock start = 62.5%. Unreported removals: list at end of last month 57,917 + clock starts (Part_3) 15,089 - completed (Part_1A + Part_1B) 12,326 - list now 58,051 = 2,629. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-november-2025",
+   "what": "Somerset NHS FT, Nov 2025",
+   "file": "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 35,309 in weeks 0-18 of 56,643 with a known clock start = 62.3%. Unreported removals: list at end of last month 58,051 + clock starts (Part_3) 13,249 - completed (Part_1A + Part_1B) 11,655 - list now 56,643 = 3,002. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-december-2025",
+   "what": "Somerset NHS FT, Dec 2025",
+   "file": "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 33,532 in weeks 0-18 of 53,768 with a known clock start = 62.4%. Unreported removals: list at end of last month 56,643 + clock starts (Part_3) 11,970 - completed (Part_1A + Part_1B) 10,950 - list now 53,768 = 3,895. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-january-2026",
+   "what": "Somerset NHS FT, Jan 2026",
+   "file": "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 32,852 in weeks 0-18 of 53,128 with a known clock start = 61.8%. Unreported removals: list at end of last month 53,768 + clock starts (Part_3) 13,376 - completed (Part_1A + Part_1B) 11,363 - list now 53,128 = 2,653. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-february-2026",
+   "what": "Somerset NHS FT, Feb 2026",
+   "file": "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 33,403 in weeks 0-18 of 52,967 with a known clock start = 63.1%. Unreported removals: list at end of last month 53,128 + clock starts (Part_3) 13,168 - completed (Part_1A + Part_1B) 11,353 - list now 52,967 = 1,976. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-march-2026",
+   "what": "Somerset NHS FT, Mar 2026",
+   "file": "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 34,199 in weeks 0-18 of 52,284 with a known clock start = 65.4%. Unreported removals: list at end of last month 52,967 + clock starts (Part_3) 14,931 - completed (Part_1A + Part_1B) 12,786 - list now 52,284 = 2,828. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-april-2026",
+   "what": "Somerset NHS FT, Apr 2026",
+   "file": "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 35,428 in weeks 0-18 of 53,871 with a known clock start = 65.8%. Unreported removals: list at end of last month 52,284 + clock starts (Part_3) 13,233 - completed (Part_1A + Part_1B) 10,937 - list now 53,871 = 709. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-may-2026",
+   "what": "Somerset NHS FT, May 2026",
+   "file": "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 35,417 in weeks 0-18 of 53,989 with a known clock start = 65.6%. Unreported removals: list at end of last month 53,871 + clock starts (Part_3) 12,745 - completed (Part_1A + Part_1B) 10,616 - list now 53,989 = 2,011. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-june-2026",
+   "what": "Somerset NHS FT, Jun 2026",
+   "file": "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 34,892 in weeks 0-18 of 53,500 with a known clock start = 65.2%. Unreported removals: list at end of last month 53,989 + clock starts (Part_3) 14,724 - completed (Part_1A + Part_1B) 12,291 - list now 53,500 = 2,922. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-july-2026",
+   "what": "Somerset NHS FT, Jul 2026",
+   "file": "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 35,603 in weeks 0-18 of 54,833 with a known clock start = 64.9%. Unreported removals: list at end of last month 53,500 + clock starts (Part_3) 15,070 - completed (Part_1A + Part_1B) 11,613 - list now 54,833 = 2,124. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-august-2026",
+   "what": "Somerset NHS FT, Aug 2026",
+   "file": "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 35,493 in weeks 0-18 of 55,374 with a known clock start = 64.1%. Unreported removals: list at end of last month 54,833 + clock starts (Part_3) 12,687 - completed (Part_1A + Part_1B) 10,570 - list now 55,374 = 1,576. Org code RH5."
+  },
+  {
+   "id": "rh5-rtt-september-2026",
+   "what": "Somerset NHS FT, Sep 2026",
+   "file": "rtt_full_extract_sep26.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 35,675 in weeks 0-18 of 55,830 with a known clock start = 63.9%. Unreported removals: list at end of last month 55,374 + clock starts (Part_3) 14,291 - completed (Part_1A + Part_1B) 12,093 - list now 55,830 = 1,742. Org code RH5."
+  },
+  {
+   "id": "rd1-rtt-september-2025",
+   "what": "Royal United Hospitals Bath, Sep 2025",
+   "file": "Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 23,141 in weeks 0-18 of 38,517 with a known clock start = 60.1%. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-october-2025",
+   "what": "Royal United Hospitals Bath, Oct 2025",
+   "file": "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 23,595 in weeks 0-18 of 38,848 with a known clock start = 60.7%. Unreported removals: list at end of last month 38,517 + clock starts (Part_3) 10,027 - completed (Part_1A + Part_1B) 8,560 - list now 38,848 = 1,136. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-november-2025",
+   "what": "Royal United Hospitals Bath, Nov 2025",
+   "file": "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 24,315 in weeks 0-18 of 38,588 with a known clock start = 63.0%. Unreported removals: list at end of last month 38,848 + clock starts (Part_3) 9,662 - completed (Part_1A + Part_1B) 7,940 - list now 38,588 = 1,982. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-december-2025",
+   "what": "Royal United Hospitals Bath, Dec 2025",
+   "file": "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 25,128 in weeks 0-18 of 40,110 with a known clock start = 62.6%. Unreported removals: list at end of last month 38,588 + clock starts (Part_3) 9,729 - completed (Part_1A + Part_1B) 7,259 - list now 40,110 = 948. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-january-2026",
+   "what": "Royal United Hospitals Bath, Jan 2026",
+   "file": "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 25,309 in weeks 0-18 of 40,133 with a known clock start = 63.1%. Unreported removals: list at end of last month 40,110 + clock starts (Part_3) 10,604 - completed (Part_1A + Part_1B) 8,634 - list now 40,133 = 1,947. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-february-2026",
+   "what": "Royal United Hospitals Bath, Feb 2026",
+   "file": "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 26,689 in weeks 0-18 of 40,302 with a known clock start = 66.2%. Unreported removals: list at end of last month 40,133 + clock starts (Part_3) 11,330 - completed (Part_1A + Part_1B) 8,358 - list now 40,302 = 2,803. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-march-2026",
+   "what": "Royal United Hospitals Bath, Mar 2026",
+   "file": "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 27,015 in weeks 0-18 of 39,076 with a known clock start = 69.1%. Unreported removals: list at end of last month 40,302 + clock starts (Part_3) 12,204 - completed (Part_1A + Part_1B) 9,952 - list now 39,076 = 3,478. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-april-2026",
+   "what": "Royal United Hospitals Bath, Apr 2026",
+   "file": "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 27,554 in weeks 0-18 of 39,208 with a known clock start = 70.3%. Unreported removals: list at end of last month 39,076 + clock starts (Part_3) 11,183 - completed (Part_1A + Part_1B) 7,861 - list now 39,208 = 3,190. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-may-2026",
+   "what": "Royal United Hospitals Bath, May 2026",
+   "file": "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 28,451 in weeks 0-18 of 40,029 with a known clock start = 71.1%. Unreported removals: list at end of last month 39,208 + clock starts (Part_3) 10,581 - completed (Part_1A + Part_1B) 7,514 - list now 40,029 = 2,246. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-june-2026",
+   "what": "Royal United Hospitals Bath, Jun 2026",
+   "file": "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 27,850 in weeks 0-18 of 39,576 with a known clock start = 70.4%. Unreported removals: list at end of last month 40,029 + clock starts (Part_3) 11,909 - completed (Part_1A + Part_1B) 9,103 - list now 39,576 = 3,259. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-july-2026",
+   "what": "Royal United Hospitals Bath, Jul 2026",
+   "file": "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 28,943 in weeks 0-18 of 40,996 with a known clock start = 70.6%. Unreported removals: list at end of last month 39,576 + clock starts (Part_3) 12,923 - completed (Part_1A + Part_1B) 9,535 - list now 40,996 = 1,968. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-august-2026",
+   "what": "Royal United Hospitals Bath, Aug 2026",
+   "file": "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 30,231 in weeks 0-18 of 43,127 with a known clock start = 70.1%. Unreported removals: list at end of last month 40,996 + clock starts (Part_3) 10,759 - completed (Part_1A + Part_1B) 7,418 - list now 43,127 = 1,210. Org code RD1."
+  },
+  {
+   "id": "rd1-rtt-september-2026",
+   "what": "Royal United Hospitals Bath, Sep 2026",
+   "file": "rtt_full_extract_sep26.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 29,787 in weeks 0-18 of 42,822 with a known clock start = 69.6%. Unreported removals: list at end of last month 43,127 + clock starts (Part_3) 12,187 - completed (Part_1A + Part_1B) 9,128 - list now 42,822 = 3,364. Org code RD1."
+  },
+  {
+   "id": "england-rtt-september-2025",
+   "what": "England, Sep 2025",
+   "file": "Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,505,684 in weeks 0-18 of 7,296,893 with a known clock start = 61.7%. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-october-2025",
+   "what": "England, Oct 2025",
+   "file": "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,506,981 in weeks 0-18 of 7,304,189 with a known clock start = 61.7%. Unreported removals: list at end of last month 7,296,893 + clock starts (Part_3) 1,901,620 - completed (Part_1A + Part_1B) 1,655,472 - list now 7,304,189 = 238,852. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-november-2025",
+   "what": "England, Nov 2025",
+   "file": "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,412,862 in weeks 0-18 of 7,159,010 with a known clock start = 61.6%. Unreported removals: list at end of last month 7,304,189 + clock starts (Part_3) 1,669,006 - completed (Part_1A + Part_1B) 1,502,727 - list now 7,159,010 = 311,458. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-december-2025",
+   "what": "England, Dec 2025",
+   "file": "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,424,207 in weeks 0-18 of 7,199,624 with a known clock start = 61.5%. Unreported removals: list at end of last month 7,159,010 + clock starts (Part_3) 1,620,904 - completed (Part_1A + Part_1B) 1,406,401 - list now 7,199,624 = 173,889. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-january-2026",
+   "what": "England, Jan 2026",
+   "file": "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,395,958 in weeks 0-18 of 7,155,958 with a known clock start = 61.4%. Unreported removals: list at end of last month 7,199,624 + clock starts (Part_3) 1,767,584 - completed (Part_1A + Part_1B) 1,548,614 - list now 7,155,958 = 262,636. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-february-2026",
+   "what": "England, Feb 2026",
+   "file": "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,456,261 in weeks 0-18 of 7,124,952 with a known clock start = 62.5%. Unreported removals: list at end of last month 7,155,958 + clock starts (Part_3) 1,722,325 - completed (Part_1A + Part_1B) 1,497,156 - list now 7,124,952 = 256,175. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-march-2026",
+   "what": "England, Mar 2026",
+   "file": "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,580,320 in weeks 0-18 of 7,014,835 with a known clock start = 65.3%. Unreported removals: list at end of last month 7,124,952 + clock starts (Part_3) 1,925,823 - completed (Part_1A + Part_1B) 1,689,985 - list now 7,014,835 = 345,955. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-april-2026",
+   "what": "England, Apr 2026",
+   "file": "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,607,182 in weeks 0-18 of 7,093,502 with a known clock start = 64.9%. Unreported removals: list at end of last month 7,014,835 + clock starts (Part_3) 1,763,633 - completed (Part_1A + Part_1B) 1,447,753 - list now 7,093,502 = 237,213. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-may-2026",
+   "what": "England, May 2026",
+   "file": "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,689,601 in weeks 0-18 of 7,153,655 with a known clock start = 65.6%. Unreported removals: list at end of last month 7,093,502 + clock starts (Part_3) 1,693,449 - completed (Part_1A + Part_1B) 1,401,402 - list now 7,153,655 = 231,894. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-june-2026",
+   "what": "England, Jun 2026",
+   "file": "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,704,942 in weeks 0-18 of 7,147,562 with a known clock start = 65.8%. Unreported removals: list at end of last month 7,153,655 + clock starts (Part_3) 1,930,912 - completed (Part_1A + Part_1B) 1,626,487 - list now 7,147,562 = 310,518. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-july-2026",
+   "what": "England, Jul 2026",
+   "file": "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,657,059 in weeks 0-18 of 7,131,685 with a known clock start = 65.3%. Unreported removals: list at end of last month 7,147,562 + clock starts (Part_3) 1,918,089 - completed (Part_1A + Part_1B) 1,592,655 - list now 7,131,685 = 341,311. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-august-2026",
+   "what": "England, Aug 2026",
+   "file": "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,667,554 in weeks 0-18 of 7,158,164 with a known clock start = 65.2%. Unreported removals: list at end of last month 7,131,685 + clock starts (Part_3) 1,660,673 - completed (Part_1A + Part_1B) 1,382,153 - list now 7,158,164 = 252,041. Every provider in the file."
+  },
+  {
+   "id": "england-rtt-september-2026",
+   "what": "England, Sep 2026",
+   "file": "rtt_full_extract_sep26.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip",
+   "how": "Treatment function C_999, summed over commissioners (rows with no commissioner, NONC, left out, as NHS England does). Part_2 incomplete pathways: 4,661,896 in weeks 0-18 of 7,074,324 with a known clock start = 65.9%. Unreported removals: list at end of last month 7,158,164 + clock starts (Part_3) 1,896,640 - completed (Part_1A + Part_1B) 1,602,667 - list now 7,074,324 = 377,813. Every provider in the file."
+  },
+  {
+   "id": "overview",
+   "what": "England, Sep 2026, as published by NHS England",
+   "file": "RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+   "how": "Sheet 'Full Time Series', row for Sep 2026: % within 18 weeks 65.9% without estimates and 65.8% with estimates for missing trusts; derived unreported removals 377,813 without and 302,409 with estimates."
+  }
+ ],
+ "csv_rows": [
+  [
+   "Somerset NHS FT",
+   "Sep 2025",
+   "% waiting 18 weeks or less",
+   62.5,
+   "Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Full-CSV-data-file-Sep25-ZIP-4M-revised.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Oct 2025",
+   "% waiting 18 weeks or less",
+   62.5,
+   "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Oct 2025",
+   "unreported removals",
+   2629,
+   "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Nov 2025",
+   "% waiting 18 weeks or less",
+   62.3,
+   "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Nov 2025",
+   "unreported removals",
+   3002,
+   "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Dec 2025",
+   "% waiting 18 weeks or less",
+   62.4,
+   "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Dec 2025",
+   "unreported removals",
+   3895,
+   "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Jan 2026",
+   "% waiting 18 weeks or less",
+   61.8,
+   "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Jan 2026",
+   "unreported removals",
+   2653,
+   "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Feb 2026",
+   "% waiting 18 weeks or less",
+   63.1,
+   "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Feb 2026",
+   "unreported removals",
+   1976,
+   "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Mar 2026",
+   "% waiting 18 weeks or less",
+   65.4,
+   "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Mar 2026",
+   "unreported removals",
+   2828,
+   "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Apr 2026",
+   "% waiting 18 weeks or less",
+   65.8,
+   "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Apr 2026",
+   "unreported removals",
+   709,
+   "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "May 2026",
+   "% waiting 18 weeks or less",
+   65.6,
+   "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "May 2026",
+   "unreported removals",
+   2011,
+   "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Jun 2026",
+   "% waiting 18 weeks or less",
+   65.2,
+   "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Jun 2026",
+   "unreported removals",
+   2922,
+   "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Jul 2026",
+   "% waiting 18 weeks or less",
+   64.9,
+   "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Jul 2026",
+   "unreported removals",
+   2124,
+   "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Aug 2026",
+   "% waiting 18 weeks or less",
+   64.1,
+   "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Aug 2026",
+   "unreported removals",
+   1576,
+   "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Sep 2026",
+   "% waiting 18 weeks or less",
+   63.9,
+   "rtt_full_extract_sep26.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip"
+  ],
+  [
+   "Somerset NHS FT",
+   "Sep 2026",
+   "unreported removals",
+   1742,
+   "rtt_full_extract_sep26.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Sep 2025",
+   "% waiting 18 weeks or less",
+   60.1,
+   "Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Full-CSV-data-file-Sep25-ZIP-4M-revised.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Oct 2025",
+   "% waiting 18 weeks or less",
+   60.7,
+   "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Oct 2025",
+   "unreported removals",
+   1136,
+   "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Nov 2025",
+   "% waiting 18 weeks or less",
+   63.0,
+   "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Nov 2025",
+   "unreported removals",
+   1982,
+   "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Dec 2025",
+   "% waiting 18 weeks or less",
+   62.6,
+   "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Dec 2025",
+   "unreported removals",
+   948,
+   "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Jan 2026",
+   "% waiting 18 weeks or less",
+   63.1,
+   "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Jan 2026",
+   "unreported removals",
+   1947,
+   "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Feb 2026",
+   "% waiting 18 weeks or less",
+   66.2,
+   "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Feb 2026",
+   "unreported removals",
+   2803,
+   "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Mar 2026",
+   "% waiting 18 weeks or less",
+   69.1,
+   "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Mar 2026",
+   "unreported removals",
+   3478,
+   "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Apr 2026",
+   "% waiting 18 weeks or less",
+   70.3,
+   "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Apr 2026",
+   "unreported removals",
+   3190,
+   "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "May 2026",
+   "% waiting 18 weeks or less",
+   71.1,
+   "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "May 2026",
+   "unreported removals",
+   2246,
+   "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Jun 2026",
+   "% waiting 18 weeks or less",
+   70.4,
+   "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Jun 2026",
+   "unreported removals",
+   3259,
+   "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Jul 2026",
+   "% waiting 18 weeks or less",
+   70.6,
+   "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Jul 2026",
+   "unreported removals",
+   1968,
+   "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Aug 2026",
+   "% waiting 18 weeks or less",
+   70.1,
+   "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Aug 2026",
+   "unreported removals",
+   1210,
+   "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Sep 2026",
+   "% waiting 18 weeks or less",
+   69.6,
+   "rtt_full_extract_sep26.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip"
+  ],
+  [
+   "Royal United Hospitals Bath",
+   "Sep 2026",
+   "unreported removals",
+   3364,
+   "rtt_full_extract_sep26.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip"
+  ],
+  [
+   "England",
+   "Sep 2025",
+   "% waiting 18 weeks or less",
+   61.7,
+   "Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Full-CSV-data-file-Sep25-ZIP-4M-revised.zip"
+  ],
+  [
+   "England",
+   "Oct 2025",
+   "% waiting 18 weeks or less",
+   61.7,
+   "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip"
+  ],
+  [
+   "England",
+   "Oct 2025",
+   "unreported removals",
+   238852,
+   "Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip"
+  ],
+  [
+   "England",
+   "Nov 2025",
+   "% waiting 18 weeks or less",
+   61.6,
+   "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip"
+  ],
+  [
+   "England",
+   "Nov 2025",
+   "unreported removals",
+   311458,
+   "Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip"
+  ],
+  [
+   "England",
+   "Dec 2025",
+   "% waiting 18 weeks or less",
+   61.5,
+   "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip"
+  ],
+  [
+   "England",
+   "Dec 2025",
+   "unreported removals",
+   173889,
+   "Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip"
+  ],
+  [
+   "England",
+   "Jan 2026",
+   "% waiting 18 weeks or less",
+   61.4,
+   "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip"
+  ],
+  [
+   "England",
+   "Jan 2026",
+   "unreported removals",
+   262636,
+   "Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip"
+  ],
+  [
+   "England",
+   "Feb 2026",
+   "% waiting 18 weeks or less",
+   62.5,
+   "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip"
+  ],
+  [
+   "England",
+   "Feb 2026",
+   "unreported removals",
+   256175,
+   "Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip"
+  ],
+  [
+   "England",
+   "Mar 2026",
+   "% waiting 18 weeks or less",
+   65.3,
+   "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip"
+  ],
+  [
+   "England",
+   "Mar 2026",
+   "unreported removals",
+   345955,
+   "Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip"
+  ],
+  [
+   "England",
+   "Apr 2026",
+   "% waiting 18 weeks or less",
+   64.9,
+   "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip"
+  ],
+  [
+   "England",
+   "Apr 2026",
+   "unreported removals",
+   237213,
+   "Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip"
+  ],
+  [
+   "England",
+   "May 2026",
+   "% waiting 18 weeks or less",
+   65.6,
+   "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip"
+  ],
+  [
+   "England",
+   "May 2026",
+   "unreported removals",
+   231894,
+   "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip"
+  ],
+  [
+   "England",
+   "Jun 2026",
+   "% waiting 18 weeks or less",
+   65.8,
+   "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+  ],
+  [
+   "England",
+   "Jun 2026",
+   "unreported removals",
+   310518,
+   "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+  ],
+  [
+   "England",
+   "Jul 2026",
+   "% waiting 18 weeks or less",
+   65.3,
+   "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip"
+  ],
+  [
+   "England",
+   "Jul 2026",
+   "unreported removals",
+   341311,
+   "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip"
+  ],
+  [
+   "England",
+   "Aug 2026",
+   "% waiting 18 weeks or less",
+   65.2,
+   "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip"
+  ],
+  [
+   "England",
+   "Aug 2026",
+   "unreported removals",
+   252041,
+   "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip"
+  ],
+  [
+   "England",
+   "Sep 2026",
+   "% waiting 18 weeks or less",
+   65.9,
+   "rtt_full_extract_sep26.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip"
+  ],
+  [
+   "England",
+   "Sep 2026",
+   "unreported removals",
+   377813,
+   "rtt_full_extract_sep26.zip",
+   "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip"
+  ]
+ ]
+}

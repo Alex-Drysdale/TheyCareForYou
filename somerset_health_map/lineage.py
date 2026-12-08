@@ -23,7 +23,7 @@ import pathlib
 import zipfile
 
 HERE = pathlib.Path(__file__).parent
-SCRIPTS = ["estate.py", "rtt.py", "ae.py", "corridor.py", "diagnostics.py", "cancer.py", "community.py", "ed12h.py", "ambulance.py", "mhaccess.py", "lda.py", "complaints.py", "mh.py", "build.py", "chat_server.py"]
+SCRIPTS = ["estate.py", "rtt.py", "rtt_dossier.py", "ae.py", "corridor.py", "diagnostics.py", "cancer.py", "community.py", "ed12h.py", "ambulance.py", "mhaccess.py", "lda.py", "complaints.py", "mh.py", "build.py", "chat_server.py"]
 
 SOURCES = {
     "src:ods-api": {"label": "NHS organisation register (ODS)", "url": "https://directory.spineservices.nhs.uk/ORD/2-0-0/organisations",
@@ -46,6 +46,8 @@ SOURCES = {
 # files fetched by hand, not by a script
 DOWNLOADS = [
     ("src:rtt", "raw/rtt_full_extract_sep26.zip"),
+    ("src:rtt", "raw/rtt/downloads.json"),
+    ("src:rtt", "raw/rtt/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx"),
     ("src:ae", "raw/ae/ae_oct26.csv"),
     ("src:ae", "raw/ae/ae_sep26.csv"),
     ("src:corridor", "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv"),

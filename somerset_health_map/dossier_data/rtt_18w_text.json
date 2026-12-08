@@ -1,0 +1,30 @@
+{
+ "_about": "Hand-written parts of the RTT dossier. Figures never go here: they come from rtt_dossier.py. Wording rules: CLAUDE.md (Gap-report wording).",
+ "cant": [
+  {
+   "question": "Why each of the unreported removals left the list: validated off, treated somewhere else, moved away, died, or a recording error. The monthly return only gives totals, so the figure above is a balance, not a count of decisions.",
+   "holder": "the trust, in its patient administration system; NHS England, in its patient-level waiting list collection, which is not published"
+  },
+  {
+   "question": "How long people wait at each hospital. RH5 runs Musgrove Park and Yeovil District, and the return is trust-wide.",
+   "holder": "the trust"
+  },
+  {
+   "question": "Whether clocks were started, paused and stopped correctly for individual patients.",
+   "holder": "the trust (local audits); auditors and NHS England if they review it"
+  },
+  {
+   "question": "Who is waiting: age, deprivation, ethnicity or need. The open return has no patient characteristics.",
+   "holder": "NHS England (patient-level waiting list data) and the trust"
+  }
+ ],
+ "sources": [
+  {
+   "id": "standard",
+   "what": "The 18-week standard: at least 92% of people waiting should have waited 18 weeks or less",
+   "file": "The NHS Commissioning Board and Clinical Commissioning Groups (Responsibilities and Standing Rules) Regulations 2012, regulation 45(3)",
+   "url": "https://www.legislation.gov.uk/uksi/2012/2996/regulation/45",
+   "how": "A standard set in regulations, not a figure from the data."
+  }
+ ]
+}

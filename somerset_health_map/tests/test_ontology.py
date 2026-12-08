@@ -82,8 +82,7 @@ def test_no_board_claim_is_approved_except_by_alex():
 
 def test_dossier_pages_are_built_and_current():
     for d in dossier.dossiers():
-        f = ROOT / "dossier_data" / f"{d['id']}.json"
-        data = json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+        data = dossier.load_data(d["id"])
         page = ROOT / "site" / "dossiers" / f"{d['id']}.html"
         assert page.exists(), "run python dossier.py"
         assert page.read_text(encoding="utf-8") == dossier.render(d, data), f"{page.name} is stale: run python dossier.py"

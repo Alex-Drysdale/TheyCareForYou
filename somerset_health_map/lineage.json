@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:16:08",
+ "generated": "2026-12-08T00:38:53",
  "nodes": [
   {
    "id": "src:ods-api",
@@ -114,6 +114,27 @@
      "bytes": 83437874
     }
    ]
+  },
+  {
+   "id": "file:raw/rtt/downloads.json",
+   "type": "raw",
+   "label": "downloads.json",
+   "path": "raw/rtt/downloads.json",
+   "exists": true,
+   "bytes": 8947,
+   "modified": "2026-12-08T00:34:44",
+   "sha256": "491500798c41",
+   "rows": 3
+  },
+  {
+   "id": "file:raw/rtt/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+   "type": "raw",
+   "label": "RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+   "path": "raw/rtt/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+   "exists": true,
+   "bytes": 143032,
+   "modified": "2026-12-08T00:31:37",
+   "sha256": "bbec03105147"
   },
   {
    "id": "file:raw/ae/ae_oct26.csv",
@@ -457,6 +478,37 @@
    "modified": "2026-12-05T19:10:10",
    "sha256": "2884a84f8340",
    "rows": 9
+  },
+  {
+   "id": "step:rtt_dossier",
+   "type": "step",
+   "label": "rtt_dossier.py",
+   "does": "For RH5, RD1 and England, total each RTT part per month from 13 monthly NHS England files; work out the share within 18 weeks and unreported removals",
+   "script": "rtt_dossier.py",
+   "line": 31
+  },
+  {
+   "id": "file:raw/rtt/rtt_dossier_rows.csv",
+   "type": "raw",
+   "label": "rtt_dossier_rows.csv",
+   "path": "raw/rtt/rtt_dossier_rows.csv",
+   "exists": true,
+   "bytes": 8037,
+   "modified": "2026-12-08T00:36:03",
+   "sha256": "f32b943a53a4",
+   "rows": 195,
+   "columns": 6
+  },
+  {
+   "id": "file:dossier_data/rtt_18w_figures.json",
+   "type": "table",
+   "label": "rtt_18w_figures.json",
+   "path": "dossier_data/rtt_18w_figures.json",
+   "exists": true,
+   "bytes": 84147,
+   "modified": "2026-12-08T00:36:03",
+   "sha256": "80029d7340e3",
+   "rows": 11
   },
   {
    "id": "step:ae",
@@ -946,9 +998,9 @@
    "label": "provenance.json",
    "path": "provenance.json",
    "exists": true,
-   "bytes": 25506,
-   "modified": "2026-12-08T00:16:07",
-   "sha256": "0c4533828f8c",
+   "bytes": 25667,
+   "modified": "2026-12-08T00:38:52",
+   "sha256": "beb68873883c",
    "rows": 3
   },
   {
@@ -998,7 +1050,7 @@
    "path": "raw/postcodes.json",
    "exists": true,
    "bytes": 782154,
-   "modified": "2026-12-08T00:16:07",
+   "modified": "2026-12-08T00:38:52",
    "sha256": "f83217aa3e6f",
    "rows": 326
   },
@@ -1009,7 +1061,7 @@
    "path": "raw/hospitals_curated.json",
    "exists": true,
    "bytes": 5912,
-   "modified": "2026-12-08T00:16:06",
+   "modified": "2026-12-08T00:38:52",
    "sha256": "9fff92334893",
    "rows": 26
   },
@@ -1020,7 +1072,7 @@
    "path": "raw/ods_gp_records.json",
    "exists": true,
    "bytes": 614887,
-   "modified": "2026-12-08T00:16:05",
+   "modified": "2026-12-08T00:38:51",
    "sha256": "df2f81942eaf",
    "rows": 164
   },
@@ -1046,7 +1098,7 @@
    "path": "places.json",
    "exists": true,
    "bytes": 81479,
-   "modified": "2026-12-08T00:16:07",
+   "modified": "2026-12-08T00:38:52",
    "sha256": "10b046983f34",
    "rows": 120
   },
@@ -1056,9 +1108,9 @@
    "label": "index.html",
    "path": "index.html",
    "exists": true,
-   "bytes": 1207594,
-   "modified": "2026-12-06T22:13:27",
-   "sha256": "bbf22c557820"
+   "bytes": 1207727,
+   "modified": "2026-12-08T00:16:08",
+   "sha256": "f26eb5d2961a"
   },
   {
    "id": "step:chat",
@@ -1089,6 +1141,16 @@
   {
    "from": "src:rtt",
    "to": "file:raw/rtt_full_extract_sep26.zip",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:rtt",
+   "to": "file:raw/rtt/downloads.json",
+   "how": "downloaded by hand"
+  },
+  {
+   "from": "src:rtt",
+   "to": "file:raw/rtt/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
    "how": "downloaded by hand"
   },
   {
@@ -1249,6 +1311,31 @@
   {
    "from": "step:rtt",
    "to": "file:rtt.json",
+   "how": "wrote"
+  },
+  {
+   "from": "file:raw/rtt/downloads.json",
+   "to": "step:rtt_dossier",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/rtt_full_extract_sep26.zip",
+   "to": "step:rtt_dossier",
+   "how": "read"
+  },
+  {
+   "from": "file:raw/rtt/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+   "to": "step:rtt_dossier",
+   "how": "read"
+  },
+  {
+   "from": "step:rtt_dossier",
+   "to": "file:raw/rtt/rtt_dossier_rows.csv",
+   "how": "wrote"
+  },
+  {
+   "from": "step:rtt_dossier",
+   "to": "file:dossier_data/rtt_18w_figures.json",
    "how": "wrote"
   },
   {

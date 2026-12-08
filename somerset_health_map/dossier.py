@@ -1,7 +1,8 @@
 """Render metric dossier pages (static HTML, "Index" design system) from the ontology.
 
 Inputs: ontology/schema.json, ontology/nodes/*.json, ontology/dossiers.json, and, if present,
-dossier_data/<id>.json (figures computed from raw rows by a metric script, e.g. rtt_dossier.py).
+dossier_data/<id>_figures.json (figures computed from raw rows by a metric script, e.g. rtt_dossier.py)
+and dossier_data/<id>_text.json (hand-written: what open data can't tell you, extra sources).
 Output: site/dossiers/<id>.html, site/dossiers/<id>.csv, site/assets/tokens.css (copied unchanged).
 Every figure on a page is marked data-figure and links to its row in the page's Sources table.
 Run: python dossier.py
@@ -150,6 +151,20 @@ def history_table(orgs, data):
             f'<thead><tr><th>Month</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
 
 
+def cell(c):
+    if isinstance(c, dict):
+        return f'<td class="num"><span data-figure data-source="#src-{E(c["src"])}">{E(c["display"])}</span></td>'
+    return f"<td>{E(c)}</td>"
+
+
+def table_html(t):
+    head = "".join(f'<th{" class=num" if i else ""}>{E(c)}</th>' for i, c in enumerate(t["columns"]))
+    body = "".join("<tr>" + "".join(cell(c) for c in r) + "</tr>" for r in t["rows"])
+    intro = "".join(f'<p class="note">{E(x)}</p>' for x in t.get("intro", []))
+    return (f'<h2>{E(t["title"])}</h2>{intro}<div class="scroll"><table><caption>{E(t["caption"])}</caption>'
+            f'<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
+
+
 def render(dossier, data=None):
     idx = ontology.by_id()
     metric = idx[dossier["metric"]]
@@ -175,6 +190,8 @@ def render(dossier, data=None):
         eng = data.get("england")
         parts.append('<div class="two">' + "".join(strip(o, data["orgs"][o["code"]], eng) for o in orgs) + "</div>")
         parts.append(history_table(orgs, data))
+        for t in data.get("tables", []):
+            parts.append(table_html(t))
     else:
         parts.append('<p class="note">Not built yet.</p>')
     cant = (data or {}).get("cant") or []
@@ -214,6 +231,20 @@ def dossiers():
     return json.loads((HERE / "ontology" / "dossiers.json").read_text(encoding="utf-8"))["dossiers"]
 
 
+def load_data(dossier_id):
+    """Computed figures (<id>_figures.json, written by the metric script) plus hand-written text (<id>_text.json)."""
+    fig, txt = DATA / f"{dossier_id}_figures.json", DATA / f"{dossier_id}_text.json"
+    if not fig.exists():
+        return None
+    data = json.loads(fig.read_text(encoding="utf-8"))
+    if txt.exists():
+        text = json.loads(txt.read_text(encoding="utf-8"))
+        data["sources"] = data.get("sources", []) + text.pop("sources", [])
+        data["tables"] = data.get("tables", []) + text.pop("tables", [])
+        data.update(text)
+    return data
+
+
 def write_csv(path, data):
     buf = io.StringIO()
     w = csv.writer(buf)
@@ -228,8 +259,7 @@ def main():
     (SITE / "dossiers").mkdir(parents=True, exist_ok=True)
     shutil.copyfile(TOKENS, SITE / "assets" / "tokens.css")
     for d in dossiers():
-        f = DATA / f"{d['id']}.json"
-        data = json.loads(f.read_text(encoding="utf-8")) if f.exists() else None
+        data = load_data(d["id"])
         (SITE / "dossiers" / f"{d['id']}.html").write_text(render(d, data), encoding="utf-8")
         if data:
             write_csv(SITE / "dossiers" / f"{d['id']}.csv", data)

@@ -1,0 +1,170 @@
+{
+ "_about": "Every RTT file used by rtt_dossier.py, oldest month first. NHS England file names carry random suffixes; 'landing' is the stable page.",
+ "files": [
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/02/Full-CSV-data-file-Sep25-ZIP-4M-revised.zip",
+   "period": "RTT-September-2025",
+   "downloaded": "2026-12-08",
+   "sha256": "acd46c7f1451f992a4ac9c73bff1e00ac5311001111b666921d44c857a301934",
+   "revised": true,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2025-26/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2025/12/Full-CSV-data-file-Oct25-ZIP-4M-SrRW6y.zip",
+   "period": "RTT-October-2025",
+   "downloaded": "2026-12-08",
+   "sha256": "e12eb4af906f30fa70c8de494ea8fe8a563156e3d0631e47d0df4dc0f2f41fb8",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2025-26/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/01/Full-CSV-data-file-Nov25-ZIP-4M-1Xmjkk.zip",
+   "period": "RTT-November-2025",
+   "downloaded": "2026-12-08",
+   "sha256": "11e1d768ae2919f8c1943e30ff0354f8df71f96af188e4b99c1d9888d397dc62",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2025-26/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Dec25-ZIP-3M-revised.zip",
+   "period": "RTT-December-2025",
+   "downloaded": "2026-12-08",
+   "sha256": "d8645471fd51e2d869db66bfd46d4105f7fea371bb59e3afec9e02ea9181df1e",
+   "revised": true,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2025-26/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/03/Full-CSV-data-file-Jan26-ZIP-4M-WL5BiP.zip",
+   "period": "RTT-January-2026",
+   "downloaded": "2026-12-08",
+   "sha256": "392fa3583f10d2a5ee664850a54c0d60f501e83406a68a4d7617284bcf4bc465",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2025-26/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/Full-CSV-data-file-Feb26-ZIP-4M-9j03fJT.zip",
+   "period": "RTT-February-2026",
+   "downloaded": "2026-12-08",
+   "sha256": "fe6e012839a4e5676dc55c854e50bb6ba4c31de166aeee1882a1704c53304ec8",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2025-26/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-Mar26-ZIP-3M-revised.zip",
+   "period": "RTT-March-2026",
+   "downloaded": "2026-12-08",
+   "sha256": "87f8ead7be83f5c63fafac1cd441909b7306b7625aeda2dcf019ec949118fa80",
+   "revised": true,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2025-26/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/06/Full-CSV-data-file-Apr26-ZIP-3M-X7gGnn.zip",
+   "period": "RTT-April-2026",
+   "downloaded": "2026-12-08",
+   "sha256": "d21b6444bd9f6a2b655619f532af9c528c3927226019127b3c467c2cf7717410",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+   "period": "RTT-May-2026",
+   "downloaded": "2026-12-08",
+   "sha256": "b99c134c078f3d0e88238b32778ee0c24f96887387e30321ccf5ea78c3fa46eb",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+   "period": "RTT-June-2026",
+   "downloaded": "2026-12-08",
+   "sha256": "9ef9e86266655224f390e2e052de0f6a81da3e133f11c040a99f331339fe14e7",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+   "period": "RTT-July-2026",
+   "downloaded": "2026-12-08",
+   "sha256": "261d6a3068270be9cee64c4a130ed603b09b6f7fe421c8b971c38e40484459f4",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/"
+  },
+  {
+   "path": "raw/rtt/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+   "period": "RTT-August-2026",
+   "downloaded": "2026-12-08",
+   "sha256": "1a679df24dc91a7fa40d020d4951b0947ded62a9cd3cb4d8b134d90723d2ad5a",
+   "revised": false,
+   "published": null,
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/"
+  },
+  {
+   "path": "raw/rtt_full_extract_sep26.zip",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip",
+   "period": "RTT-September-2026",
+   "downloaded": "2026-12-05",
+   "sha256": "17f4acc729bdc2141f6f6ef3b75eace7e8d77161e1106712105b145104e834f7",
+   "revised": false,
+   "published": "12 November 2026",
+   "landing": "https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-data-2026-27/",
+   "note": "Re-downloaded 2026-12-08: identical sha256"
+  }
+ ],
+ "published_summaries": [
+  {
+   "path": "raw/rtt/Incomplete-Provider-Aug26-XLSX-9M-vjgRdG.xlsx",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Incomplete-Provider-Aug26-XLSX-9M-vjgRdG.xlsx",
+   "downloaded": "2026-12-08",
+   "sha256": "3c3bc9deb8e652a49c8eed6be1d7f5012c27adf1eb413b527ee00c75c20fd92a",
+   "published": "8 October 2026",
+   "use": "NHS England's own provider summary: published figures pinned in tests/test_rtt_dossier.py"
+  },
+  {
+   "path": "raw/rtt/New-Periods-Provider-Aug26-XLSX-390K-vjgRdG.xlsx",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/New-Periods-Provider-Aug26-XLSX-390K-vjgRdG.xlsx",
+   "downloaded": "2026-12-08",
+   "sha256": "a39a6600a0a375d4b79a7904e65a8b99cff83f95da2ebfb94e54d8fd32f33aa5",
+   "published": "8 October 2026",
+   "use": "NHS England's own provider summary: published figures pinned in tests/test_rtt_dossier.py"
+  },
+  {
+   "path": "raw/rtt/New-Periods-Provider-Sep26-XLSX-K-ojyW5x.xlsx",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/New-Periods-Provider-Sep26-XLSX-K-ojyW5x.xlsx",
+   "downloaded": "2026-12-08",
+   "sha256": "0de3d7c3211800a0148414ae488ce35fff3503091c732d417f397809f4512853",
+   "published": "12 November 2026",
+   "use": "NHS England's own provider summary: published figures pinned in tests/test_rtt_dossier.py"
+  },
+  {
+   "path": "raw/rtt/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+   "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
+   "downloaded": "2026-12-08",
+   "sha256": "bbec03105147ca1655257686bcd559bbdcb636ff1df320143eb610bbb732a7b5",
+   "published": "12 November 2026",
+   "use": "NHS England's England timeseries: published unreported removals and 18-week share, with and without estimates; pinned in tests/test_rtt_dossier.py"
+  }
+ ]
+}
