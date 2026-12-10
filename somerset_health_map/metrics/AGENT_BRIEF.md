@@ -1,6 +1,6 @@
 # Brief for metric data + research agents
 
-Project: C:\Users\drysd\OneDrive\Documents\ontology\somerset_health_map (Python 3.12, pandas; run scripts with `python -I`).
+Project: C:\Users\drysd\Documents\ontology\somerset_health_map (Python 3.12, pandas; run scripts with `python -I`).
 Goal: for your metrics from the NHS England Integrated Performance Report (IPR, Nov 2026, "Access to services"),
 (1) get the published open data, (2) reproduce the IPR's England figure, (3) extract the figures for our local organisations,
 (4) research a metric explainer page.
