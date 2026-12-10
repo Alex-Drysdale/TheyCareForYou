@@ -13,6 +13,10 @@ ROOT = pathlib.Path(__file__).resolve().parents[3]
 DESIGN_PAGES = [
     (ROOT / "docs" / "design" / "reference.html").as_uri(),
     (ROOT / "somerset_health_map" / "site" / "dossiers" / "rtt_18w.html").as_uri(),
+    (ROOT / "somerset_health_map" / "site" / "index.html").as_uri(),
+    (ROOT / "somerset_health_map" / "site" / "metrics" / "index.html").as_uri(),
+    (ROOT / "somerset_health_map" / "site" / "reports" / "index.html").as_uri(),
+    (ROOT / "somerset_health_map" / "site" / "reports" / "2026-12-rtt-gap-report.html").as_uri(),
     (ROOT / "somerset_health_map" / "review" / "claims.html").as_uri(),
 ]
 WIDTHS = [360, 1280]

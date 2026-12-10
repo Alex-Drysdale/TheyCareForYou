@@ -11,7 +11,7 @@
    "method": "Organisations commissioned (relationship RE4) by sub-ICB locations 11X (Somerset), 92G (Bath, Swindon & Wiltshire) and 15C (Bristol, North Somerset & South Gloucestershire), kept if they hold an active GP Practice role (RO76) and their postcode is in Somerset, Bath and North East Somerset or North Somerset councils.",
    "caveats": "Main site per practice only; branch surgeries are not listed separately.",
    "access": "automated",
-   "retrieved": "2026-12-10T12:24:11",
+   "retrieved": "2026-12-10T12:50:14",
    "records": 94,
    "raw": [
     {
@@ -310,7 +310,7 @@
    "method": "Bulk postcode lookup, 100 per request.",
    "caveats": "Dots sit at the postcode centre, not the exact building.",
    "access": "automated",
-   "retrieved": "2026-12-10T12:24:11",
+   "retrieved": "2026-12-10T12:50:14",
    "records": 117,
    "raw": [
     {
@@ -571,6 +571,13 @@
   },
   {
    "built": "2026-12-10T12:24:11",
+   "gp_practices": 94,
+   "hospitals": 26,
+   "rtt_period": "September 2026",
+   "complaints_year": "2025-26"
+  },
+  {
+   "built": "2026-12-10T12:50:14",
    "gp_practices": 94,
    "hospitals": 26,
    "rtt_period": "September 2026",

@@ -434,6 +434,8 @@ def main():
         print(f"{area}: {n('gp')} GP practices, {n('hospital')} hospitals")
     import dossier
     dossier.main()
+    import site_pages
+    site_pages.main()
 
 
 if __name__ == "__main__":

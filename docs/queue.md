@@ -32,3 +32,15 @@ Small tasks, each with its own done check. A task is done only when its check pa
 | M0: scheduled overnight run | A scheduled task runs one queue task on a branch and writes a review pack | todo (needs Alex to set up the schedule) |
 | M3: draft the RTT gap report for Alex to approve | Wording rules in CLAUDE.md; every figure sourced; corrections link | done 2026-12-10: approved by Alex (`docs/reports/2026-12-rtt-gap-report.md`), removals section included |
 | Decide: should `rtt.py` (map card) leave out NONC rows too? | Alex decides; if yes, the pinned RD1 total changes from 42,853 to 42,822 | done 2026-12-10 (Alex: leave them out; recorded in 00-decisions.md) |
+
+## M4: one platform in the design system (branch m4-platform)
+| Task | Done check | Status |
+|---|---|---|
+| Shared shell: one nav (Home, Performance metrics, Reports) and footer on every page | Every page in site/ has the nav with one current item; `tests/test_platform.py` | done 2026-12-10 |
+| Front page | In DESIGN_PAGES, both design tests pass; its figure counted from the claim files | first version 2026-12-10; Alex to react |
+| Performance metrics page listing the dossiers | In DESIGN_PAGES; links resolve | done 2026-12-10 |
+| Report pages from the approved markdown | Words identical to the approved file; every linked figure has data-source; only approved reports published | done 2026-12-10 |
+| Restyle the provenance graph into the design system, as a page in site/ | Cytoscape and dagre self-hosted (nothing loaded from other sites); DESIGN_PAGES; both design tests | todo |
+| Rebuild the old metric pages (17 in the parked map app) | Alex decides: restyle as pages, or replace with dossiers over time | waiting on Alex |
+| Self-host the Inter font | Font files in site/assets; no font CDN | todo |
+| Hosting | Alex decides (Cloudflare Pages, or DigitalOcean App Platform / Spaces); public URL serves site/ | waiting on Alex |
