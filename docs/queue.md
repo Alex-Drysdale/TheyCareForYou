@@ -25,8 +25,8 @@ Small tasks, each with its own done check. A task is done only when its check pa
 ## Next (for tomorrow night)
 | Task | Done check | Status |
 |---|---|---|
-| M3: Alex collects 3 months of board papers for RH5 and RD1 into `raw/board_papers/` with `manifest.json` | Manifest has 6 papers with URL, date, sha256; a test checks each file's hash | todo (Alex: by hand) |
-| M3: run the extraction prompt on each paper; write `board_claims/RH5_rtt_18w.json`, `RD1_rtt_18w.json` | Every claim passes `board_claims.problems()`; all `pending`; each quote found in the PDF text | todo |
+| M3: Alex collects 3 months of board papers for RH5 and RD1 into `raw/board_papers/` with `manifest.json` | Manifest has 6 papers with URL, date, sha256; a test checks each file's hash | done 2026-12-10 (11 PDFs, 3 meetings per trust; PDFs not in git) |
+| M3: run the extraction prompt on each paper; write `board_claims/RH5_rtt_18w.json`, `RD1_rtt_18w.json` | Every claim passes `board_claims.problems()`; all `pending`; each quote found in the PDF text | done 2026-12-10 (RH5 5, RD1 4; 7 non-RUH figures in the group papers listed as excluded) |
 | M3: match claims to the official statistic (period, scope) and propose a gap reason | Every claim has `official` with a dossier source id; gaps use the fixed list; "not yet explained" lists what was checked | todo |
 | M3: review page listing pending claims for Alex | A static page in the design system, in DESIGN_PAGES, both design tests pass | todo |
 | M0: scheduled overnight run | A scheduled task runs one queue task on a branch and writes a review pack | todo (needs Alex to set up the schedule) |

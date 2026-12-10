@@ -7,3 +7,4 @@ somerset_health_map/tests/e2e/screenshots/
 
 # Board papers: the trusts' documents, ~160 MB; manifest.json records url + sha256 to re-download
 somerset_health_map/raw/board_papers/*.pdf
+somerset_health_map/raw/board_papers/text/

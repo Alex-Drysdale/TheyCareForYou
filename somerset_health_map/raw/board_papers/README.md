@@ -20,3 +20,5 @@ Where to find them:
 - RUH Bath: https://www.ruh.nhs.uk/about/trustboard/index.asp
 
 M3 needs three months of papers for each trust. The extraction prompt is `board_claims/extract_prompt.md`, and the claim format is `board_claims/FORMAT.md`.
+
+**RUH's papers are BSW Hospitals Group Board papers** covering GWH, RUH and SFT. In them **SFT means Salisbury**, not Somerset. Only figures the page attributes to RUH are used.

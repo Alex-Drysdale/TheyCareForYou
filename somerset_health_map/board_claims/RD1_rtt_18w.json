@@ -1,0 +1,159 @@
+{
+ "claims": [
+  {
+   "id": "RD1-rtt_18w-2026-05-1",
+   "trust": "RD1",
+   "metric": "rtt_18w",
+   "stated": "71.1%",
+   "value": 71.1,
+   "unit": "%",
+   "period_stated": "May",
+   "period": "2026-05",
+   "scope": "trust-wide",
+   "document": {
+    "title": "BSW Hospitals Group Board, 2026-07-02: Agenda and Papers",
+    "url": "https://www.ruh.nhs.uk/about/trustboard/2026_07/documents/2026_07_02_BSW_Hospitals_Group_Board_PUBLIC_Agenda_and_Papers.pdf",
+    "path": "raw/board_papers/2026_07_02_BSW_Hospitals_Group_Board_PUBLIC_Agenda_and_Papers.pdf",
+    "sha256": "bba0bb4b172ee882808095db4cc18b3f5094a2ca53203ac85293b51fe63030a0",
+    "meeting_date": "2026-07-02",
+    "page": 146
+   },
+   "quote": "Elective waits - in May, RTT performance saw an increase in overall performance of 0.8% to 71.1% vs trajectory of 69.2%.",
+   "extracted": {
+    "by": "agent: claude-opus-5-5",
+    "on": "2026-12-10"
+   },
+   "status": "pending",
+   "notes": "Group board paper. The quote doesn't name the trust; the page is RUH's report (the same page opens 'RUH 4-hour performance in May 2026'). Read as May 2026."
+  },
+  {
+   "id": "RD1-rtt_18w-2026-06-1",
+   "trust": "RD1",
+   "metric": "rtt_18w",
+   "stated": "70.4%",
+   "value": 70.4,
+   "unit": "%",
+   "period_stated": "June",
+   "period": "2026-06",
+   "scope": "trust-wide",
+   "document": {
+    "title": "BSW Hospitals Group Board, 2026-09-03: Agenda and Papers",
+    "url": "https://www.ruh.nhs.uk/about/trustboard/2026_09/documents/2026_09_03_BSW_Hospitals_Group_Board_PUBLIC_Agenda_and_Papers.pdf",
+    "path": "raw/board_papers/2026_09_03_BSW_Hospitals_Group_Board_PUBLIC_Agenda_and_Papers.pdf",
+    "sha256": "a594deb9829ec08458f96ac8c0e36831b9cf6ee880ff8c0128888fbe779e09be",
+    "meeting_date": "2026-09-03",
+    "page": 108
+   },
+   "quote": "RUH 70.4%, ahead of trajectory but 0.7% lower month on month.",
+   "extracted": {
+    "by": "agent: claude-opus-5-5",
+    "on": "2026-12-10"
+   },
+   "status": "pending",
+   "notes": "Group board paper; the quote names RUH. The section opens 'June performance was mixed', so read as June 2026."
+  },
+  {
+   "id": "RD1-rtt_18w-2026-06-2",
+   "trust": "RD1",
+   "metric": "rtt_18w",
+   "stated": "70.4%",
+   "value": 70.4,
+   "unit": "%",
+   "period_stated": "not printed (July Integrated Performance Report)",
+   "period": "2026-06",
+   "scope": "trust-wide",
+   "document": {
+    "title": "BSW Hospitals Group Board, 2026-09-03: Reading Room",
+    "url": "https://www.ruh.nhs.uk/about/trustboard/2026_09/documents/2026_09_03_BSW_Hospitals_Group_Board_PUBLIC_Reading_Room.pdf",
+    "path": "raw/board_papers/2026_09_03_BSW_Hospitals_Group_Board_PUBLIC_Reading_Room.pdf",
+    "sha256": "7d628ccb5dc10150aa1051e62416107073ed9b3df6f0447b39c88dfc43cc07cb",
+    "meeting_date": "2026-09-03",
+    "page": 424
+   },
+   "quote": "RTT performance remained above trajectory at 70.4%, with 52-week waiters reducing from 155 to 133.",
+   "extracted": {
+    "by": "agent: claude-opus-5-5",
+    "on": "2026-12-10"
+   },
+   "status": "pending",
+   "notes": "Page headed 'Royal United Hospitals Bath NHS Foundation Trust', Finance & Performance Committee, which 'reviewed the July Integrated Performance Report'. The month isn't printed. Read as June 2026, the latest month a July report would hold, and the same figure the group paper (p.108) gives for June."
+  },
+  {
+   "id": "RD1-rtt_18w-2026-08-1",
+   "trust": "RD1",
+   "metric": "rtt_18w",
+   "stated": "70.1%",
+   "value": 70.1,
+   "unit": "%",
+   "period_stated": "August",
+   "period": "2026-08",
+   "scope": "trust-wide",
+   "document": {
+    "title": "BSW Hospitals Group Board, 2026-11-05: Agenda and Papers",
+    "url": "https://www.ruh.nhs.uk/about/trustboard/2026_11/documents/2026_11_05_BSW_Hospitals_Group_Board_PUBLIC_Agenda_and_Papers.pdf",
+    "path": "raw/board_papers/2026_11_05_BSW_Hospitals_Group_Board_PUBLIC_Agenda_and_Papers.pdf",
+    "sha256": "49f3d615695a4a46ae285bbd8bc17429b871ca211b9600dcd1f3025fbdf872c6",
+    "meeting_date": "2026-11-05",
+    "page": 68
+   },
+   "quote": "RUH 70.1%, down 0.5 percentage points from July and below trajectory.",
+   "extracted": {
+    "by": "agent: claude-opus-5-5",
+    "on": "2026-12-10"
+   },
+   "status": "pending",
+   "notes": "Group board paper; the quote names RUH. The section opens 'Group August RTT performance', so read as August 2026. The same figure is on p.39."
+  }
+ ],
+ "excluded": [
+  {
+   "meeting_date": "2026-07-02",
+   "title": "Agenda and Papers",
+   "page": 128,
+   "stated": "71.5%",
+   "why": "Salisbury (SFT) cover sheet: the page discusses the SFT Trust Board, Wiltshire Council and the South Newton business case."
+  },
+  {
+   "meeting_date": "2026-09-03",
+   "title": "Agenda and Papers",
+   "page": 316,
+   "stated": "56.6%",
+   "why": "GWH (Great Western Hospitals)."
+  },
+  {
+   "meeting_date": "2026-09-03",
+   "title": "Agenda and Papers",
+   "page": 335,
+   "stated": "72.5%",
+   "why": "Salisbury (SFT): p.108 gives 'SFT 72.5%'. Also on pp.336, 337, 350."
+  },
+  {
+   "meeting_date": "2026-11-05",
+   "title": "Agenda and Papers",
+   "page": 240,
+   "stated": "57.7%",
+   "why": "GWH. Also on pp.236, 245 and Reading Room p.127."
+  },
+  {
+   "meeting_date": "2026-11-05",
+   "title": "Agenda and Papers",
+   "page": 256,
+   "stated": "69.6%",
+   "why": "Salisbury (SFT) August: p.39 says 'SFT declined to 69.6%' with the same 52-week (126) and 65-week (8) counts. Also on p.258. It equals RUH's official September figure only by coincidence."
+  },
+  {
+   "meeting_date": "2026-11-05",
+   "title": "Reading Room",
+   "page": 137,
+   "stated": "69.5%",
+   "why": "Salisbury Care Organisation section (header on p.136)."
+  },
+  {
+   "meeting_date": "2026-11-05",
+   "title": "Reading Room",
+   "page": 124,
+   "stated": "55.1%",
+   "why": "One specialty (gynaecology deep dive), and the trust isn't clear from the page."
+  }
+ ]
+}
