@@ -2,7 +2,8 @@
 
 Each entry names a paper (by trust, meeting date and title), a page, and the quote. The quote is checked against the
 stored page text (whitespace collapsed), so a quote can only be written if it is printed on that page. `value` is
-taken from `stated` without any arithmetic. All claims are `pending`: Alex approves or rejects each one.
+taken from `stated` without any arithmetic. Claims are written `pending`; Alex's decisions, recorded in
+approvals.json from his own words, are merged in.
 Matching against the official statistic (`official`, `gap`) is a separate step.
 
     python board_claims/pdf_text.py      # once: page text from the PDFs
@@ -72,6 +73,9 @@ EXCLUDED = [
 ]
 
 
+APPROVALS = json.loads((ROOT / "board_claims" / "approvals.json").read_text(encoding="utf-8"))["decisions"]
+
+
 def paper(trust, date, title):
     found = [p for p in pdf_text.papers() if p["trust"] == trust and p["meeting_date"] == date and p["title"] == title]
     assert len(found) == 1, (trust, date, title)
@@ -99,6 +103,10 @@ def build():
                          "sha256": p["sha256"], "meeting_date": date, "page": page},
             "quote": norm(quote), "extracted": {"by": BY, "on": ON}, "status": "pending", "notes": notes,
         }
+        d = APPROVALS.get(c["id"])
+        if d:
+            c["status"] = d["status"]
+            c["approval"] = {"by": d["by"], "on": d["on"], "note": d["note"]}
         problems = board_claims.problems(c)
         if problems:
             raise SystemExit("\n".join(problems))

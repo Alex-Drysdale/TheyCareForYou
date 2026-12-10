@@ -1,0 +1,14 @@
+{
+ "about": "Alex's decisions on board-paper claims, recorded from Alex's own words in chat. Only Alex approves or rejects. make_claims.py merges these into the claim files.",
+ "decisions": {
+  "RH5-rtt_18w-2026-05-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "p.106 refers to performance in May; p.139 references April and May; p.140 calls it 'current' performance, but the latest data points on p.142 are May's. So May, with a lag between the data and the board."},
+  "RH5-rtt_18w-2026-06-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "Correct; also repeated in the table on p.144."},
+  "RH5-rtt_18w-2026-07-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "Correct."},
+  "RH5-rtt_18w-2026-08-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "The sentence says August 2026 was the latest data available; our performance was 64.1%."},
+  "RH5-rtt_18w-2026-09-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "Correct."},
+  "RD1-rtt_18w-2026-05-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "The paragraph says 'the Trust' but the page opens with RUH; p.144 also refers to RUH as the trust ('the 11th most improved trust nationally')."},
+  "RD1-rtt_18w-2026-06-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "The table at the top of the page clearly gives 70.4% for June."},
+  "RD1-rtt_18w-2026-06-2": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "June's figure. The reading room has the same date as the main pack but refers to a July reporting period, though there was no July RTT value on p.108 and the committee met on 28 July, before the month ended. The layout and labelling are confusing."},
+  "RD1-rtt_18w-2026-08-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "The table clearly gives 70.1% for August for RUH."}
+ }
+}

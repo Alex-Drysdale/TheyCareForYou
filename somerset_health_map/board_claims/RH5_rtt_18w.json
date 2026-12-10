@@ -23,8 +23,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "The sentence gives no month. Read as May 2026: the same paper's performance summary (p.106) describes 'our performance in May 2026'."
+   "status": "approved",
+   "notes": "The sentence gives no month. Read as May 2026: the same paper's performance summary (p.106) describes 'our performance in May 2026'.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "p.106 refers to performance in May; p.139 references April and May; p.140 calls it 'current' performance, but the latest data points on p.142 are May's. So May, with a lag between the data and the board."
+   }
   },
   {
    "id": "RH5-rtt_18w-2026-07-1",
@@ -49,8 +54,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "The same figure is repeated on p.143 and p.172."
+   "status": "approved",
+   "notes": "The same figure is repeated on p.143 and p.172.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "Correct."
+   }
   },
   {
    "id": "RH5-rtt_18w-2026-06-1",
@@ -75,8 +85,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "The trust's figure for June, given alongside the national average for comparison."
+   "status": "approved",
+   "notes": "The trust's figure for June, given alongside the national average for comparison.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "Correct; also repeated in the table on p.144."
+   }
   },
   {
    "id": "RH5-rtt_18w-2026-09-1",
@@ -101,8 +116,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "The same figure is repeated on p.230 and p.261. The meeting (10 November) was before NHS England published September's figures (12 November), so this is the trust's own figure ahead of publication."
+   "status": "approved",
+   "notes": "The same figure is repeated on p.230 and p.261. The meeting (10 November) was before NHS England published September's figures (12 November), so this is the trust's own figure ahead of publication.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "Correct."
+   }
   },
   {
    "id": "RH5-rtt_18w-2026-08-1",
@@ -127,8 +147,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "The trust's figure for August, given alongside the national average for comparison."
+   "status": "approved",
+   "notes": "The trust's figure for August, given alongside the national average for comparison.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "The sentence says August 2026 was the latest data available; our performance was 64.1%."
+   }
   }
  ]
 }

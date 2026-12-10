@@ -18,3 +18,5 @@ New ideas go here, not into the build. Nothing here is built until the current m
 - 2026-12-08: Self-host the Inter font (M4). Pages fall back to system fonts until then.
 - 2026-12-08: England's raw September 2026 removals (377,813) are inflated by two trusts (RX1, RW5) that last submitted in August. A note on the page could explain why the "with estimates" figure is lower.
 - 2026-12-08: The map card's RTT figures (rtt.py) include rows with no commissioner (NONC); NHS England's provider summaries leave them out.
+- 2026-12-10: A document-checking tool for Alex: each claim beside its PDF page, highlighted, with approve/reject buttons and the surrounding tables (Alex: "I would need a tool to check through these documents on its own"). Folds into the M3 review page.
+- 2026-12-10: Lag between data and board, for the 'Use' step: Somerset's July board called May's figure 'current'; RUH's September reading room reviewed a 'July' report holding June's figure. Show, for each board paper, which month it reports and how old that data is at the meeting.

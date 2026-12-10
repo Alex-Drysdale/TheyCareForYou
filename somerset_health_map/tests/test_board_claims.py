@@ -88,6 +88,8 @@ def test_gap_reasons_match_the_ontology():
 def test_no_claim_files_are_approved_by_anyone_but_alex():
     import json
     for f in (ROOT / "board_claims").glob("*.json"):
+        if f.name == "approvals.json":  # Alex's decisions, not claims; merged into the claim files
+            continue
         for c in json.loads(f.read_text(encoding="utf-8"))["claims"]:
             assert board_claims.problems(c) == [], f.name
 
@@ -104,13 +106,21 @@ def _claim_files():
     return {f.name: json.loads(f.read_text(encoding="utf-8")) for f in (ROOT / "board_claims").glob("*_rtt_18w.json")}
 
 
-def test_rtt_claims_exist_for_both_trusts_and_are_all_pending():
+def test_rtt_claims_exist_and_only_alex_decisions_change_pending():
+    import json
+    decisions = json.loads((ROOT / "board_claims" / "approvals.json").read_text(encoding="utf-8"))["decisions"]
     files = _claim_files()
     assert {"RH5_rtt_18w.json", "RD1_rtt_18w.json"} <= set(files)
     for name, doc in files.items():
         assert doc["claims"], name
         for c in doc["claims"]:
-            assert c["status"] == "pending" and "approval" not in c and "official" not in c and "gap" not in c
+            d = decisions.get(c["id"])
+            if d is None:
+                assert c["status"] == "pending" and "approval" not in c
+            else:  # every decision is Alex's, dated, with his reason
+                assert d["by"] == "Alex" and d["on"] and d["note"].strip()
+                assert c["status"] == d["status"] and c["approval"] == {"by": "Alex", "on": d["on"], "note": d["note"]}
+            assert "official" not in c and "gap" not in c
             assert c["value"] == float(c["stated"].rstrip("%"))  # taken from the text, never computed
             assert c["trust"] == name[:3]
 

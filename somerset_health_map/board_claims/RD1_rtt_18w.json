@@ -23,8 +23,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "Group board paper. The quote doesn't name the trust; the page is RUH's report (the same page opens 'RUH 4-hour performance in May 2026'). Read as May 2026."
+   "status": "approved",
+   "notes": "Group board paper. The quote doesn't name the trust; the page is RUH's report (the same page opens 'RUH 4-hour performance in May 2026'). Read as May 2026.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "The paragraph says 'the Trust' but the page opens with RUH; p.144 also refers to RUH as the trust ('the 11th most improved trust nationally')."
+   }
   },
   {
    "id": "RD1-rtt_18w-2026-06-1",
@@ -49,8 +54,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "Group board paper; the quote names RUH. The section opens 'June performance was mixed', so read as June 2026."
+   "status": "approved",
+   "notes": "Group board paper; the quote names RUH. The section opens 'June performance was mixed', so read as June 2026.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "The table at the top of the page clearly gives 70.4% for June."
+   }
   },
   {
    "id": "RD1-rtt_18w-2026-06-2",
@@ -75,8 +85,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "Page headed 'Royal United Hospitals Bath NHS Foundation Trust', Finance & Performance Committee, which 'reviewed the July Integrated Performance Report'. The month isn't printed. Read as June 2026, the latest month a July report would hold, and the same figure the group paper (p.108) gives for June."
+   "status": "approved",
+   "notes": "Page headed 'Royal United Hospitals Bath NHS Foundation Trust', Finance & Performance Committee, which 'reviewed the July Integrated Performance Report'. The month isn't printed. Read as June 2026, the latest month a July report would hold, and the same figure the group paper (p.108) gives for June.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "June's figure. The reading room has the same date as the main pack but refers to a July reporting period, though there was no July RTT value on p.108 and the committee met on 28 July, before the month ended. The layout and labelling are confusing."
+   }
   },
   {
    "id": "RD1-rtt_18w-2026-08-1",
@@ -101,8 +116,13 @@
     "by": "agent: claude-opus-5-5",
     "on": "2026-12-10"
    },
-   "status": "pending",
-   "notes": "Group board paper; the quote names RUH. The section opens 'Group August RTT performance', so read as August 2026. The same figure is on p.39."
+   "status": "approved",
+   "notes": "Group board paper; the quote names RUH. The section opens 'Group August RTT performance', so read as August 2026. The same figure is on p.39.",
+   "approval": {
+    "by": "Alex",
+    "on": "2026-12-10",
+    "note": "The table clearly gives 70.1% for August for RUH."
+   }
   }
  ],
  "excluded": [
