@@ -104,13 +104,18 @@ def rule_node(ref):
     return info
 
 
+TEXT_SUFFIXES = {".csv", ".json", ".py", ".md", ".txt", ".html", ".css", ".js"}
+
+
 def file_stats(rel):
     p = HERE / rel
     if not p.exists():
         return {"exists": False}
     b = p.read_bytes()
+    # Text files are hashed with line endings normalised: git on Windows may check the same content out as CRLF or LF.
+    hb = b.replace(b"\r\n", b"\n") if p.suffix.lower() in TEXT_SUFFIXES else b
     st = {"exists": True, "bytes": len(b), "modified": datetime.datetime.fromtimestamp(p.stat().st_mtime).isoformat(timespec="seconds"),
-          "sha256": hashlib.sha256(b).hexdigest()[:12]}
+          "sha256": hashlib.sha256(hb).hexdigest()[:12]}
     try:
         if rel.endswith(".csv"):
             text = b.decode("utf-8-sig", errors="replace")

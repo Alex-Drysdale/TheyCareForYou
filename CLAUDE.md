@@ -17,6 +17,8 @@ Follow the number: metric dossiers for Somerset NHS FT (RH5) and RUH Bath (RD1),
 - **Every dataset:** a `STEP` dict literal in its script (lineage reads it with `ast`; scripts aren't run to build the graph), the raw file under `raw/` with its URL, download date and sha256 recorded.
 - **Design:** the "Index" system (`docs/design-system.md`, `docs/design/tokens.css`). Tokens and components only. Every public page goes into `DESIGN_PAGES` in `tests/test_design_system.py` and `tests/e2e/test_design_layout.py`, and isn't done until both pass.
 - **Gap-report wording:**
+  - No first person ("I read", "I wanted"): "This report asks whether…", "From three months of board papers…". There will be many reports.
+  - Every report says, near the top, that it was drafted with AI and approved by the editor, and has a "How this was done" section on data provenance. Every figure links to its source.
   - Voice and opinions are fine about metrics and NHS England's reporting.
   - About named trusts, describe what the figures and documents show. Never suggest hiding, gaming or misleading unless a documented finding says so. Gaming stays in the general part of a dossier, with documented cases cited.
   - A "not yet explained" gap is a question about the data, never a charge.

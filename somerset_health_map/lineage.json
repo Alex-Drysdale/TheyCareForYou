@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:10:37",
+ "generated": "2026-12-10T12:24:12",
  "nodes": [
   {
    "id": "src:ods-api",
@@ -122,8 +122,8 @@
    "path": "raw/rtt/downloads.json",
    "exists": true,
    "bytes": 8947,
-   "modified": "2026-12-08T00:34:44",
-   "sha256": "491500798c41",
+   "modified": "2026-12-10T02:19:37",
+   "sha256": "de908ed2a76b",
    "rows": 3
   },
   {
@@ -133,7 +133,7 @@
    "path": "raw/rtt/RTT-Overview-Timeseries-Including-Estimates-for-Missing-Trusts-Sep26-XLS-140K-ojyW5x.xlsx",
    "exists": true,
    "bytes": 143032,
-   "modified": "2026-12-08T00:31:37",
+   "modified": "2026-12-10T02:19:37",
    "sha256": "bbec03105147"
   },
   {
@@ -143,8 +143,8 @@
    "path": "raw/ae/ae_oct26.csv",
    "exists": true,
    "bytes": 28245,
-   "modified": "2026-12-06T18:25:58",
-   "sha256": "9ca5df7770c8",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "70c46a0f4060",
    "rows": 192,
    "columns": 22
   },
@@ -155,8 +155,8 @@
    "path": "raw/ae/ae_sep26.csv",
    "exists": true,
    "bytes": 28797,
-   "modified": "2026-12-06T18:27:16",
-   "sha256": "05c1863cba42",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "ab6ec2aee67d",
    "rows": 192,
    "columns": 22
   },
@@ -167,8 +167,8 @@
    "path": "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1-csv.csv",
    "exists": true,
    "bytes": 3242174,
-   "modified": "2026-12-06T21:13:31",
-   "sha256": "092aaa551eb4",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "227c0d0176c4",
    "rows": 22656,
    "columns": 9
   },
@@ -179,8 +179,8 @@
    "path": "raw/corridor/Corridor-Care-Publication-2026.09-September-final-v1-csv.csv",
    "exists": true,
    "bytes": 3140799,
-   "modified": "2026-12-06T21:13:31",
-   "sha256": "53a4daea09f0",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "7e8bba5fb5b0",
    "rows": 21948,
    "columns": 9
   },
@@ -191,7 +191,7 @@
    "path": "raw/corridor/Corridor-Care-Publication-2026.10-October-prov-v1.xlsx",
    "exists": true,
    "bytes": 162655,
-   "modified": "2026-12-06T21:13:31",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "658b432c2ae6"
   },
   {
@@ -201,7 +201,7 @@
    "path": "raw/diagnostics/DM01-SEPTEMBER-2026-full-extract_BT5O0T.zip",
    "exists": true,
    "bytes": 1296942,
-   "modified": "2026-12-06T21:51:17",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "d5604c7244be",
    "contains": [
     {
@@ -217,8 +217,8 @@
    "path": "raw/cancer/September-2026-Monthly-Combined-CSV-Provisional.csv",
    "exists": true,
    "bytes": 4650274,
-   "modified": "2026-12-06T21:46:28",
-   "sha256": "1c36158986df",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "38b87495233f",
    "rows": 25988,
    "columns": 29
   },
@@ -229,7 +229,7 @@
    "path": "raw/community/Community-health-services-waiting-lists-2026-27-September.xlsx",
    "exists": true,
    "bytes": 1429665,
-   "modified": "2026-12-06T21:53:08",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "a1eeaa03a3c1"
   },
   {
@@ -239,7 +239,7 @@
    "path": "raw/ed12h/ECDS_Performance_Provisional_Oct_2026-11-05_053934_97BJA4.xlsx",
    "exists": true,
    "bytes": 187729,
-   "modified": "2026-12-06T21:53:10",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "f5a267b13726"
   },
   {
@@ -249,8 +249,8 @@
    "path": "raw/ambulance/AmbSYS-to-Oct-2026-b34sa.csv",
    "exists": true,
    "bytes": 1470678,
-   "modified": "2026-12-06T21:53:10",
-   "sha256": "3e42f6173174",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "347d2cde1637",
    "rows": 2109,
    "columns": 153
   },
@@ -261,7 +261,7 @@
    "path": "raw/mhaccess/MHSDS Data_4WW_SepPerf_2026.zip",
    "exists": true,
    "bytes": 808184,
-   "modified": "2026-12-06T21:47:08",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "0b10391159f5",
    "contains": [
     {
@@ -277,7 +277,7 @@
    "path": "raw/lda/LD_AT_DataTables_Sep2026.xlsx",
    "exists": true,
    "bytes": 11205878,
-   "modified": "2026-12-06T21:53:03",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "c4f1b171fdd0"
   },
   {
@@ -287,7 +287,7 @@
    "path": "raw/complaints/Data on Written Complaints in the NHS 2025-26 CSV.zip",
    "exists": true,
    "bytes": 510289,
-   "modified": "2026-12-06T19:09:38",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "2bace98d6cfd",
    "contains": [
     {
@@ -319,7 +319,7 @@
    "path": "raw/mh/mhsds_sep26_performance.zip",
    "exists": true,
    "bytes": 4404324,
-   "modified": "2026-12-06T18:28:12",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "c474e302f6d6",
    "contains": [
     {
@@ -335,7 +335,7 @@
    "path": "raw/mh/mhsds-combined-metadata-11112026.xlsx",
    "exists": true,
    "bytes": 258892,
-   "modified": "2026-12-06T18:28:12",
+   "modified": "2026-12-10T02:19:36",
    "sha256": "2c28da30f040"
   },
   {
@@ -353,8 +353,8 @@
    "path": "raw/estate_outcodes.json",
    "exists": true,
    "bytes": 2956,
-   "modified": "2026-12-06T19:11:24",
-   "sha256": "4162f679ff12",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "8b54582fb0b1",
    "rows": 66
   },
   {
@@ -384,8 +384,8 @@
    "path": "raw/estate_ods_records.json",
    "exists": true,
    "bytes": 587225,
-   "modified": "2026-12-06T19:11:55",
-   "sha256": "8d4184ff4039",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "0450c3d89d58",
    "rows": 1477
   },
   {
@@ -395,8 +395,8 @@
    "path": "raw/estate_relationships.json",
    "exists": true,
    "bytes": 127459,
-   "modified": "2026-12-06T19:11:55",
-   "sha256": "5d9a2ef2e852",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "6456a113f630",
    "rows": 907
   },
   {
@@ -406,8 +406,8 @@
    "path": "raw/estate_postcodes.json",
    "exists": true,
    "bytes": 1445575,
-   "modified": "2026-12-06T19:11:55",
-   "sha256": "41a4ce696031",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "cc6bbdcc6577",
    "rows": 585
   },
   {
@@ -417,8 +417,8 @@
    "path": "estate.json",
    "exists": true,
    "bytes": 494001,
-   "modified": "2026-12-06T19:11:55",
-   "sha256": "a43cccdeada9",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "ec23f0695af4",
    "rows": 1009
   },
   {
@@ -464,7 +464,7 @@
    "exists": true,
    "bytes": 2098245,
    "modified": "2026-12-10T01:59:20",
-   "sha256": "c7ce13ee5a1d",
+   "sha256": "c6bd69736105",
    "rows": 4369,
    "columns": 121
   },
@@ -475,8 +475,8 @@
    "path": "rtt.json",
    "exists": true,
    "bytes": 13173,
-   "modified": "2026-12-10T01:59:20",
-   "sha256": "a02ba2c486de",
+   "modified": "2026-12-10T02:19:37",
+   "sha256": "8661ce35c403",
    "rows": 9
   },
   {
@@ -494,8 +494,8 @@
    "path": "raw/rtt/rtt_dossier_rows.csv",
    "exists": true,
    "bytes": 8037,
-   "modified": "2026-12-08T00:36:03",
-   "sha256": "f32b943a53a4",
+   "modified": "2026-12-10T02:19:37",
+   "sha256": "a5e92ae6e418",
    "rows": 195,
    "columns": 6
   },
@@ -506,8 +506,8 @@
    "path": "dossier_data/rtt_18w_figures.json",
    "exists": true,
    "bytes": 84147,
-   "modified": "2026-12-08T00:36:03",
-   "sha256": "80029d7340e3",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "2a9375e670d4",
    "rows": 11
   },
   {
@@ -535,8 +535,8 @@
    "path": "raw/ae/ae_local_rows.csv",
    "exists": true,
    "bytes": 1328,
-   "modified": "2026-12-06T18:28:12",
-   "sha256": "65ef91af2b08",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "cf2a02cf9e77",
    "rows": 4,
    "columns": 22
   },
@@ -547,8 +547,8 @@
    "path": "ae.json",
    "exists": true,
    "bytes": 1356,
-   "modified": "2026-12-06T18:28:12",
-   "sha256": "7cad256d942f",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "b3dde0b9c1c1",
    "rows": 4
   },
   {
@@ -576,8 +576,8 @@
    "path": "raw/corridor/corridor_local_rows.csv",
    "exists": true,
    "bytes": 39918,
-   "modified": "2026-12-06T21:13:32",
-   "sha256": "43a1f384a325",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "cc5c395445bc",
    "rows": 320,
    "columns": 9
   },
@@ -588,8 +588,8 @@
    "path": "corridor.json",
    "exists": true,
    "bytes": 1649,
-   "modified": "2026-12-06T21:13:32",
-   "sha256": "2ced1d767dbb",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "fb43c2ac18e3",
    "rows": 4
   },
   {
@@ -617,8 +617,8 @@
    "path": "raw/diagnostics/diagnostics_local_rows.csv",
    "exists": true,
    "bytes": 3938039,
-   "modified": "2026-12-06T21:51:47",
-   "sha256": "716932585c6d",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "d067ce840a8c",
    "rows": 12171,
    "columns": 30
   },
@@ -629,8 +629,8 @@
    "path": "diagnostics.json",
    "exists": true,
    "bytes": 8377,
-   "modified": "2026-12-06T21:51:48",
-   "sha256": "3fb2e5e81a3e",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "04118a77a40f",
    "rows": 8
   },
   {
@@ -658,8 +658,8 @@
    "path": "raw/cancer/cancer_local_rows.csv",
    "exists": true,
    "bytes": 220239,
-   "modified": "2026-12-06T21:50:55",
-   "sha256": "a424eaa5ea2b",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "501004d860cf",
    "rows": 1233,
    "columns": 29
   },
@@ -670,8 +670,8 @@
    "path": "cancer.json",
    "exists": true,
    "bytes": 9214,
-   "modified": "2026-12-06T21:50:55",
-   "sha256": "5a3f8ae59c1c",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "a52bc4af3beb",
    "rows": 7
   },
   {
@@ -699,8 +699,8 @@
    "path": "raw/community/community_local_rows.csv",
    "exists": true,
    "bytes": 37362,
-   "modified": "2026-12-06T22:03:05",
-   "sha256": "6e09ff9284a2",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "faf6f10c758b",
    "rows": 332,
    "columns": 14
   },
@@ -711,8 +711,8 @@
    "path": "community.json",
    "exists": true,
    "bytes": 8955,
-   "modified": "2026-12-06T22:03:05",
-   "sha256": "6410e7726917",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "5d6e19aa6ee3",
    "rows": 6
   },
   {
@@ -740,8 +740,8 @@
    "path": "raw/ed12h/ed12h_local_rows.csv",
    "exists": true,
    "bytes": 2418,
-   "modified": "2026-12-06T21:53:52",
-   "sha256": "7ec5f8a77bed",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "6fde339beeed",
    "rows": 19,
    "columns": 9
   },
@@ -752,8 +752,8 @@
    "path": "ed12h.json",
    "exists": true,
    "bytes": 4111,
-   "modified": "2026-12-06T21:53:52",
-   "sha256": "4426d643ece5",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "f047b91e7f1e",
    "rows": 4
   },
   {
@@ -781,8 +781,8 @@
    "path": "raw/ambulance/ambulance_local_rows.csv",
    "exists": true,
    "bytes": 2299,
-   "modified": "2026-12-06T21:54:25",
-   "sha256": "955625bed730",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "b3762d946762",
    "rows": 2,
    "columns": 153
   },
@@ -793,8 +793,8 @@
    "path": "ambulance.json",
    "exists": true,
    "bytes": 2651,
-   "modified": "2026-12-06T21:54:25",
-   "sha256": "68bc98d02bbd",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "d4103aba197b",
    "rows": 2
   },
   {
@@ -822,8 +822,8 @@
    "path": "raw/mhaccess/mhaccess_local_rows.csv",
    "exists": true,
    "bytes": 99332,
-   "modified": "2026-12-06T22:12:30",
-   "sha256": "733b7d532bb6",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "15e57a70b395",
    "rows": 281,
    "columns": 11
   },
@@ -834,8 +834,8 @@
    "path": "mhaccess.json",
    "exists": true,
    "bytes": 12973,
-   "modified": "2026-12-06T22:12:30",
-   "sha256": "0b00773fa100",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "66b2d5dee767",
    "rows": 6
   },
   {
@@ -863,8 +863,8 @@
    "path": "raw/lda/lda_local_rows.csv",
    "exists": true,
    "bytes": 11598,
-   "modified": "2026-12-06T21:54:59",
-   "sha256": "a7a5b4ffa8b6",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "48206ac278fd",
    "rows": 96,
    "columns": 7
   },
@@ -875,8 +875,8 @@
    "path": "lda.json",
    "exists": true,
    "bytes": 4721,
-   "modified": "2026-12-06T21:54:59",
-   "sha256": "042803b97679",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "bd798871fc8e",
    "rows": 4
   },
   {
@@ -915,7 +915,7 @@
    "exists": true,
    "bytes": 38749,
    "modified": "2026-12-06T19:12:07",
-   "sha256": "040658cc5881",
+   "sha256": "bad590c23a27",
    "rows": 204,
    "columns": 18
   },
@@ -927,7 +927,7 @@
    "exists": true,
    "bytes": 5888,
    "modified": "2026-12-06T19:12:07",
-   "sha256": "f96bad3a020b",
+   "sha256": "ddb9beb6c4ca",
    "rows": 10,
    "columns": 88
   },
@@ -939,7 +939,7 @@
    "exists": true,
    "bytes": 3211,
    "modified": "2026-12-06T19:12:07",
-   "sha256": "fd671e1a120a",
+   "sha256": "5454dbb00c22",
    "rows": 3,
    "columns": 86
   },
@@ -950,8 +950,8 @@
    "path": "complaints.json",
    "exists": true,
    "bytes": 28948,
-   "modified": "2026-12-06T19:12:07",
-   "sha256": "b5e695a84f22",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "92ef37001730",
    "rows": 4
   },
   {
@@ -979,8 +979,8 @@
    "path": "raw/mh/mhsds_local_rows.csv",
    "exists": true,
    "bytes": 4826351,
-   "modified": "2026-12-06T18:28:44",
-   "sha256": "8632f6f7a1c2",
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "44f1b3557ee5",
    "rows": 20691,
    "columns": 11
   },
@@ -998,9 +998,9 @@
    "label": "provenance.json",
    "path": "provenance.json",
    "exists": true,
-   "bytes": 25989,
-   "modified": "2026-12-10T02:10:35",
-   "sha256": "9aed6b4f6e94",
+   "bytes": 26472,
+   "modified": "2026-12-10T12:24:11",
+   "sha256": "e51aba06b3c3",
    "rows": 3
   },
   {
@@ -1050,8 +1050,8 @@
    "path": "raw/postcodes.json",
    "exists": true,
    "bytes": 782154,
-   "modified": "2026-12-10T02:10:35",
-   "sha256": "f83217aa3e6f",
+   "modified": "2026-12-10T12:24:11",
+   "sha256": "6da1471ec417",
    "rows": 326
   },
   {
@@ -1061,8 +1061,8 @@
    "path": "raw/hospitals_curated.json",
    "exists": true,
    "bytes": 5912,
-   "modified": "2026-12-10T02:10:35",
-   "sha256": "9fff92334893",
+   "modified": "2026-12-10T12:24:11",
+   "sha256": "a8f931eee0f7",
    "rows": 26
   },
   {
@@ -1072,8 +1072,8 @@
    "path": "raw/ods_gp_records.json",
    "exists": true,
    "bytes": 614887,
-   "modified": "2026-12-10T02:10:34",
-   "sha256": "df2f81942eaf",
+   "modified": "2026-12-10T12:24:10",
+   "sha256": "5890a80944c4",
    "rows": 164
   },
   {
@@ -1098,8 +1098,8 @@
    "path": "places.json",
    "exists": true,
    "bytes": 81479,
-   "modified": "2026-12-10T02:10:35",
-   "sha256": "7828bb15369b",
+   "modified": "2026-12-10T12:24:11",
+   "sha256": "6cf291c25d1c",
    "rows": 120
   },
   {
@@ -1108,9 +1108,9 @@
    "label": "index.html",
    "path": "index.html",
    "exists": true,
-   "bytes": 1210266,
-   "modified": "2026-12-10T01:59:55",
-   "sha256": "49b8a34f0c15"
+   "bytes": 1213743,
+   "modified": "2026-12-10T02:19:36",
+   "sha256": "d3419d7f723b"
   },
   {
    "id": "step:chat",
@@ -1126,8 +1126,8 @@
    "label": "registry.json",
    "path": "metrics/registry.json",
    "exists": true,
-   "bytes": 4882,
-   "modified": "2026-12-06T21:46:41",
+   "bytes": 4903,
+   "modified": "2026-12-10T02:19:36",
    "sha256": "6d88b50793a8",
    "rows": 3
   },

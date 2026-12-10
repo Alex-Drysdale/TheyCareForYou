@@ -61,3 +61,4 @@ All decided by Alex on 2026-12-07, in answer to planning questions.
 | 2026-12-10 | Board papers are collected by hand; PDFs, page text and page images stay out of git, with `manifest.json` (URL, date, sha256) committed. | They're the trusts' documents; the manifest lets anyone re-download and check. |
 | 2026-12-10 | All 9 RTT board-paper claims approved by Alex (reasons in `somerset_health_map/board_claims/approvals.json`). | Reviewed against each page. |
 | 2026-12-10 | Merge the milestone branches into `main`. | Needed before the site goes public (M4). |
+| 2026-12-10 | Gap reports are written without the first person, say near the top that they were drafted with AI and approved by the editor, and end with a "How this was done" provenance section. Replaces "Alex's voice" in 05. | Many reports to come; the aim is clear AI use with every claim well sourced and provenance clear. |

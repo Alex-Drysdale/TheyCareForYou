@@ -32,3 +32,14 @@ def test_drafts_are_marked_and_not_approved(report):
     text = report.read_text(encoding="utf-8")
     assert "DRAFT" in text.split("\n## ")[0]
     assert "Approved by Alex" not in text
+
+
+@pytest.mark.parametrize("report", REPORTS, ids=lambda p: p.name)
+def test_report_is_impersonal_and_says_it_was_written_with_ai(report):
+    text = report.read_text(encoding="utf-8")
+    body = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    first_person = re.findall(r"\b(I|I've|I'm|I'd|my|me|we|our|us)\b", re.sub(r"\[[^\]]*\]\([^)]*\)", "", body))
+    assert not first_person, f"first person in {report.name}: {first_person[:5]}"
+    top = body.split("\n## ")[0]
+    assert "drafted with AI" in top, "say near the top that the report was drafted with AI"
+    assert "## How this was done" in body
