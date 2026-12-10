@@ -55,7 +55,8 @@ def org_figure(metric, org):
         if not r:
             return True, None
         raw = {"file": "raw/rtt_rows.csv", "format": "csv",
-               "find": {"Provider Org Code": org, "RTT Part Type": "Part_2", "Treatment Function Code": "C_999"}}
+               "find": {"Provider Org Code": org, "RTT Part Type": "Part_2", "Treatment Function Code": "C_999"},
+               "exclude": {"Commissioner Org Code": "NONC"}}  # as NHS England's provider summaries do
         if mid == "rtt_18w":
             return True, {"name": r["name"], "value": r["pct18"], "period": r["period"], "raw": {**raw, "columns": BINS_ALL},
                           "check": {"type": "ratio_pct", "num": BINS_18, "den": BINS_ALL, "dp": 1, "expect": r["pct18"]}}

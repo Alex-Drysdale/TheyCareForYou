@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T00:38:53",
+ "generated": "2026-12-10T02:10:37",
  "nodes": [
   {
    "id": "src:ods-api",
@@ -442,7 +442,7 @@
    "id": "step:rtt",
    "type": "step",
    "label": "rtt.py",
-   "does": "Keep the local providers' rows; sum waiting-list week bins per provider and specialty",
+   "does": "Keep the local providers' rows; sum waiting-list week bins per provider and specialty, leaving out rows with no commissioner (NONC), as NHS England's provider summaries do",
    "script": "rtt.py",
    "line": 19
   },
@@ -463,7 +463,7 @@
    "path": "raw/rtt_rows.csv",
    "exists": true,
    "bytes": 2098245,
-   "modified": "2026-12-05T19:10:10",
+   "modified": "2026-12-10T01:59:20",
    "sha256": "c7ce13ee5a1d",
    "rows": 4369,
    "columns": 121
@@ -474,9 +474,9 @@
    "label": "rtt.json",
    "path": "rtt.json",
    "exists": true,
-   "bytes": 13154,
-   "modified": "2026-12-05T19:10:10",
-   "sha256": "2884a84f8340",
+   "bytes": 13173,
+   "modified": "2026-12-10T01:59:20",
+   "sha256": "a02ba2c486de",
    "rows": 9
   },
   {
@@ -998,9 +998,9 @@
    "label": "provenance.json",
    "path": "provenance.json",
    "exists": true,
-   "bytes": 25667,
-   "modified": "2026-12-08T00:38:52",
-   "sha256": "beb68873883c",
+   "bytes": 25989,
+   "modified": "2026-12-10T02:10:35",
+   "sha256": "9aed6b4f6e94",
    "rows": 3
   },
   {
@@ -1050,7 +1050,7 @@
    "path": "raw/postcodes.json",
    "exists": true,
    "bytes": 782154,
-   "modified": "2026-12-08T00:38:52",
+   "modified": "2026-12-10T02:10:35",
    "sha256": "f83217aa3e6f",
    "rows": 326
   },
@@ -1061,7 +1061,7 @@
    "path": "raw/hospitals_curated.json",
    "exists": true,
    "bytes": 5912,
-   "modified": "2026-12-08T00:38:52",
+   "modified": "2026-12-10T02:10:35",
    "sha256": "9fff92334893",
    "rows": 26
   },
@@ -1072,7 +1072,7 @@
    "path": "raw/ods_gp_records.json",
    "exists": true,
    "bytes": 614887,
-   "modified": "2026-12-08T00:38:51",
+   "modified": "2026-12-10T02:10:34",
    "sha256": "df2f81942eaf",
    "rows": 164
   },
@@ -1098,8 +1098,8 @@
    "path": "places.json",
    "exists": true,
    "bytes": 81479,
-   "modified": "2026-12-08T00:38:52",
-   "sha256": "10b046983f34",
+   "modified": "2026-12-10T02:10:35",
+   "sha256": "7828bb15369b",
    "rows": 120
   },
   {
@@ -1108,9 +1108,9 @@
    "label": "index.html",
    "path": "index.html",
    "exists": true,
-   "bytes": 1207727,
-   "modified": "2026-12-08T00:16:08",
-   "sha256": "f26eb5d2961a"
+   "bytes": 1210266,
+   "modified": "2026-12-10T01:59:55",
+   "sha256": "49b8a34f0c15"
   },
   {
    "id": "step:chat",

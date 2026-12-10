@@ -370,11 +370,13 @@ async function rawRows(raw) {
   const d = await loadRaw(raw.file);
   if (raw.format === 'csv') {
     const objs = d.rows.map(r => Object.fromEntries(d.cols.map((c, i) => [c, r[i]])));
-    return objs.filter(o => Object.entries(raw.find).every(([k, v]) => o[k] === String(v)));
+    return objs.filter(o => Object.entries(raw.find).every(([k, v]) => o[k] === String(v))
+      && !Object.entries(raw.exclude || {}).some(([k, v]) => o[k] === String(v)));
   }
   let x = raw.list ? d[raw.list] : d;
   if (raw.key !== undefined) { const r = x[raw.key]; return r ? [r] : []; }
-  return (Array.isArray(x) ? x : []).filter(o => Object.entries(raw.find || {}).every(([k, v]) => String(o[k]) === String(v)));
+  return (Array.isArray(x) ? x : []).filter(o => Object.entries(raw.find || {}).every(([k, v]) => String(o[k]) === String(v))
+    && !Object.entries(raw.exclude || {}).some(([k, v]) => String(o[k]) === String(v)));
 }
 const num = v => Number(String(v ?? '').replace(/,/g, '')) || 0;
 function runCheck(c, rows) {

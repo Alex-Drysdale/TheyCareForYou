@@ -31,4 +31,4 @@ Small tasks, each with its own done check. A task is done only when its check pa
 | M3: review page listing pending claims for Alex | A static page in the design system, in DESIGN_PAGES, both design tests pass | done 2026-12-10 (`review/claims.html`, not public; page images made locally) |
 | M0: scheduled overnight run | A scheduled task runs one queue task on a branch and writes a review pack | todo (needs Alex to set up the schedule) |
 | M3: draft the RTT gap report for Alex to approve | Wording rules in CLAUDE.md; every figure sourced; corrections link | todo |
-| Decide: should `rtt.py` (map card) leave out NONC rows too? | Alex decides; if yes, the pinned RD1 total changes from 42,853 to 42,822 | waiting on Alex |
+| Decide: should `rtt.py` (map card) leave out NONC rows too? | Alex decides; if yes, the pinned RD1 total changes from 42,853 to 42,822 | done 2026-12-10 (Alex: leave them out; recorded in 00-decisions.md) |

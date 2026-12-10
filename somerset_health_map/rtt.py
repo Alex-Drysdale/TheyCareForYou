@@ -16,7 +16,7 @@ import sys
 import zipfile
 
 HERE = pathlib.Path(__file__).parent
-STEP = {"id": "rtt", "label": "rtt.py", "does": "Keep the local providers' rows; sum waiting-list week bins per provider and specialty",
+STEP = {"id": "rtt", "label": "rtt.py", "does": "Keep the local providers' rows; sum waiting-list week bins per provider and specialty, leaving out rows with no commissioner (NONC), as NHS England's provider summaries do",
         "inputs": ["raw/rtt_full_extract_sep26.zip"], "rules": ["rtt.py:PROVIDERS"], "outputs": ["raw/rtt_rows.csv", "rtt.json"]}
 PROVIDERS = {"RD1", "RH5", "RA7", "NT402", "G3Z1Q", "NT238", "NTPH1", "NFH"}
 BINS = [f"Gt {i:02d} To {i + 1:02d} Weeks SUM 1" for i in range(18)] + \
@@ -59,6 +59,8 @@ def main(zip_path):
             writer.writerow(r)
             if r["RTT Part Type"] != "Part_2":
                 continue
+            if r["Commissioner Org Code"] == "NONC":  # no commissioner: NHS England's provider summaries leave these
+                continue                               # out (decided by Alex 2026-12-10; docs/planning/00-decisions.md)
             period = r["Period"].replace("RTT-", "").replace("-", " ")
             key = (r["Provider Org Code"], r["Treatment Function Code"])
             entry = agg.setdefault(key, [r["Provider Org Name"], r["Treatment Function Name"], [0] * len(BINS)])

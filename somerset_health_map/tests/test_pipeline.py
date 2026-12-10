@@ -101,7 +101,8 @@ def test_known_published_figures():
     a = json.loads((ROOT / "ae.json").read_text(encoding="utf-8"))
     assert a["_meta"]["period"] == "October 2026" and a["_meta"]["england"]["pct4h"] == 74.0   # NHS England board report, Nov 2026
     r = json.loads((ROOT / "rtt.json").read_text(encoding="utf-8"))
-    assert r["RD1"]["total"] == 42853 and r["RD1"]["pct18"] == 69.6
+    # NONC rows left out, as in NHS England's provider summaries (Alex, 2026-12-10): 42,822; was 42,853 with them
+    assert r["RD1"]["total"] == 42822 and r["RD1"]["pct18"] == 69.6
     c = json.loads((ROOT / "corridor.json").read_text(encoding="utf-8"))
     assert c["_meta"]["england"]["ed"]["published_avg"] == 2718 and c["_meta"]["england"]["ed"]["avg"] == 2718   # board report, Nov 2026
     assert c["_meta"]["england"]["bed_total"]["published_avg"] == 840

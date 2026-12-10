@@ -53,3 +53,11 @@ All decided by Alex on 2026-12-07, in answer to planning questions.
 - **Region against time:** phase 1 covers Somerset, BaNES and North Somerset; the rest of the South West is phase 2.
 - **GP practices:** in scope, but also the first cut. Treat it as post-launch.
 - **Old docs:** `docs/plan.md` still says the site is for Alex only, and that going public is a stretch goal. `CLAUDE.md` says hospitals only. Both need updating once the plan is agreed.
+
+## Decisions since the refined plan
+| Date | Decision | Why |
+|---|---|---|
+| 2026-12-10 | **RTT figures leave out rows with no commissioner (`NONC`)** everywhere they're summed: the dossier (`rtt_dossier.py`) and the map card (`rtt.py`). The pinned RD1 September list changes from 42,853 to 42,822. | NHS England's provider summaries leave these rows out; leaving them out matches its published totals exactly. The parked chat server still answers raw-row queries with whatever filters are asked for. |
+| 2026-12-10 | Board papers are collected by hand; PDFs, page text and page images stay out of git, with `manifest.json` (URL, date, sha256) committed. | They're the trusts' documents; the manifest lets anyone re-download and check. |
+| 2026-12-10 | All 9 RTT board-paper claims approved by Alex (reasons in `somerset_health_map/board_claims/approvals.json`). | Reviewed against each page. |
+| 2026-12-10 | Merge the milestone branches into `main`. | Needed before the site goes public (M4). |

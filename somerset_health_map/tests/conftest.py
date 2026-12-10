@@ -66,14 +66,20 @@ def load_raw(file):
     return _raw_cache[file]
 
 
+def _kept(row, raw):
+    """A row matches every 'find' value and none of the 'exclude' values."""
+    return (all(str(row.get(k)) == str(v) for k, v in (raw.get("find") or {}).items())
+            and not any(str(row.get(k)) == str(v) for k, v in (raw.get("exclude") or {}).items()))
+
+
 def raw_rows(raw):
     d = load_raw(raw["file"])
     if raw["format"] == "csv":
-        return [r for r in d if all(r.get(k) == str(v) for k, v in raw["find"].items())]
+        return [r for r in d if _kept(r, raw)]
     x = d[raw["list"]] if raw.get("list") else d
     if "key" in raw:
         return [x[raw["key"]]] if raw["key"] in x else []
-    return [o for o in x if all(str(o.get(k)) == str(v) for k, v in (raw.get("find") or {}).items())]
+    return [o for o in x if _kept(o, raw)]
 
 
 def _num(v):

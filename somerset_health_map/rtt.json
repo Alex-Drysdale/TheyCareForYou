@@ -6,10 +6,10 @@
     "label": "NHS England RTT full extract: every row (all pathway types) for the 8 local providers, unchanged"
    }
   ],
-  "source_file": "rtt.zip",
+  "source_file": "rtt_full_extract_sep26.zip",
   "csv": "20260930-RTT-September-2026-full-extract.csv",
   "period": "September 2026",
-  "processed": "2026-12-05T19:10:10",
+  "processed": "2026-12-10T01:59:20",
   "providers": [
    "G3Z1Q",
    "NFH",
@@ -152,57 +152,57 @@
   "specialties": [
    {
     "name": "Other - Medicals",
-    "total": 4418,
-    "pct18": 74.4,
-    "median": 10.6,
+    "total": 4407,
+    "pct18": 74.3,
+    "median": 10.5,
     "over52": 26
    },
    {
     "name": "Cardiology",
-    "total": 4122,
-    "pct18": 65.7,
+    "total": 4120,
+    "pct18": 65.8,
     "median": 13.7,
     "over52": 3
    },
    {
     "name": "General Surgery",
-    "total": 3764,
-    "pct18": 64.6,
+    "total": 3763,
+    "pct18": 64.7,
     "median": 14.1,
     "over52": 23
    },
    {
     "name": "Ear Nose and Throat",
-    "total": 3688,
+    "total": 3685,
     "pct18": 54.8,
     "median": 16.4,
     "over52": 36
    },
    {
     "name": "Gynaecology",
-    "total": 3295,
+    "total": 3294,
     "pct18": 76.5,
     "median": 11.1,
     "over52": 2
    },
    {
     "name": "Dermatology",
-    "total": 3225,
+    "total": 3223,
     "pct18": 80.8,
     "median": 8.6,
     "over52": 0
    },
    {
     "name": "Ophthalmology",
-    "total": 2876,
+    "total": 2874,
     "pct18": 84.9,
     "median": 8.0,
     "over52": 0
    },
    {
     "name": "Oral Surgery",
-    "total": 2870,
-    "pct18": 47.8,
+    "total": 2867,
+    "pct18": 47.9,
     "median": 19.0,
     "over52": 20
    },
@@ -215,7 +215,7 @@
    },
    {
     "name": "Trauma and Orthopaedic",
-    "total": 2629,
+    "total": 2628,
     "pct18": 68.7,
     "median": 13.5,
     "over52": 16
@@ -229,28 +229,28 @@
    },
    {
     "name": "Other - Surgicals",
-    "total": 1799,
+    "total": 1798,
     "pct18": 75.0,
-    "median": 10.2,
+    "median": 10.1,
     "over52": 4
    },
    {
     "name": "Other - Paediatrics",
-    "total": 1370,
+    "total": 1369,
     "pct18": 43.5,
     "median": 20.5,
     "over52": 6
    },
    {
     "name": "Rheumatology",
-    "total": 1315,
-    "pct18": 67.5,
+    "total": 1314,
+    "pct18": 67.4,
     "median": 10.6,
     "over52": 0
    },
    {
     "name": "Neurology",
-    "total": 1231,
+    "total": 1230,
     "pct18": 59.1,
     "median": 13.0,
     "over52": 0
@@ -264,7 +264,7 @@
    },
    {
     "name": "Respiratory Medicine",
-    "total": 417,
+    "total": 416,
     "pct18": 96.4,
     "median": 7.6,
     "over52": 0
@@ -284,7 +284,7 @@
     "over52": 0
    }
   ],
-  "total": 42853,
+  "total": 42822,
   "pct18": 69.6,
   "median": 12.2,
   "over52": 142
@@ -371,70 +371,70 @@
   "specialties": [
    {
     "name": "Trauma and Orthopaedic",
-    "total": 9217,
+    "total": 9216,
     "pct18": 61.5,
     "median": 13.2,
     "over52": 372
    },
    {
     "name": "Other - Surgicals",
-    "total": 5937,
+    "total": 5930,
     "pct18": 61.5,
     "median": 12.8,
     "over52": 266
    },
    {
     "name": "Ear Nose and Throat",
-    "total": 4725,
+    "total": 4724,
     "pct18": 52.7,
     "median": 16.8,
     "over52": 189
    },
    {
     "name": "Gynaecology",
-    "total": 4169,
+    "total": 4166,
     "pct18": 53.9,
     "median": 16.4,
     "over52": 88
    },
    {
     "name": "Other - Medicals",
-    "total": 3931,
+    "total": 3928,
     "pct18": 73.0,
     "median": 9.6,
     "over52": 26
    },
    {
     "name": "Dermatology",
-    "total": 3838,
-    "pct18": 75.8,
+    "total": 3836,
+    "pct18": 75.9,
     "median": 8.3,
     "over52": 83
    },
    {
     "name": "Oral Surgery",
-    "total": 3389,
+    "total": 3384,
     "pct18": 34.6,
     "median": 25.6,
     "over52": 316
    },
    {
     "name": "Urology",
-    "total": 3257,
+    "total": 3255,
     "pct18": 53.5,
     "median": 16.1,
     "over52": 269
    },
    {
     "name": "Ophthalmology",
-    "total": 3244,
+    "total": 3243,
     "pct18": 76.7,
     "median": 9.3,
     "over52": 15
    },
    {
     "name": "General Surgery",
-    "total": 2539,
+    "total": 2537,
     "pct18": 67.8,
     "median": 11.3,
     "over52": 70
@@ -455,14 +455,14 @@
    },
    {
     "name": "Neurology",
-    "total": 1956,
+    "total": 1955,
     "pct18": 78.0,
     "median": 9.4,
     "over52": 8
    },
    {
     "name": "Respiratory Medicine",
-    "total": 1605,
+    "total": 1604,
     "pct18": 84.3,
     "median": 8.2,
     "over52": 0
@@ -517,7 +517,7 @@
     "over52": 0
    }
   ],
-  "total": 55859,
+  "total": 55830,
   "pct18": 63.9,
   "median": 12.2,
   "over52": 1764
@@ -528,7 +528,7 @@
   "specialties": [
    {
     "name": "Oral Surgery",
-    "total": 1194,
+    "total": 1192,
     "pct18": 78.1,
     "median": 7.3,
     "over52": 0
@@ -542,9 +542,9 @@
    },
    {
     "name": "Trauma and Orthopaedic",
-    "total": 124,
-    "pct18": 63.7,
-    "median": 12.7,
+    "total": 123,
+    "pct18": 63.4,
+    "median": 12.8,
     "over52": 1
    },
    {
@@ -562,7 +562,7 @@
     "over52": 0
    }
   ],
-  "total": 1862,
+  "total": 1859,
   "pct18": 79.3,
   "median": 8.1,
   "over52": 1
@@ -573,141 +573,141 @@
   "specialties": [
    {
     "name": "Other - Surgicals",
-    "total": 10469,
-    "pct18": 74.6,
+    "total": 10422,
+    "pct18": 74.7,
     "median": 9.5,
-    "over52": 89
+    "over52": 88
    },
    {
     "name": "Gynaecology",
-    "total": 10312,
+    "total": 10276,
     "pct18": 60.9,
     "median": 13.6,
     "over52": 41
    },
    {
     "name": "Other - Medicals",
-    "total": 9511,
-    "pct18": 78.2,
-    "median": 9.2,
+    "total": 9453,
+    "pct18": 78.3,
+    "median": 9.1,
     "over52": 0
    },
    {
     "name": "Other - Paediatrics",
-    "total": 9362,
-    "pct18": 56.4,
+    "total": 9292,
+    "pct18": 56.3,
     "median": 15.4,
     "over52": 204
    },
    {
     "name": "Trauma and Orthopaedic",
-    "total": 8860,
-    "pct18": 60.5,
-    "median": 14.4,
-    "over52": 96
+    "total": 8768,
+    "pct18": 60.7,
+    "median": 14.3,
+    "over52": 94
    },
    {
     "name": "Ophthalmology",
-    "total": 7411,
-    "pct18": 75.8,
+    "total": 7366,
+    "pct18": 75.9,
     "median": 8.2,
     "over52": 1
    },
    {
     "name": "Cardiology",
-    "total": 6699,
+    "total": 6644,
     "pct18": 59.9,
     "median": 13.5,
     "over52": 0
    },
    {
     "name": "Ear Nose and Throat",
-    "total": 5680,
+    "total": 5667,
     "pct18": 64.2,
     "median": 12.7,
     "over52": 0
    },
    {
     "name": "Dermatology",
-    "total": 5610,
-    "pct18": 80.1,
+    "total": 5596,
+    "pct18": 80.2,
     "median": 8.0,
     "over52": 1
    },
    {
     "name": "Urology",
-    "total": 5508,
-    "pct18": 75.9,
+    "total": 5441,
+    "pct18": 76.1,
     "median": 9.8,
     "over52": 0
    },
    {
     "name": "Neurology",
-    "total": 4637,
+    "total": 4608,
     "pct18": 68.5,
     "median": 12.0,
     "over52": 1
    },
    {
     "name": "Plastic Surgery",
-    "total": 3012,
+    "total": 3001,
     "pct18": 69.0,
     "median": 10.0,
     "over52": 35
    },
    {
     "name": "Oral Surgery",
-    "total": 2287,
+    "total": 2277,
     "pct18": 64.6,
     "median": 12.8,
     "over52": 6
    },
    {
     "name": "Respiratory Medicine",
-    "total": 1934,
-    "pct18": 78.0,
+    "total": 1928,
+    "pct18": 77.9,
     "median": 8.6,
     "over52": 0
    },
    {
     "name": "Rheumatology",
-    "total": 1833,
-    "pct18": 64.6,
+    "total": 1830,
+    "pct18": 64.7,
     "median": 11.4,
     "over52": 0
    },
    {
     "name": "Gastroenterology",
-    "total": 1640,
-    "pct18": 81.7,
+    "total": 1627,
+    "pct18": 81.6,
     "median": 7.6,
     "over52": 3
    },
    {
     "name": "Neurosurgical",
-    "total": 1286,
+    "total": 1265,
     "pct18": 74.3,
     "median": 9.6,
     "over52": 1
    },
    {
     "name": "General Surgery",
-    "total": 681,
-    "pct18": 75.5,
+    "total": 675,
+    "pct18": 75.4,
     "median": 11.2,
     "over52": 1
    },
    {
     "name": "Cardiothoracic Surgery",
-    "total": 492,
-    "pct18": 75.4,
+    "total": 481,
+    "pct18": 76.1,
     "median": 10.7,
     "over52": 0
    },
    {
     "name": "Other - Others",
-    "total": 449,
-    "pct18": 85.1,
+    "total": 446,
+    "pct18": 85.0,
     "median": 2.2,
     "over52": 0
    },
@@ -733,9 +733,9 @@
     "over52": 0
    }
   ],
-  "total": 98038,
-  "pct18": 68.8,
+  "total": 97428,
+  "pct18": 68.9,
   "median": 11.0,
-  "over52": 479
+  "over52": 476
  }
 }

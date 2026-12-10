@@ -217,6 +217,7 @@ BINS_18 = [f"Gt {i:02d} To {i + 1:02d} Weeks SUM 1" for i in range(18)]
 BINS_ALL = BINS_18 + [f"Gt {i} To {i + 1} Weeks SUM 1" for i in range(18, 104)] + ["Gt 104 Weeks SUM 1"]
 BINS_52 = BINS_ALL[52:]
 RTT_MATCH = lambda code: {"Provider Org Code": code, "RTT Part Type": "Part_2", "Treatment Function Code": "C_999"}
+RTT_EXCLUDE = {"Commissioner Org Code": "NONC"}  # no commissioner: left out, as in NHS England's provider summaries
 AE_ATT = ["A&E attendances Type 1", "A&E attendances Type 2", "A&E attendances Other A&E Department",
           "A&E attendances Booked Appointments Type 1", "A&E attendances Booked Appointments Type 2", "A&E attendances Booked Appointments Other Department"]
 AE_OVER = ["Attendances over 4hrs Type 1", "Attendances over 4hrs Type 2", "Attendances over 4hrs Other Department",
@@ -281,7 +282,7 @@ def hospital_fields(p, estate):
     r = p.get("rtt")
     rtt_path = ["src:rtt", "file:raw/rtt_full_extract_sep26.zip", "step:rtt", "file:raw/rtt_rows.csv", "step:rtt", "file:rtt.json", "step:build", "obj:Hospital"]
     if r:
-        raw = {"file": "raw/rtt_rows.csv", "format": "csv", "find": RTT_MATCH(code)}
+        raw = {"file": "raw/rtt_rows.csv", "format": "csv", "find": RTT_MATCH(code), "exclude": RTT_EXCLUDE}
         f("rtt_total", f"Waiting list ({r['period']})", r["total"], rtt_path, {**raw, "columns": BINS_ALL}, {"type": "sum", "columns": BINS_ALL, "expect": r["total"]},
           scope="trust" if trust else "provider", via=via_trust)
         f("rtt_pct18", "Waiting under 18 weeks", f"{r['pct18']}%", rtt_path, {**raw, "columns": BINS_18},
