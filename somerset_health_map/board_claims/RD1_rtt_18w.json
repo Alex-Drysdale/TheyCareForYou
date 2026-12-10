@@ -25,6 +25,14 @@
    },
    "status": "approved",
    "notes": "Group board paper. The quote doesn't name the trust; the page is RUH's report (the same page opens 'RUH 4-hour performance in May 2026'). Read as May 2026.",
+   "official": {
+    "value": 71.1,
+    "display": "71.1%",
+    "period": "2026-05",
+    "src": "rd1-rtt-may-2026",
+    "file": "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",
@@ -56,6 +64,14 @@
    },
    "status": "approved",
    "notes": "Group board paper; the quote names RUH. The section opens 'June performance was mixed', so read as June 2026.",
+   "official": {
+    "value": 70.4,
+    "display": "70.4%",
+    "period": "2026-06",
+    "src": "rd1-rtt-june-2026",
+    "file": "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",
@@ -87,6 +103,14 @@
    },
    "status": "approved",
    "notes": "Page headed 'Royal United Hospitals Bath NHS Foundation Trust', Finance & Performance Committee, which 'reviewed the July Integrated Performance Report'. The month isn't printed. Read as June 2026, the latest month a July report would hold, and the same figure the group paper (p.108) gives for June.",
+   "official": {
+    "value": 70.4,
+    "display": "70.4%",
+    "period": "2026-06",
+    "src": "rd1-rtt-june-2026",
+    "file": "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",
@@ -118,6 +142,14 @@
    },
    "status": "approved",
    "notes": "Group board paper; the quote names RUH. The section opens 'Group August RTT performance', so read as August 2026. The same figure is on p.39.",
+   "official": {
+    "value": 70.1,
+    "display": "70.1%",
+    "period": "2026-08",
+    "src": "rd1-rtt-august-2026",
+    "file": "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",

@@ -101,6 +101,16 @@ def test_extraction_prompt_carries_the_rules():
         assert rule in p, rule
 
 
+def _dossier():
+    import json
+    d = json.loads((ROOT / "dossier_data" / "rtt_18w_figures.json").read_text(encoding="utf-8"))
+    values = {(code, h["src"]): h["value"] for code, o in d["orgs"].items() for h in o["history"] + [o["latest"]]}
+    return {s["id"] for s in d["sources"]}, values
+
+
+DOSSIER_SOURCES, DOSSIER_VALUES = _dossier()
+
+
 def _claim_files():
     import json
     return {f.name: json.loads(f.read_text(encoding="utf-8")) for f in (ROOT / "board_claims").glob("*_rtt_18w.json")}
@@ -120,7 +130,11 @@ def test_rtt_claims_exist_and_only_alex_decisions_change_pending():
             else:  # every decision is Alex's, dated, with his reason
                 assert d["by"] == "Alex" and d["on"] and d["note"].strip()
                 assert c["status"] == d["status"] and c["approval"] == {"by": "Alex", "on": d["on"], "note": d["note"]}
-            assert "official" not in c and "gap" not in c
+            # matched in code with the dossier's recomputed figure for the same trust and month
+            o = c["official"]
+            assert o["period"] == c["period"] and o["src"] in DOSSIER_SOURCES
+            assert o["value"] == DOSSIER_VALUES[(c["trust"], o["src"])]
+            assert ("gap" in c) == (c["value"] != o["value"])
             assert c["value"] == float(c["stated"].rstrip("%"))  # taken from the text, never computed
             assert c["trust"] == name[:3]
 
@@ -148,3 +162,34 @@ def test_rd1_claims_are_attributed_to_ruh():
 def test_extraction_prompt_warns_sft_is_salisbury():
     p = (ROOT / "board_claims" / "extract_prompt.md").read_text(encoding="utf-8")
     assert '"SFT" means Salisbury NHS Foundation Trust, never Somerset' in p
+
+
+def test_a_changed_claim_does_not_inherit_alex_decision(monkeypatch):
+    from board_claims import make_claims, pdf_text
+    if not all(pdf_text.text_path(p).exists() for p in pdf_text.papers()):
+        pytest.skip("page text not held locally")
+    import copy
+    tampered = copy.deepcopy(make_claims.APPROVALS)
+    tampered["RD1-rtt_18w-2026-06-2"]["saw"]["page"] = 425
+    monkeypatch.setattr(make_claims, "APPROVALS", tampered)
+    with pytest.raises(SystemExit, match="Ask Alex again"):
+        make_claims.build()  # stops before writing anything
+
+
+def test_review_page_is_current_and_lists_every_claim():
+    from board_claims import review_page
+    page = (ROOT / "review" / "claims.html").read_text(encoding="utf-8")
+    assert page == review_page.render(), "run python board_claims/review_page.py"
+    for _, cs, _ in review_page.claims():
+        for c in cs:
+            assert f'data-claim="{c["id"]}"' in page and f'src="img/{c["id"]}.jpg"' in page
+
+
+def test_review_page_images_exist_when_papers_are_held():
+    import re
+    from board_claims import pdf_text
+    if not all((ROOT / p["path"]).exists() for p in pdf_text.papers()):
+        pytest.skip("board paper PDFs not held locally, so no page images")
+    page = (ROOT / "review" / "claims.html").read_text(encoding="utf-8")
+    for src in re.findall(r'<img src="([^"]+)"', page):
+        assert (ROOT / "review" / src).exists(), f"{src}: run python board_claims/review_page.py"

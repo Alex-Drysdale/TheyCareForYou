@@ -25,6 +25,14 @@
    },
    "status": "approved",
    "notes": "The sentence gives no month. Read as May 2026: the same paper's performance summary (p.106) describes 'our performance in May 2026'.",
+   "official": {
+    "value": 65.6,
+    "display": "65.6%",
+    "period": "2026-05",
+    "src": "rh5-rtt-may-2026",
+    "file": "Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/07/Full-CSV-data-file-May26-ZIP-3M-3jBgba.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",
@@ -56,6 +64,14 @@
    },
    "status": "approved",
    "notes": "The same figure is repeated on p.143 and p.172.",
+   "official": {
+    "value": 64.9,
+    "display": "64.9%",
+    "period": "2026-07",
+    "src": "rh5-rtt-july-2026",
+    "file": "Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/09/Full-CSV-data-file-Jul26-ZIP-4M-97ylx5.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",
@@ -87,6 +103,14 @@
    },
    "status": "approved",
    "notes": "The trust's figure for June, given alongside the national average for comparison.",
+   "official": {
+    "value": 65.2,
+    "display": "65.2%",
+    "period": "2026-06",
+    "src": "rh5-rtt-june-2026",
+    "file": "Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/08/Full-CSV-data-file-Jun26-ZIP-3M-6jPlxd.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",
@@ -118,6 +142,14 @@
    },
    "status": "approved",
    "notes": "The same figure is repeated on p.230 and p.261. The meeting (10 November) was before NHS England published September's figures (12 November), so this is the trust's own figure ahead of publication.",
+   "official": {
+    "value": 63.9,
+    "display": "63.9%",
+    "period": "2026-09",
+    "src": "rh5-rtt-september-2026",
+    "file": "rtt_full_extract_sep26.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/11/Full-CSV-data-file-Sep26-ZIP-3M-ojyW5x.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",
@@ -149,6 +181,14 @@
    },
    "status": "approved",
    "notes": "The trust's figure for August, given alongside the national average for comparison.",
+   "official": {
+    "value": 64.1,
+    "display": "64.1%",
+    "period": "2026-08",
+    "src": "rh5-rtt-august-2026",
+    "file": "Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/10/Full-CSV-data-file-Aug26-ZIP-3M-vjgRdG.zip"
+   },
    "approval": {
     "by": "Alex",
     "on": "2026-12-10",

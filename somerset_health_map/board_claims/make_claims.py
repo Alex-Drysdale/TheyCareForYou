@@ -4,7 +4,8 @@ Each entry names a paper (by trust, meeting date and title), a page, and the quo
 stored page text (whitespace collapsed), so a quote can only be written if it is printed on that page. `value` is
 taken from `stated` without any arithmetic. Claims are written `pending`; Alex's decisions, recorded in
 approvals.json from his own words, are merged in.
-Matching against the official statistic (`official`, `gap`) is a separate step.
+Each claim is matched in code with the dossier's recomputed figure for the same trust and month (`official`).
+A claim that differs stops the build until a gap reason is proposed by hand in GAPS.
 
     python board_claims/pdf_text.py      # once: page text from the PDFs
     python board_claims/make_claims.py   # writes board_claims/RH5_rtt_18w.json and RD1_rtt_18w.json
@@ -76,6 +77,23 @@ EXCLUDED = [
 APPROVALS = json.loads((ROOT / "board_claims" / "approvals.json").read_text(encoding="utf-8"))["decisions"]
 
 
+FIGURES = ROOT / "dossier_data" / "rtt_18w_figures.json"
+MONTHS = "January February March April May June July August September October November December".split()
+GAPS = {}  # claim id -> {"reason", "explanation", "checked"}: proposed by hand only when a claim differs
+
+
+def official(trust, period):
+    """The dossier's recomputed figure for that trust and month (from NHS England's provider file), and its source."""
+    data = json.loads(FIGURES.read_text(encoding="utf-8"))
+    org = data["orgs"][trust]
+    y, m = period.split("-")
+    label = f"{MONTHS[int(m) - 1][:3]} {y}"
+    row = next(h for h in org["history"] + [org["latest"]] if h["period"] == label)
+    src = next(s for s in data["sources"] if s["id"] == row["src"])
+    return {"value": row["value"], "display": row["display"], "period": period, "src": row["src"],
+            "file": src["file"], "url": src["url"]}
+
+
 def paper(trust, date, title):
     found = [p for p in pdf_text.papers() if p["trust"] == trust and p["meeting_date"] == date and p["title"] == title]
     assert len(found) == 1, (trust, date, title)
@@ -103,8 +121,18 @@ def build():
                          "sha256": p["sha256"], "meeting_date": date, "page": page},
             "quote": norm(quote), "extracted": {"by": BY, "on": ON}, "status": "pending", "notes": notes,
         }
+        c["official"] = official(trust, period)
+        if c["value"] != c["official"]["value"] and not GAPS.get(c["id"]):
+            raise SystemExit(f"{c['id']}: {stated} differs from the official {c['official']['display']}; "
+                             "propose a gap reason by hand in GAPS")
+        if GAPS.get(c["id"]):
+            c["gap"] = GAPS[c["id"]]
         d = APPROVALS.get(c["id"])
         if d:
+            saw = {"page": page, "stated": stated, "period": period, "sha256": p["sha256"]}
+            if d.get("saw") != saw:
+                raise SystemExit(f"{c['id']}: Alex's decision was for {d.get('saw')}, but the claim is now {saw}. "
+                                 "Ask Alex again; don't carry the decision over.")
             c["status"] = d["status"]
             c["approval"] = {"by": d["by"], "on": d["on"], "note": d["note"]}
         problems = board_claims.problems(c)

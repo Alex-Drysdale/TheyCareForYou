@@ -1,14 +1,113 @@
 {
- "about": "Alex's decisions on board-paper claims, recorded from Alex's own words in chat. Only Alex approves or rejects. make_claims.py merges these into the claim files.",
+ "about": "Alex's decisions on board-paper claims, recorded from Alex's own words in chat. Only Alex approves or rejects. make_claims.py merges these into the claim files. Each decision records what Alex saw (page, stated figure, period, document sha256); make_claims.py refuses to apply a decision to a claim that no longer matches.",
  "decisions": {
-  "RH5-rtt_18w-2026-05-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "p.106 refers to performance in May; p.139 references April and May; p.140 calls it 'current' performance, but the latest data points on p.142 are May's. So May, with a lag between the data and the board."},
-  "RH5-rtt_18w-2026-06-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "Correct; also repeated in the table on p.144."},
-  "RH5-rtt_18w-2026-07-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "Correct."},
-  "RH5-rtt_18w-2026-08-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "The sentence says August 2026 was the latest data available; our performance was 64.1%."},
-  "RH5-rtt_18w-2026-09-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "Correct."},
-  "RD1-rtt_18w-2026-05-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "The paragraph says 'the Trust' but the page opens with RUH; p.144 also refers to RUH as the trust ('the 11th most improved trust nationally')."},
-  "RD1-rtt_18w-2026-06-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "The table at the top of the page clearly gives 70.4% for June."},
-  "RD1-rtt_18w-2026-06-2": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "June's figure. The reading room has the same date as the main pack but refers to a July reporting period, though there was no July RTT value on p.108 and the committee met on 28 July, before the month ended. The layout and labelling are confusing."},
-  "RD1-rtt_18w-2026-08-1": {"status": "approved", "by": "Alex", "on": "2026-12-10", "note": "The table clearly gives 70.1% for August for RUH."}
+  "RH5-rtt_18w-2026-05-1": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "p.106 refers to performance in May; p.139 references April and May; p.140 calls it 'current' performance, but the latest data points on p.142 are May's. So May, with a lag between the data and the board.",
+   "saw": {
+    "page": 140,
+    "stated": "65.6%",
+    "period": "2026-05",
+    "sha256": "ac76cfb25c2760cd17728c1ea0ff1471c2c5d6a8b3c4ce20c558ba7ff7eced7b"
+   }
+  },
+  "RH5-rtt_18w-2026-06-1": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "Correct; also repeated in the table on p.144.",
+   "saw": {
+    "page": 143,
+    "stated": "65.2%",
+    "period": "2026-06",
+    "sha256": "9a515197d00c1ab60c63d7961a0d10bc1efa840d30ec37bca707c822a6c36b22"
+   }
+  },
+  "RH5-rtt_18w-2026-07-1": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "Correct.",
+   "saw": {
+    "page": 137,
+    "stated": "64.9%",
+    "period": "2026-07",
+    "sha256": "9a515197d00c1ab60c63d7961a0d10bc1efa840d30ec37bca707c822a6c36b22"
+   }
+  },
+  "RH5-rtt_18w-2026-08-1": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "The sentence says August 2026 was the latest data available; our performance was 64.1%.",
+   "saw": {
+    "page": 230,
+    "stated": "64.1%",
+    "period": "2026-08",
+    "sha256": "6c5184643c96c11623c36c37068ada3d51ea4bf107b15f26e9bfea7fb1972f2c"
+   }
+  },
+  "RH5-rtt_18w-2026-09-1": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "Correct.",
+   "saw": {
+    "page": 224,
+    "stated": "63.9%",
+    "period": "2026-09",
+    "sha256": "6c5184643c96c11623c36c37068ada3d51ea4bf107b15f26e9bfea7fb1972f2c"
+   }
+  },
+  "RD1-rtt_18w-2026-05-1": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "The paragraph says 'the Trust' but the page opens with RUH; p.144 also refers to RUH as the trust ('the 11th most improved trust nationally').",
+   "saw": {
+    "page": 146,
+    "stated": "71.1%",
+    "period": "2026-05",
+    "sha256": "bba0bb4b172ee882808095db4cc18b3f5094a2ca53203ac85293b51fe63030a0"
+   }
+  },
+  "RD1-rtt_18w-2026-06-1": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "The table at the top of the page clearly gives 70.4% for June.",
+   "saw": {
+    "page": 108,
+    "stated": "70.4%",
+    "period": "2026-06",
+    "sha256": "a594deb9829ec08458f96ac8c0e36831b9cf6ee880ff8c0128888fbe779e09be"
+   }
+  },
+  "RD1-rtt_18w-2026-06-2": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "June's figure. The reading room has the same date as the main pack but refers to a July reporting period, though there was no July RTT value on p.108 and the committee met on 28 July, before the month ended. The layout and labelling are confusing.",
+   "saw": {
+    "page": 424,
+    "stated": "70.4%",
+    "period": "2026-06",
+    "sha256": "7d628ccb5dc10150aa1051e62416107073ed9b3df6f0447b39c88dfc43cc07cb"
+   }
+  },
+  "RD1-rtt_18w-2026-08-1": {
+   "status": "approved",
+   "by": "Alex",
+   "on": "2026-12-10",
+   "note": "The table clearly gives 70.1% for August for RUH.",
+   "saw": {
+    "page": 68,
+    "stated": "70.1%",
+    "period": "2026-08",
+    "sha256": "49f3d615695a4a46ae285bbd8bc17429b871ca211b9600dcd1f3025fbdf872c6"
+   }
+  }
  }
 }

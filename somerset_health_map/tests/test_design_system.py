@@ -13,6 +13,7 @@ TOKENS = ROOT / "docs" / "design" / "tokens.css"
 DESIGN_PAGES = [
     ROOT / "docs" / "design" / "reference.html",
     ROOT / "somerset_health_map" / "site" / "dossiers" / "rtt_18w.html",
+    ROOT / "somerset_health_map" / "review" / "claims.html",  # Alex's claim review (not public)
     # add dossier and report pages here as they're built
 ]
 
