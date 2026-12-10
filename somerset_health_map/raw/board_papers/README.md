@@ -1,6 +1,8 @@
 # Board papers
 
-Collected **by hand** (no scraping), one file per paper, named `<trust>_<meeting date>_<short title>.pdf`, e.g. `RH5_2026-11-05_performance-report.pdf`.
+Collected **by hand** (no scraping), one file per paper, keeping the filename from the download link so each file traces back to its URL.
+
+The PDFs are **not in git** (about 160 MB of the trusts' documents). `manifest.json` is: it records each file's URL, download date and sha256, so anyone can re-download and check. `tests/test_board_papers.py` checks every held file against its hash.
 
 For each paper, add an entry to `manifest.json` in this folder:
 
