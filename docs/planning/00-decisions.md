@@ -62,3 +62,5 @@ All decided by Alex on 2026-12-07, in answer to planning questions.
 | 2026-12-10 | All 9 RTT board-paper claims approved by Alex (reasons in `somerset_health_map/board_claims/approvals.json`). | Reviewed against each page. |
 | 2026-12-10 | Merge the milestone branches into `main`. | Needed before the site goes public (M4). |
 | 2026-12-10 | Gap reports are written without the first person, say near the top that they were drafted with AI and approved by the editor, and end with a "How this was done" provenance section. Replaces "Alex's voice" in 05. | Many reports to come; the aim is clear AI use with every claim well sourced and provenance clear. |
+| 2026-12-10 | RTT gap report approved by Alex (`docs/reports/2026-12-rtt-gap-report.md`), including the unreported-removals section. | Reviewed in full. |
+| 2026-12-10 | Trust-level unreported removals are shown as counts (Somerset and RUH), with the caveats: derived with NHS England's formula, no published trust figure to check against, transfers count at trust level, single months move around. | Alex approved the report's removals section as written. |

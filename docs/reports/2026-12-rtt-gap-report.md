@@ -1,15 +1,12 @@
 <!--
-DRAFT for Alex to edit and approve. Not published. Drafted by Claude (AI) under the wording rules in CLAUDE.md:
-no first person; say the report was written with AI; describe what the figures and documents show about named
-trusts; opinions only about the metric and NHS England's reporting. Every figure links to its source: a row in the
-dossier's Sources table (recomputed from NHS England's files by code) or a page of a board paper (claims approved by
-Alex 2026-12-10). Day counts and the expected list come from code (board_claims/*.json, dossier_data/rtt_18w_figures.json).
-The removals section is held until Alex decides whether and how to show trust-level removals.
+Approved by Alex (editor) on 2026-12-10, including the unreported-removals section (trust-level removals shown
+as counts, with the caveats in the text). Drafted by Claude (AI) under the report rules in CLAUDE.md.
+Every figure links to its source.
 -->
 
 # Waiting lists: what two Somerset-area boards were told, and what the official figures say
 
-*RTT gap report, December 2026 · Somerset NHS Foundation Trust and Royal United Hospitals Bath · DRAFT*
+*RTT gap report, December 2026 · Somerset NHS Foundation Trust and Royal United Hospitals Bath · Approved 10 December 2026*
 
 > **How this report was made.** This report was drafted with AI (Claude, made by Anthropic) and checked and approved by TheyCareForYou's editor before publication. The AI doesn't produce any of the numbers. Every figure is either recomputed by code from NHS England's published files, or quoted word for word from a page of a public document. Each one links to its source, so it can be checked.
 
@@ -58,9 +55,7 @@ In the November papers, one sentence says ["RTT performance reduced to 69.6%"](h
 
 The one place two versions of a figure appear is at the national level, in how NHS England reports England as a whole. Add up the trusts that submitted data for September 2026, and England is [65.9%](../../somerset_health_map/site/dossiers/rtt_18w.html#src-england-rtt-september-2026). NHS England's headline, the figure in its board performance report, is [65.8%](../../somerset_health_map/site/dossiers/rtt_18w.html#src-overview), because it includes estimates for trusts that didn't submit. That's a reasonable method, and NHS England says it's using it. But it means "England's figure" depends on which of NHS England's own files you open.
 
-## [HELD until the editor decides] Patients who leave the list without being counted
-
-*Held until the editor decides whether and how to show trust-level figures (as counts, as a rate per 1,000 on the list, or England only).*
+## Patients who leave the list without being counted
 
 A waiting list works like a stock count. Patients join when a referral starts their clock. They leave when treatment starts or a decision stops the clock, and those leavers are counted as completed pathways. So the list at the end of a month should equal the list at the start, plus the people who joined, minus the people counted as leaving. It never quite does. The difference is the patients who left the list without being counted as completed. NHS England calls them **unreported removals**, and uses this same sum to [work them out](https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/04/20260414-Unreported-Removals-Summary.docx).
 
