@@ -35,6 +35,10 @@ label{font-size:var(--t-small);margin-right:var(--s4);white-space:nowrap}
 input:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 textarea{display:block;width:100%;margin-top:var(--s2);font:inherit;font-size:var(--t-small);border:var(--rule);border-radius:0;background:var(--paper);color:var(--ink);padding:var(--s2)}
 #out{min-height:8rem}
+dialog{border:var(--rule);border-radius:0;background:var(--paper);color:var(--ink);padding:0;width:min(1200px,96vw);max-width:96vw;max-height:94vh}
+dialog::backdrop{background:var(--ink);opacity:.85}
+.viewer-bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:var(--s4);padding:var(--s2) var(--s4);background:var(--paper);border-bottom:var(--rule);font-size:var(--t-small)}
+.viewer-body img{display:block;width:100%;height:auto}
 @media (max-width:720px){.grid{grid-template-columns:1fr}}
 """
 
@@ -127,12 +131,36 @@ def claim_html(n, c):
 <fieldset><legend>Your decision</legend>{radios}
 <textarea name="r-{E(c['id'])}" rows="2" aria-label="Reason for claim {n}">{E(ap['note']) if ap else ''}</textarea></fieldset>
 </div>
-<div class="page"><a href="img/{E(c['id'])}.jpg"><img src="img/{E(c['id'])}.jpg" alt="Page {d['page']} of {E(d['title'])}, with the quote highlighted" loading="lazy"></a><p class="note">Click the page to open it full size.</p></div>
+<div class="page"><a href="img/{E(c['id'])}.jpg"><img src="img/{E(c['id'])}.jpg" alt="Page {d['page']} of {E(d['title'])}, with the quote highlighted" loading="lazy"></a><p class="note">Click the page to see it full size.</p></div>
 </div>
 </section>"""
 
 
 SCRIPT = """
+var viewer = null;
+function openViewer(src, alt) {
+  if (!viewer) {  // made on first use: Close button, Escape key, or a click outside the page closes it
+    viewer = document.createElement('dialog');
+    viewer.setAttribute('aria-label', 'Board paper page, full size');
+    viewer.innerHTML = '<div class="viewer-bar"><span></span><button class="btn" type="button">Close</button></div>'
+      + '<div class="viewer-body"><img alt=""></div>';
+    document.body.appendChild(viewer);
+    viewer.querySelector('button').addEventListener('click', function () { viewer.close(); });
+    viewer.addEventListener('click', function (e) { if (e.target === viewer) { viewer.close(); } });
+  }
+  viewer.querySelector('img').src = src;
+  viewer.querySelector('img').alt = alt;
+  viewer.querySelector('.viewer-bar span').textContent = alt;
+  viewer.showModal();
+}
+document.querySelectorAll('.page a').forEach(function (a) {
+  a.addEventListener('click', function (e) {
+    if (!window.HTMLDialogElement) { return; }  // very old browsers: just follow the link
+    e.preventDefault();
+    openViewer(a.getAttribute('href'), a.querySelector('img').alt);
+  });
+});
+""" + """
 document.getElementById('copy').addEventListener('click', function () {
   var lines = [];
   document.querySelectorAll('[data-claim]').forEach(function (s, i) {
